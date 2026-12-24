@@ -234,7 +234,7 @@ Początek zeznania żandarma Neuberta w stenogramie procesu. [49](https://www.d
 
 Dzięki temu wiemy o tym dniu bardzo dużo, choć świadkowie podawali różne godziny. Nieszpory były wcześnie, zaraz po sumie. Ksiądz Ulatowski tłumaczył, że ludzie mają do domu dwie albo trzy mile. Małżeństwo Lindenstraußów, handlarze, sprzedawało na odpuście grzyby, kaszę i suszone owoce. Mieli osiem do dziesięciu [cetnarów](https://adamzorib.github.io/czarne/slownik.html#cetnar) towaru w workach na ziemi. Najpóźniej o wpół do trzeciej żandarm kazał kończyć handel. Handlarz Lindenstrauß zeznał, że gdy żandarm nadchodził, zakrywali towar, a gdy odszedł, sprzedawali dalej. Mówił to z uśmiechem. „Tu nie ma się z czego śmiać”, skarcił go przewodniczący. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
 
-Zeznawał też organista Reschkowski. Miał 74 lata. Kto został w kościele po nabożeństwie, nie wiedział dokładnie. „Kiedy nie miałem już nic do roboty na organach, wychodziłem”. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
+Zeznawał też organista Reschkowski. Miał 74 lata. Sąd pytał, czy po nabożeństwie ktoś został w kościele. „Ostatni nie byłem. Kiedy nie miałem już nic do roboty na organach, wychodziłem”. Dodał, że na modlitwie zostaje niewielu. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
 
 ### Pół litra wódki
 
@@ -256,7 +256,7 @@ W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kas
 
 ### Trzy myszy
 
-Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy zakochuje się w królewnie z obrazu. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy widzi na obrazie zaklętą królewnę i chce ją wybawić. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ![Baśń zapisana w Konarzynach](assets/bajka1924.webp)
 
@@ -266,7 +266,7 @@ Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystk
 
 ### Latający okręt i wilk w przerębli
 
-Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Rano okręt stał gotowy. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
@@ -284,7 +284,7 @@ Z dworu poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii.
 
 Traktat pokojowy zostawił Konarzyny Polsce, a [Sąpolno](https://adamzorib.github.io/sapolno/) Niemcom. [60](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Granicę wytyczano w terenie w 1920 roku. Ksiądz Schulz był przy tym w komisji. [58](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) W końcu linia przeszła tuż za ostatnimi domami. Wieś z kościołem i jeziorem została w Polsce. Dwór, kilka minut drogi od kościoła, znalazł się w Niemczech. Nazwano go Kornlage. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W 1927 roku mieszkało tam 137 osób. [64](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/)
 
-Ksiądz Schulz miał na to własne wyjaśnienie. Gdy przyjechał biskup Okoniewski, powiedział mu, że „niezawodnie zawdzięczać należy” czci dla Matki Boskiej Częstochowskiej, „że Konarzyny zostały przy Polsce”. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Ksiądz Schulz miał na to własne wyjaśnienie. Gdy przyjechał biskup Okoniewski, ksiądz wskazał na obraz w głównym ołtarzu. Powiedział, że czci dla Matki Boskiej Częstochowskiej „niezawodnie zawdzięczać należy, że Konarzyny zostały przy Polsce i katolicyzmie”. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 Po obu stronach linii stanęły urzędy celne. Polski miał do granicy trzydzieści metrów, a do Kornlage pięćset. [69](https://polona.pl/preview/4395bf5b-6d3c-469b-8f67-9308b5465b10) [65](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) W dni powszednie granicę otwierano o ósmej rano, a w południe zamykano ją na przerwę. [68](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e)
 
@@ -296,7 +296,7 @@ Droga ze wsi do Chojnic, do własnego starostwa, przez pięć kilometrów biegł
 
 ### Krowy przechodzą
 
-Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W czterech miejscach, także w Groß Konarczyn, wolno było paść bydło na działkach po drugiej stronie i chodzić tam drogami bez przeszkód. [61](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) [62](https://archive.org/details/united-nations-treaty-series_1927_64_1-4)
+Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W czterech miejscach w tych stronach, także w Groß Konarczyn, wolno było paść bydło na działkach po drugiej stronie i chodzić tam drogami bez przeszkód. [61](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) [62](https://archive.org/details/united-nations-treaty-series_1927_64_1-4)
 
 ![Pastwiska przez granicę](assets/granica1926.webp)
 
@@ -326,7 +326,7 @@ Fragment artykułu Ignacego Markowskiego w „Czatach”. [74](https://polona.p
 
 ### Strażacy zza granicy
 
-Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomoc przyjechały dwa oddziały strażaków z Niemiec, drogą celną z Kornlage. Gdy opanowano ogień, wrócili „tą samą drogą do Niemiec pod nadzorem Straży Granicznej i urzędnika celnego”. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) Do wojny zostało niecałe osiem miesięcy.
+Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomoc przyjechały dwa oddziały strażaków z Niemiec, drogą celną z Kornlage. Gdy opanowano ogień, wrócili „tą samą drogą do Niemiec pod nadzorem Straży Granicznej i urzędnika celnego”. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) Do wojny zostało około ośmiu miesięcy.
 
 ![„Niemiecka straż pożarna przekracza granicę”](assets/pozar1939.webp)
 
