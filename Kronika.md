@@ -144,7 +144,7 @@ W lasach przy Konarzynach szkło robiono od dawna. Osadę „Glashütte Konarcz
 
 ### Poczta i sąd
 
-Wieś miała wtedy nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. W 1844 roku ogłosił on umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z Żychc. [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z Żychc. [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 ### Sąsiad z wojny secesyjnej
 
@@ -172,7 +172,7 @@ W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digital
 
 ### Remis i los
 
-W Prusach głosowano wtedy w trzech klasach, a w pierwszej byli najbogatsi. Przy wyborach do pruskiego sejmu, najpewniej jesienią 1882 roku, w Konarzynach oddano w niej cztery głosy. Dwa padły na karczmarza Klodzynskiego, dwa na kupca Todtenkopfa. Trzeba było głosować jeszcze raz. Zamiast tego pociągnięto los. Wygrał Todtenkopf, a sprawa trafiła potem do komisji sejmowej w Berlinie. Komisja uznała, że losować od razu nie było wolno. [36](https://www.digitale-sammlungen.de/de/view/bsb11502483?page=481)
+W dziewiętnastym wieku głosowano w Prusach w trzech klasach, a w pierwszej byli najbogatsi. Przy wyborach do pruskiego sejmu, najpewniej jesienią 1882 roku, w Konarzynach oddano w niej cztery głosy. Dwa padły na karczmarza Klodzynskiego, dwa na kupca Todtenkopfa. Trzeba było głosować jeszcze raz. Zamiast tego pociągnięto los. Wygrał Todtenkopf, a sprawa trafiła potem do komisji sejmowej w Berlinie. Komisja uznała, że losować od razu nie było wolno. [36](https://www.digitale-sammlungen.de/de/view/bsb11502483?page=481)
 
 ### Złocony cesarz
 
