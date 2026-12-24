@@ -72,7 +72,7 @@ Proboszcz Adam Mielaczewski miał ziemię w każdym z trzech pól wsi i prawo
 
 ### Długi chorążego
 
-Dwa lata później ten sam Mirosław oddał oba Konarzyny w zastaw jezuitom z Chojnic za siedem tysięcy [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). W 1636 roku sprzedał swoją część Wielkich Konarzyn i całe Małe Janowi Wąglikowskiemu za 50 tysięcy złotych, żeby spłacić długi, także po teściu. Nowy dziedzic sam się zadłużył. Po jego śmierci wdowa Ewa Anna spłacała gdańskich mieszczan, rajcę i kapitana twierdzy. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+W 1631 roku chorąży Mirosław Konarski oddał oba Konarzyny w zastaw jezuitom z Chojnic za siedem tysięcy [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). W 1636 roku sprzedał swoją część Wielkich Konarzyn i całe Małe Janowi Wąglikowskiemu za 50 tysięcy złotych, żeby spłacić długi, także po teściu. Nowy dziedzic sam się zadłużył. Po jego śmierci wdowa Ewa Anna spłacała gdańskich mieszczan, rajcę i kapitana twierdzy. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 Wieś przechodziła potem z rąk do rąk. W 1662 roku część Konarzyn kupił za 1300 złotych Jan Piotr Tuchołka. Tuchołkowie zostali tu przeszło sto lat. Mieszkali jednak w dworze w Giemłach. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
@@ -96,7 +96,7 @@ Mapa Schroettera: wieś nad małym jeziorem, obok Małe Konarzyny, na dole Brda.
 
 ### Ksiądz, który był ojcem
 
-Jego następca, Augustyn Wyczechowski, był wcześniej człowiekiem świeckim i miał co najmniej czworo dzieci. Zmarł 16 listopada 1812 roku. Kamień w kościele wystawiły mu właśnie one: Onufry, prezes sądu, Antoni, radca stanu, Ignacy, radca prokuratorii, i Tekla, panna. Napisały, że „godził zwaśnione umysły” i był „ojcem poświęcającym się dla szczęścia dzieci”. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Następca proboszcza Wendy, Augustyn Wyczechowski, był wcześniej człowiekiem świeckim i miał co najmniej czworo dzieci. Zmarł 16 listopada 1812 roku. Kamień w kościele wystawiły mu właśnie one: Onufry, prezes sądu, Antoni, radca stanu, Ignacy, radca prokuratorii, i Tekla, panna. Napisały, że „godził zwaśnione umysły” i był „ojcem poświęcającym się dla szczęścia dzieci”. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ![„Pozostałe dzieci”](assets/ksiadzojciec1812.webp)
 
@@ -218,7 +218,7 @@ Gazeta z Torunia o skradzionym stole. [46](https://archive.org/details/jbc.bj.
 
 ### List z Ameryki
 
-Dziesięć dni po tej notatce gazeta w Toruniu wydrukowała drugą historię z Konarzyn. Krawiec Lütz zniknął dziesięć lat wcześniej i zostawił długi. Samemu kupcowi sukna był winien 1900 marek. Teraz przysłał z Ameryki całą sumę z odsetkami. Pisał, że uratował syna milionera i ma dom mody z dwustu pracownikami. Przepraszał za zwłokę. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_171_160933) Czy historia z milionerem była prawdziwa, gazeta nie sprawdzała.
+W lipcu 1899 roku, dziesięć dni po notatce o bilardzie, gazeta w Toruniu wydrukowała drugą historię z Konarzyn. Krawiec Lütz zniknął dziesięć lat wcześniej i zostawił długi. Samemu kupcowi sukna był winien 1900 marek. Teraz przysłał z Ameryki całą sumę z odsetkami. Pisał, że uratował syna milionera i ma dom mody z dwustu pracownikami. Przepraszał za zwłokę. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_171_160933) Czy historia z milionerem była prawdziwa, gazeta nie sprawdzała.
 
 ![„Powieść z życia”](assets/krawiec1899.webp)
 
@@ -648,7 +648,7 @@ Osada należąca do folwarku w Konarzynach. Ludzie nazywali ją też Konarską 
 
 Tu był dwór dziedziców. Tu w 1629 roku spisano, co należy do kościoła i szkoły. [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer do dawnej granicy
 
