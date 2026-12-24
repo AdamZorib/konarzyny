@@ -648,7 +648,7 @@ Osada należąca do folwarku w Konarzynach. Ludzie nazywali ją też Konarską 
 
 Tu był dwór dziedziców. Tu w 1629 roku spisano, co należy do kościoła i szkoły. [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Nieżywięć](https://adamzorib.github.io/niezywiec/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer do dawnej granicy
 
