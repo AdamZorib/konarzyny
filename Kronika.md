@@ -144,7 +144,7 @@ W lasach przy Konarzynach szkło robiono od dawna. Osadę „Glashütte Konarcz
 
 ### Poczta i sąd
 
-W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z Żychc. [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z [Żychc](https://adamzorib.github.io/zychce/). [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 ### Sąsiad z wojny secesyjnej
 
@@ -648,7 +648,7 @@ Osada należąca do folwarku w Konarzynach. Ludzie nazywali ją też Konarską 
 
 Tu był dwór dziedziców. Tu w 1629 roku spisano, co należy do kościoła i szkoły. [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-**Kroniki okolicy** [Sąpolno](https://adamzorib.github.io/sapolno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Żychce](https://adamzorib.github.io/zychce/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Polnica](https://adamzorib.github.io/polnica/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Czarnoszyce](https://adamzorib.github.io/czarnoszyce/) · [Szczytno](https://adamzorib.github.io/szczytno/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Pakotulsko](https://adamzorib.github.io/pakotulsko/) · [Kiełpin](https://adamzorib.github.io/kielpin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer do dawnej granicy
 
