@@ -298,8 +298,6 @@ W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie
 
 W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kaszubski, a 200 niemiecki. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Za księdza Ulatowskiego 37 na 100 parafian spowiadało się po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 7 lutego 1909 roku nowy proboszcz, Alfons Schulz, założył polskie kółko rolnicze. Jego zastępcą został Piwonka. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
 
-W 1907 roku ktoś włamał się do nauczyciela Posta. Widziały to jego trzyletnia córka i trzynastoletnia służąca. Sąd w Człuchowie wezwał obie na świadków. Mała się rozpłakała, a potem poprosiła mamę, żeby iść do domu, bo jest głodna. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
-
 ### Trzy myszy
 
 Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy widzi na obrazie zaklętą królewnę i chce ją wybawić. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
@@ -315,6 +313,16 @@ Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystk
 Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+### Świadek jest głodny
+
+W czerwcu 1907 roku gazeta opisała niezwykłego świadka. Jakiś czas wcześniej ktoś włamał się do mieszkania nauczyciela Posta w Konarzynach. Widziały to dwie osoby: trzynastoletnia służąca i córeczka nauczyciela, która miała trzy lata. Obie wezwano do sądu w Człuchowie, razem z nauczycielem i jego żoną. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
+
+Mała najpierw się rozpłakała i trzeba ją było uspokajać. Potem przesłuchanie ją znudziło. Poprosiła mamę, żeby poszły do domu, bo jest głodna. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353) Czy złodzieja złapano, nie wiemy.
+
+### Walec na szosie
+
+W czerwcu 1907 roku w Konarzynach pracował walec drogowy. Stajenny von Brodzinski był zatrudniony w firmie budowlanej Polensky i Zöllner. Miał dwadzieścia siedem lat i niedługo miał się żenić. Upadł przed walcem i zginął na miejscu. [120](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0)
 
 ### Do huty nad Renem
 
@@ -543,6 +551,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 III 1900** — Odpust, o który potem pytał sąd. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
 
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
+
+**VI 1907** — Trzyletnia dziewczynka świadkiem w sądzie. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
 
 **1908** — Leo Diker wyjeżdża do huty nad Renem. [119](https://archive.org/details/Unsere_ATH_1970_N12)
 
@@ -1160,6 +1170,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [„Unsere ATH”, gazeta zakładowa, Duisburg, nr 12, 1970](https://archive.org/details/Unsere_ATH_1970_N12) · DE  
    Notatka o diamentowym weselu Leo Dikera, urodzonego w 1884 roku w „Konarczyn, Kreis Schlochau”. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Thorner Zeitung, 16 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0) · DE  
+   Wiadomość o śmierci stajennego przy budowie szosy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
