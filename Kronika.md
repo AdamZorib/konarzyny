@@ -70,9 +70,9 @@ Dokument Mirosława Konarskiego, po polsku, wydany drukiem w 1906 roku. [15](h
 
 Proboszcz Adam Mielaczewski miał ziemię w każdym z trzech pól wsi i prawo do ryb. Przy jazie w Ostrowie mógł brać „wszelką rybę”. Jednego mu zabroniono: stawiać żak, czyli pułapkę, na węgorze. W Wielkich Konarzynach Mirosław miał wtedy sześciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur), w Małych ośmiu. Resztę Wielkich trzymali sąsiedzi: Czarnicki i Platowie. [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-### Długi chorążego
+### Długi Konarskiego
 
-W 1631 roku chorąży Mirosław Konarski oddał oba Konarzyny w zastaw jezuitom z Chojnic za siedem tysięcy [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). W 1636 roku sprzedał swoją część Wielkich Konarzyn i całe Małe Janowi Wąglikowskiemu za 50 tysięcy złotych, żeby spłacić długi, także po teściu. Nowy dziedzic sam się zadłużył. Po jego śmierci wdowa Ewa Anna spłacała gdańskich mieszczan, rajcę i kapitana twierdzy. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+W 1631 roku Mirosław Konarski, wtedy już podkomorzy malborski, oddał oba Konarzyny w zastaw jezuitom z Chojnic za siedem tysięcy [florenów](https://adamzorib.github.io/czarne/slownik.html#floren). W 1636 roku sprzedał swoją część Wielkich Konarzyn i całe Małe Janowi Wąglikowskiemu za 50 tysięcy złotych, żeby spłacić długi, także po teściu. Nowy dziedzic sam się zadłużył. Po jego śmierci wdowa Ewa Anna spłacała gdańskich mieszczan, rajcę i kapitana twierdzy. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 Wieś przechodziła potem z rąk do rąk. W 1662 roku część Konarzyn kupił za 1300 złotych Jan Piotr Tuchołka. Tuchołkowie zostali tu przeszło sto lat. Mieszkali jednak w dworze w Giemłach. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
