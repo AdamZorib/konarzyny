@@ -12,7 +12,7 @@ Ksiądz Stanisław Kujot sądził, że od konarów, czyli ludzi, którzy pilnowa
 
 ### Kubek z długim uchem
 
-We wrześniu 1895 roku nauczyciel Esch odkopał na ziemi plebana grób z kamiennych płyt. Stały w nim trzy urny. Największa miała wzór z rytych linii i małych odcisków w kształcie sierpa. Był tam też kubek z bardzo długim uchem. Esch oddał wszystko muzeum w Gdańsku. [10](https://www.digitale-sammlungen.de/de/view/bsb11734342?page=313) Piętnaście lat później główny nauczyciel Albert Esch, najpewniej ten sam, dostał order. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_178_165305)
+We wrześniu 1895 roku nauczyciel Esch odkopał na ziemi plebana grób z kamiennych płyt. Stały w nim trzy urny. Największa miała wzór z rytych linii i małych odcisków w kształcie sierpa. Był tam też kubek z bardzo długim uchem. Esch oddał wszystko muzeum w Gdańsku. [10](https://www.digitale-sammlungen.de/de/view/bsb11734342?page=313) Piętnaście lat później główny nauczyciel Albert Esch, najpewniej ten sam, dostał order. [57](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_178_165305)
 
 ![Kubek z długim uchem](assets/grob1895.webp)
 
@@ -80,6 +80,8 @@ Wieś przechodziła potem z rąk do rąk. W 1662 roku część Konarzyn kupi�
 
 Na początku XVIII wieku drewniany kościół spłonął. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Murowany zbudował Piotr Tuchołka. Prace trwały od 1731 do 1744 roku. [7](https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Konarzynach) Inne opracowanie podaje rok 1742. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Pamiątką po dziedzicu był herb Korzbok, z karpiami, umieszczony przy organach. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) W kościele jest też dzwon z 1749 roku i srebrny kielich z 1636 roku. Ktoś wyrył na nim 36 liter. Najpewniej to inicjały ludzi, którzy się na niego złożyli. [7](https://pl.wikipedia.org/wiki/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Awi%C4%99tych_Aposto%C5%82%C3%B3w_Piotra_i_Paw%C5%82a_w_Konarzynach)
 
+W 1760 roku pracował w Konarzynach malarz kościelny Jan Bliźniewski. Rok wcześniej kościół w [Brzeźnie Szlacheckim](https://adamzorib.github.io/brzezno-szlacheckie/#grzyb1760) pomalował Jan Bliźniarski. To pewnie ten sam człowiek. [104](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf)
+
 ### Sprzedaż z ludźmi
 
 13 kwietnia 1764 roku Piotr Tuchołka sprzedał dobra Michałowi Skórzewskiemu za 123 tysiące złotych pruskich. W cenie byli poddani obojga płci, „nawet tych jeszcze, którzy już pouciekali”. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Tuchołka przekazał też spis starych papierów rodzinnych. Dzięki tej liście znamy większość tego, co wyżej napisano o Konarskich, bo same papiery przeważnie zaginęły. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
@@ -104,9 +106,9 @@ Napis z kamienia księdza Wyczechowskiego, przepisany w 1906 roku. [19](https
 
 ### „Zapomną o tobie”
 
-14 grudnia 1788 roku proboszcz Wyczechowski założył bractwo pogrzebowe. „Nie ubezpieczay się na Krewnych y Przyiacioł twoich, bo nad spodziewanie twoie zapomną o tobie”, ostrzegał regulamin słowami Tomasza a Kempis, średniowiecznego zakonnika. Każdy dawał na początek tynfa, czyli srebrną monetę, i funt wosku. Potem płacił co roku na Wielkanoc jednego tynfa. Kto przestał, tracił wszystko, co wpłacił. Za to po śmierci członka miano odprawić dwadzieścia mszy. Świece na pogrzeb były za darmo, bo wosk już dał. [84](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+14 grudnia 1788 roku proboszcz Wyczechowski założył bractwo pogrzebowe. „Nie ubezpieczay się na Krewnych y Przyiacioł twoich, bo nad spodziewanie twoie zapomną o tobie”, ostrzegał regulamin słowami Tomasza a Kempis, średniowiecznego zakonnika. Każdy dawał na początek tynfa, czyli srebrną monetę, i funt wosku. Potem płacił co roku na Wielkanoc jednego tynfa. Kto przestał, tracił wszystko, co wpłacił. Za to po śmierci członka miano odprawić dwadzieścia mszy. Świece na pogrzeb były za darmo, bo wosk już dał. [86](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-Chorągiew bractwa z 1790 roku znalazła się dopiero latem 1992 roku, na poddaszu kościoła. Trafiła do muzeum we Wdzydzach. [84](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+Chorągiew bractwa z 1790 roku znalazła się dopiero latem 1992 roku, na poddaszu kościoła. Trafiła do muzeum we Wdzydzach. [86](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 ### Pogrzeb kości
 
@@ -154,7 +156,7 @@ W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który 
 
 ### Sąsiad z wojny secesyjnej
 
-W 1867 roku majątek w pobliskich Żychcach kupił Johann Heros von Borcke. Miał prawie dwa metry wzrostu i niezwykłą przeszłość. Pięć lat wcześniej popłynął do Ameryki i zaciągnął się do kawalerii Południa. Nie znał angielskiego, a papiery stracił po drodze. Generał Stuart i tak go przyjął. W 1863 roku pod Middleburgiem kula trafiła go w szyję. Przeżył. [99](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po 1878 roku Żychce sprzedał. Dziś to wieś w gminie Konarzyny.
+W 1867 roku majątek w pobliskich Żychcach kupił Johann Heros von Borcke. Miał prawie dwa metry wzrostu i niezwykłą przeszłość. Pięć lat wcześniej popłynął do Ameryki i zaciągnął się do kawalerii Południa. Nie znał angielskiego, a papiery stracił po drodze. Generał Stuart i tak go przyjął. W 1863 roku pod Middleburgiem kula trafiła go w szyję. Przeżył. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po 1878 roku Żychce sprzedał. Dziś to wieś w gminie Konarzyny.
 
 ## 1871–1918 · Złoty cesarz, bilard i kamienie
 
@@ -212,7 +214,7 @@ Notatka z toruńskiej gazety, 6 maja. [42](https://archive.org/details/jbc.bj.u
 
 Prezes rejencji chwali ucznia krawieckiego Kontka. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
 
-W 1896 roku powstała we wsi ochotnicza straż pożarna. Prezesem był Franciszek Chirkowski, naczelnikiem Juliusz Zaremba. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+W 1896 roku powstała we wsi ochotnicza straż pożarna. Prezesem był Franciszek Chirkowski, naczelnikiem Juliusz Zaremba. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
 ### Bilard w życie
 
@@ -250,101 +252,105 @@ W niedzielę 17 czerwca 1900 roku, tydzień po wielkich rozruchach w Chojnica
 
 Berlińskie pismo o napadzie na sklep Todtenkopfa. Drukarz wpisał lipiec zamiast czerwca. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
-Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf z Konarzyn został prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf z Konarzyn został prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+
+W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie stracili cały dobytek. W niebezpieczeństwie było życie staruszki i sześciorga dzieci. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_176_163748)
 
 ### Zabita przed procesem
 
-5 lutego 1903 roku rzeźnik Kujawski zabił w Konarzynach żonę gospodarza Bettina. Miała zeznawać przeciw niemu w sądzie. Dwa dni później złapano go w Chojnicach. [52](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370371)
+5 lutego 1903 roku rzeźnik Kujawski zabił w Konarzynach żonę gospodarza Bettina. Miała zeznawać przeciw niemu w sądzie. Dwa dni później złapano go w Chojnicach. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370371)
 
 ### Trzy języki
 
-W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kaszubski, a 200 niemiecki. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Za księdza Ulatowskiego 37 na 100 parafian spowiadało się po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 7 lutego 1909 roku nowy proboszcz, Alfons Schulz, założył polskie kółko rolnicze. Jego zastępcą został Piwonka. [54](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
+W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kaszubski, a 200 niemiecki. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Za księdza Ulatowskiego 37 na 100 parafian spowiadało się po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 7 lutego 1909 roku nowy proboszcz, Alfons Schulz, założył polskie kółko rolnicze. Jego zastępcą został Piwonka. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
+
+W 1907 roku ktoś włamał się do nauczyciela Posta. Widziały to jego trzyletnia córka i trzynastoletnia służąca. Sąd w Człuchowie wezwał obie na świadków. Mała się rozpłakała, a potem poprosiła mamę, żeby iść do domu, bo jest głodna. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
 
 ### Trzy myszy
 
-Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy widzi na obrazie zaklętą królewnę i chce ją wybawić. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy widzi na obrazie zaklętą królewnę i chce ją wybawić. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ![Baśń zapisana w Konarzynach](assets/bajka1924.webp)
 
-Nagłówek i początek baśni w zapisie Friedricha Lorentza. Znaki oddają wymowę opowiadającego. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Nagłówek i początek baśni w zapisie Friedricha Lorentza. Znaki oddają wymowę opowiadającego. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystko i kamienieje. Ożywia go dopiero krew małego synka jego brata. Potem sam ożywia dziecko trzema znakami krzyża, zrobionymi mieczem. Ale póki chłopiec żył, miał czerwony krąg wkoło szyi, kończy opowiadający. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) Podobną baśń o wiernym Janie wydrukowali w 1819 roku bracia Grimm. [100](https://pl.wikipedia.org/wiki/Wierny_Jan) Zbiór Lorentza ukazał się w 1924 roku. Wieś opisano w nim jeszcze jako część powiatu człuchowskiego, więc baśń zapisano najpewniej przed 1920 rokiem.
+Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystko i kamienieje. Ożywia go dopiero krew małego synka jego brata. Potem sam ożywia dziecko trzema znakami krzyża, zrobionymi mieczem. Ale póki chłopiec żył, miał czerwony krąg wkoło szyi, kończy opowiadający. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) Podobną baśń o wiernym Janie wydrukowali w 1819 roku bracia Grimm. [102](https://pl.wikipedia.org/wiki/Wierny_Jan) Zbiór Lorentza ukazał się w 1924 roku. Wieś opisano w nim jeszcze jako część powiatu człuchowskiego, więc baśń zapisano najpewniej przed 1920 rokiem.
 
 ### Latający okręt i wilk w przerębli
 
-Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
-Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ### Roman Piwonka
 
-Z dworu poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Zginął 20 listopada 1914 roku. [57](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
+Z dworu poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Zginął 20 listopada 1914 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
 
 ## 1918–1945 · Granica tuż za kościołem
 
 ### Ksiądz Schulz
 
-6 grudnia 1918 roku powstała w Konarzynach Polska Rada Ludowa na cały powiat człuchowski. Przewodniczył jej proboszcz Alfons Schulz. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Pojechał też na polski sejm do Poznania. [59](https://polona.pl/preview/ee64c7dd-ee2f-4322-90b5-69bfb1d13dbd) Niemcy trzymali go w areszcie od 25 stycznia do 24 marca 1919 roku. Próbowali go też porwać żołnierze Grenzschutzu, niemieckiej straży na granicy. Ksiądz uciekł do Chojnic i się ukrył. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+6 grudnia 1918 roku powstała w Konarzynach Polska Rada Ludowa na cały powiat człuchowski. Przewodniczył jej proboszcz Alfons Schulz. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Pojechał też na polski sejm do Poznania. [61](https://polona.pl/preview/ee64c7dd-ee2f-4322-90b5-69bfb1d13dbd) Niemcy trzymali go w areszcie od 25 stycznia do 24 marca 1919 roku. Próbowali go też porwać żołnierze Grenzschutzu, niemieckiej straży na granicy. Ksiądz uciekł do Chojnic i się ukrył. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### Wieś w Polsce, dwór w Niemczech
 
-Traktat pokojowy zostawił Konarzyny Polsce, a [Sąpolno](https://adamzorib.github.io/sapolno/) Niemcom. [60](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Granicę wytyczano w terenie w 1920 roku. Ksiądz Schulz był przy tym w komisji. [58](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) W końcu linia przeszła tuż za ostatnimi domami. Wieś z kościołem i jeziorem została w Polsce. Dwór, kilka minut drogi od kościoła, znalazł się w Niemczech. Nazwano go Kornlage. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W 1927 roku mieszkało tam 137 osób. [64](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/)
+Traktat pokojowy zostawił Konarzyny Polsce, a [Sąpolno](https://adamzorib.github.io/sapolno/) Niemcom. [62](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Granicę wytyczano w terenie w 1920 roku. Ksiądz Schulz był przy tym w komisji. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) W końcu linia przeszła tuż za ostatnimi domami. Wieś z kościołem i jeziorem została w Polsce. Dwór, kilka minut drogi od kościoła, znalazł się w Niemczech. Nazwano go Kornlage. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W 1927 roku mieszkało tam 137 osób. [66](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/)
 
 Ksiądz Schulz miał na to własne wyjaśnienie. Gdy przyjechał biskup Okoniewski, ksiądz wskazał na obraz w głównym ołtarzu. Powiedział, że czci dla Matki Boskiej Częstochowskiej „niezawodnie zawdzięczać należy, że Konarzyny zostały przy Polsce i katolicyzmie”. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
-Po obu stronach linii stanęły urzędy celne. Polski miał do granicy trzydzieści metrów, a do Kornlage pięćset. [69](https://polona.pl/preview/4395bf5b-6d3c-469b-8f67-9308b5465b10) [65](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) W dni powszednie granicę otwierano o ósmej rano, a w południe zamykano ją na przerwę. [68](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e)
+Po obu stronach linii stanęły urzędy celne. Polski miał do granicy trzydzieści metrów, a do Kornlage pięćset. [71](https://polona.pl/preview/4395bf5b-6d3c-469b-8f67-9308b5465b10) [67](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) W dni powszednie granicę otwierano o ósmej rano, a w południe zamykano ją na przerwę. [70](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e)
 
 ![Ślad dawnej granicy](assets/mapa1940.webp)
 
-Na mapie jeszcze widać linię graniczną. Po jej lewej stronie dwór Kornlage i „Zollamt”, urząd celny, po prawej wieś. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Na mapie jeszcze widać linię graniczną. Po jej lewej stronie dwór Kornlage i „Zollamt”, urząd celny, po prawej wieś. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 Droga ze wsi do Chojnic, do własnego starostwa, przez pięć kilometrów biegła teraz przez Niemcy. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### „Pani wygrała bitwę”
 
-Dlaczego dwór został w Niemczech? Opowiadano o tym tak. Majątkiem zajmował się wtedy kuzyn właściciela, Waldemar, z żoną Cesirą, Włoszką. Komisją, która wytyczała granicę, kierował francuski generał. Miał pod sobą włoskiego pułkownika. Okazało się, że pułkownik zna jej rodzinę. Linia przeszła tuż przy dworskim warzywniaku. „Madame gagné la bataille”, powiedział Cesirze właściciel, Hans Scheunemann. To znaczy: pani wygrała bitwę. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Czy pułkownik naprawdę o czymś zdecydował, nie wiemy.
+Dlaczego dwór został w Niemczech? Opowiadano o tym tak. Majątkiem zajmował się wtedy kuzyn właściciela, Waldemar, z żoną Cesirą, Włoszką. Komisją, która wytyczała granicę, kierował francuski generał. Miał pod sobą włoskiego pułkownika. Okazało się, że pułkownik zna jej rodzinę. Linia przeszła tuż przy dworskim warzywniaku. „Madame gagné la bataille”, powiedział Cesirze właściciel, Hans Scheunemann. To znaczy: pani wygrała bitwę. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Czy pułkownik naprawdę o czymś zdecydował, nie wiemy.
 
 ### Krowy przechodzą
 
-Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W czterech miejscach w tych stronach, także w Groß Konarczyn, wolno było paść bydło na działkach po drugiej stronie i chodzić tam drogami bez przeszkód. [61](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) [62](https://archive.org/details/united-nations-treaty-series_1927_64_1-4)
+Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W czterech miejscach w tych stronach, także w Groß Konarczyn, wolno było paść bydło na działkach po drugiej stronie i chodzić tam drogami bez przeszkód. [63](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) [64](https://archive.org/details/united-nations-treaty-series_1927_64_1-4)
 
 ![Pastwiska przez granicę](assets/granica1926.webp)
 
-Umowa polsko-niemiecka. Pod literą c Groß Konarczyn i trzy inne miejsca. [61](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39)
+Umowa polsko-niemiecka. Pod literą c Groß Konarczyn i trzy inne miejsca. [63](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39)
 
 ### Knur w nagrodę
 
-W maju 1930 roku na zebranie kółka rolniczego przyszło 150 osób. Założono spółdzielnię „Gęś Pomorska” i zapisały się do niej 32 osoby. Namawiano też do uprawy wikliny, ale zgłosiło się tylko kilku rolników. W czerwcu rozdano nagrody za tucz świń. Zwyciężczyni z Konarzynek dostała rasowego knura. [82](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
+W maju 1930 roku na zebranie kółka rolniczego przyszło 150 osób. Założono spółdzielnię „Gęś Pomorska” i zapisały się do niej 32 osoby. Namawiano też do uprawy wikliny, ale zgłosiło się tylko kilku rolników. W czerwcu rozdano nagrody za tucz świń. Zwyciężczyni z Konarzynek dostała rasowego knura. [84](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
 ### Ten sam cokół
 
-Granitowy cokół po cesarzu stał dalej. 16 października 1932 roku odsłonięto na nim pomnik Józefa Piłsudskiego. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Ufundowali go mieszkańcy z pomocą Straży Granicznej. Na uroczystość przyjechał wojewoda. [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+Granitowy cokół po cesarzu stał dalej. 16 października 1932 roku odsłonięto na nim pomnik Józefa Piłsudskiego. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Ufundowali go mieszkańcy z pomocą Straży Granicznej. Na uroczystość przyjechał wojewoda. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
 ### Zielone mundury
 
-W Konarzynach był komisariat Straży Granicznej. Kierował nim Kazimierz Kociatkiewicz. [63](https://pl.wikipedia.org/wiki/Komisariat_Stra%C5%BCy_Granicznej_%E2%80%9EKonarzyny%E2%80%9D) W 1931 roku założył orkiestrę. „Napewno zadziwi kolegów z innych Komisarjatów, że w Komisarjacie Konarzyny mamy własną orkiestrę”, chwalił się strażnik Ignacy Markowski. Grali w niej prawdziwi strażnicy, a nie „ubierani w mundury cywile”. [74](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
+W Konarzynach był komisariat Straży Granicznej. Kierował nim Kazimierz Kociatkiewicz. [65](https://pl.wikipedia.org/wiki/Komisariat_Stra%C5%BCy_Granicznej_%E2%80%9EKonarzyny%E2%80%9D) W 1931 roku założył orkiestrę. „Napewno zadziwi kolegów z innych Komisarjatów, że w Komisarjacie Konarzyny mamy własną orkiestrę”, chwalił się strażnik Ignacy Markowski. Grali w niej prawdziwi strażnicy, a nie „ubierani w mundury cywile”. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
 ![Orkiestra z prawdziwych strażników](assets/komisariat1935.webp)
 
-Fragment artykułu Ignacego Markowskiego w „Czatach”. [74](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
+Fragment artykułu Ignacego Markowskiego w „Czatach”. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
-26 czerwca 1933 roku przyjechał wojewoda Stefan Kirtiklis. Na granicy gminy czekał wójt, baron Lerchenfeld z Żychc. Wojewoda przesiadł się z samochodu do powozu. Obok jechali na siwych koniach jeźdźcy w strojach kaszubskich. Straż ustawiła na tę okazję trzy bramy triumfalne. [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8) [67](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+26 czerwca 1933 roku przyjechał wojewoda Stefan Kirtiklis. Na granicy gminy czekał wójt, baron Lerchenfeld z Żychc. Wojewoda przesiadł się z samochodu do powozu. Obok jechali na siwych koniach jeźdźcy w strojach kaszubskich. Straż ustawiła na tę okazję trzy bramy triumfalne. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8) [69](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ![Raport dla wojewody](assets/wojewoda1933.webp)
 
-26 czerwca. Podkomisarz Kociatkiewicz przed wojewodą Kirtiklisem. Zdjęcie z pisma „Czaty”. [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+26 czerwca. Podkomisarz Kociatkiewicz przed wojewodą Kirtiklisem. Zdjęcie z pisma „Czaty”. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
 ### Dwie gwiazdki
 
-6 stycznia 1935 roku żony strażników urządziły gwiazdkę dla dzieci ze swoich rodzin. „Gwiazdor” obdarował osiemdziesięcioro. Dla pięćdziesięciorga najbiedniejszych dzieci zrobiono gwiazdkę osobno, na placówkach blisko ich domów. Nie miały butów ani ciepłych ubrań, żeby przyjść do wsi. [74](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
+6 stycznia 1935 roku żony strażników urządziły gwiazdkę dla dzieci ze swoich rodzin. „Gwiazdor” obdarował osiemdziesięcioro. Dla pięćdziesięciorga najbiedniejszych dzieci zrobiono gwiazdkę osobno, na placówkach blisko ich domów. Nie miały butów ani ciepłych ubrań, żeby przyjść do wsi. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
 ### Strażacy zza granicy
 
-Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomoc przyjechały dwa oddziały strażaków z Niemiec, drogą celną z Kornlage. Gdy opanowano ogień, wrócili „tą samą drogą do Niemiec pod nadzorem Straży Granicznej i urzędnika celnego”. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) Do wojny zostało około ośmiu miesięcy.
+Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomoc przyjechały dwa oddziały strażaków z Niemiec, drogą celną z Kornlage. Gdy opanowano ogień, wrócili „tą samą drogą do Niemiec pod nadzorem Straży Granicznej i urzędnika celnego”. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) Do wojny zostało około ośmiu miesięcy.
 
 ![„Niemiecka straż pożarna przekracza granicę”](assets/pozar1939.webp)
 
-Notatka z „Czat” z 10 stycznia. W treści omyłkowo „straż graniczna”. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+Notatka z „Czat” z 10 stycznia. W treści omyłkowo „straż graniczna”. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
 
 ### 1 września 1939 roku
 
@@ -352,11 +358,11 @@ O 5:30 strażnicy zauważyli Niemców i oddali pierwsze strzały. Niemiecki ba
 
 ### Co się z nimi stało
 
-Ksiądz Schulz odszedł z Konarzyn w 1931 roku do Subków. Był senatorem. 25 czerwca 1940 roku zamordowano go w obozie Stutthof. [58](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) Porucznik Marciniak trafił do tego samego obozu w 1944 roku i tam najpewniej zmarł. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kazimierz Kociatkiewicz, ten od orkiestry, zginął w Katyniu. [98](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Ksiądz Schulz odszedł z Konarzyn w 1931 roku do Subków. Był senatorem. 25 czerwca 1940 roku zamordowano go w obozie Stutthof. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) Porucznik Marciniak trafił do tego samego obozu w 1944 roku i tam najpewniej zmarł. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kazimierz Kociatkiewicz, ten od orkiestry, zginął w Katyniu. [100](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 ### Msza na czółnie
 
-Z Konarzyn pochodził też ksiądz Franciszek Wołoszyk. Ukrywał się z partyzantami „Gryfa Pomorskiego” nad jeziorem Wdzydze. Pewnego sierpniowego wieczoru 1943 roku na wyspę Wielki Ostrów podpłynęły łodzie z okolicznych gospodarstw. Zebrało się ponad sto osób. Ksiądz odprawił mszę. Ołtarzem było czółno odwrócone dnem do góry. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544)
+Z Konarzyn pochodził też ksiądz Franciszek Wołoszyk. Ukrywał się z partyzantami „Gryfa Pomorskiego” nad jeziorem Wdzydze. Pewnego sierpniowego wieczoru 1943 roku na wyspę Wielki Ostrów podpłynęły łodzie z okolicznych gospodarstw. Zebrało się ponad sto osób. Ksiądz odprawił mszę. Ołtarzem było czółno odwrócone dnem do góry. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544)
 
 ### Agent z diamentem w podszewce
 
@@ -370,9 +376,9 @@ W 1944 roku przy drodze do Sąpolna Niemcy ustawili dwa radary. Obsługiwało 
 
 ### Okienko w piwnicy
 
-Ostatnim wójtem przed wojną był Jan Tyborski z Konarzynek. W nocy przed 1 września 1939 roku spalił z woźnym tajne akta i listy członków polskich organizacji. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+Ostatnim wójtem przed wojną był Jan Tyborski z Konarzynek. W nocy przed 1 września 1939 roku spalił z woźnym tajne akta i listy członków polskich organizacji. [87](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
-W 1945 roku, wkrótce po wejściu Armii Czerwonej, żołnierze zażądali od niego alkoholu. Nie dostali go. Wrzucili więc Tyborskiego do piwnicy i przycisnęli właz ciężką beczką. Rodzina zawiadomiła milicję i doszło do strzelaniny. Tyborski poluzował tymczasem scyzorykiem cegły przy małym okienku. O zmroku uciekł i przenocował w stogu słomy. Potem ktoś wymalował mu na bramie czerwoną farbą: „Uwaga! Tu mieszka kułak”. Tak nowa władza nazywała bogatszych gospodarzy. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
+W 1945 roku, wkrótce po wejściu Armii Czerwonej, żołnierze zażądali od niego alkoholu. Nie dostali go. Wrzucili więc Tyborskiego do piwnicy i przycisnęli właz ciężką beczką. Rodzina zawiadomiła milicję i doszło do strzelaniny. Tyborski poluzował tymczasem scyzorykiem cegły przy małym okienku. O zmroku uciekł i przenocował w stogu słomy. Potem ktoś wymalował mu na bramie czerwoną farbą: „Uwaga! Tu mieszka kułak”. Tak nowa władza nazywała bogatszych gospodarzy. [87](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf)
 
 ### Echo w studni
 
@@ -380,43 +386,43 @@ W 1945 roku sprowadziła się tu rodzina z Kosobud. Ludwika Kosikowska miała
 
 ### Kto wyjechał
 
-W 1947 roku władze liczyły w Konarzynach jeszcze 180 osób z niemieckiej listy narodowościowej. Do 1949 roku wyjechali wszyscy, którym nie przywrócono polskich praw. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Pierwszą polską szkołę w Przechlewie otworzył już 10 września 1945 roku Franciszek Gospodarek, urodzony w Konarzynach w 1913 roku. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) Od 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), a od reformy z 1972 roku gminy. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+W 1947 roku władze liczyły w Konarzynach jeszcze 180 osób z niemieckiej listy narodowościowej. Do 1949 roku wyjechali wszyscy, którym nie przywrócono polskich praw. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Pierwszą polską szkołę w Przechlewie otworzył już 10 września 1945 roku Franciszek Gospodarek, urodzony w Konarzynach w 1913 roku. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) Od 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada), a od reformy z 1972 roku gminy. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### Figura z ukrycia
 
-W 1936 roku rzeźbiarz Teodor Pliński zrobił dla Konarzyn figurę Chrystusa. Według umowy miał postawić pomnik za 440 złotych. Cała budowa kosztowała 703 złote. Zapłacili za nią mieszkańcy parafii. We wrześniu 1939 roku Niemcy usunęli figurę. Zniszczono też cokół i płaskorzeźby. Według Władysława Stanisławskiego, autora planu wsi, mieszkańcy ukryli figurę. W 1948 roku pomnik stanął znowu, skromniejszy. Z tyłu widać napis „1948 F. J.”, najpewniej podpis murarza Franciszka Jeżewskiego. Najpewniej stoi tam ta sama figura. [81](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf)
+W 1936 roku rzeźbiarz Teodor Pliński zrobił dla Konarzyn figurę Chrystusa. Według umowy miał postawić pomnik za 440 złotych. Cała budowa kosztowała 703 złote. Zapłacili za nią mieszkańcy parafii. We wrześniu 1939 roku Niemcy usunęli figurę. Zniszczono też cokół i płaskorzeźby. Według Władysława Stanisławskiego, autora planu wsi, mieszkańcy ukryli figurę. W 1948 roku pomnik stanął znowu, skromniejszy. Z tyłu widać napis „1948 F. J.”, najpewniej podpis murarza Franciszka Jeżewskiego. Najpewniej stoi tam ta sama figura. [83](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf)
 
 ### Dwór wraca
 
-Po wojnie granica państwa zniknęła, ale wieś i dwór dalej były osobno. Wieś leżała w powiecie chojnickim, a dawny dwór w człuchowskim, w innym województwie i w gminie Przechlewo. W 1948 roku zapisano go jako majątek Konarzynki. [70](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1950 roku dostał nazwę Korne. [71](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Później Korne przyłączono do wsi Konarzyny, a od 2024 roku jest osobną wsią. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kiedy dokładnie wróciło, nie ustaliliśmy.
+Po wojnie granica państwa zniknęła, ale wieś i dwór dalej były osobno. Wieś leżała w powiecie chojnickim, a dawny dwór w człuchowskim, w innym województwie i w gminie Przechlewo. W 1948 roku zapisano go jako majątek Konarzynki. [72](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1950 roku dostał nazwę Korne. [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Później Korne przyłączono do wsi Konarzyny, a od 2024 roku jest osobną wsią. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kiedy dokładnie wróciło, nie ustaliliśmy.
 
 ### Kolorowy płot
 
-13 maja 1967 roku przez gromadę Konarzyny jechał Wyścig Pokoju, wielki wyścig kolarski. Kolarze pędzili szosą z Chojnic do Bytowa. Mieszkańcy wspominają, że władza kazała posprzątać podwórka i odnowić domy. Brzydkie stodoły trzeba było czasem rozebrać. „Płot naszej szkoły był kolorowy. Takiego innego święta z czasu mojej nauki szkolnej nie pamiętam”, wspominał dawny uczeń z Zielonej Chociny. W Zielonej Hucie cała wieś wyszła na szosę. [86](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf)
+13 maja 1967 roku przez gromadę Konarzyny jechał Wyścig Pokoju, wielki wyścig kolarski. Kolarze pędzili szosą z Chojnic do Bytowa. Mieszkańcy wspominają, że władza kazała posprzątać podwórka i odnowić domy. Brzydkie stodoły trzeba było czasem rozebrać. „Płot naszej szkoły był kolorowy. Takiego innego święta z czasu mojej nauki szkolnej nie pamiętam”, wspominał dawny uczeń z Zielonej Chociny. W Zielonej Hucie cała wieś wyszła na szosę. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf)
 
 ### 283 dni
 
-Pod koniec lat siedemdziesiątych wieś zbudowała sobie szkołę. Od pierwszego wykopu do przecięcia wstęgi minęły 283 dni. Połowę wartości stanowiła praca mieszkańców. Jeszcze w czasie budowy Ciecholewy, „trochę z zazdrości”, zaczęły po cichu robić drogę. Potem Żychce postawiły sklep ze świetlicą. „To żadna wielka filozofia”, tłumaczył naczelnik gminy Mieczysław Pruski. „Trzeba iść za ciosem”. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) W 1984 roku mieszkańcy gminy wypracowali społecznie najwięcej w województwie, ponad sześć tysięcy złotych na osobę. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
+Pod koniec lat siedemdziesiątych wieś zbudowała sobie szkołę. Od pierwszego wykopu do przecięcia wstęgi minęły 283 dni. Połowę wartości stanowiła praca mieszkańców. Jeszcze w czasie budowy Ciecholewy, „trochę z zazdrości”, zaczęły po cichu robić drogę. Potem Żychce postawiły sklep ze świetlicą. „To żadna wielka filozofia”, tłumaczył naczelnik gminy Mieczysław Pruski. „Trzeba iść za ciosem”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) W 1984 roku mieszkańcy gminy wypracowali społecznie najwięcej w województwie, ponad sześć tysięcy złotych na osobę. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
 ### Prosiak dla Gierka
 
-W 1979 roku przez Konarzyny przejeżdżali Edward Gierek, najważniejszy człowiek w państwie, i premier Piotr Jaroszewicz. Dwa dni wcześniej było już wiadomo, że się nie zatrzymają. Pewien rolnik i tak upiekł prosiaka. Stanął z nim na szosie i czekał, bo może goście będą głodni. [87](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Co się stało z prosiakiem, nie wiemy.
+W 1979 roku przez Konarzyny przejeżdżali Edward Gierek, najważniejszy człowiek w państwie, i premier Piotr Jaroszewicz. Dwa dni wcześniej było już wiadomo, że się nie zatrzymają. Pewien rolnik i tak upiekł prosiaka. Stanął z nim na szosie i czekał, bo może goście będą głodni. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Co się stało z prosiakiem, nie wiemy.
 
 ### Dwa tramwaje za krowę
 
-W Zielonej Hucie, wsi obok Konarzyn, stały przy szosie dwa tramwaje. Zbudowano je w 1927 roku. Jeździły po Łodzi, potem trafiły do Bydgoszczy, a na koniec były altankami w ośrodku wczasowym. W latach siedemdziesiątych mieszkaniec wsi, który zajmował się handlem, dał za nie, jak opowiada rodzina, „krowę”. Potrzebował magazynu na zboże i drewno. W grudniu 2022 roku wagony wróciły do Łodzi, do miłośników starych tramwajów. Podróż trwała dwa dni. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf)
+W Zielonej Hucie, wsi obok Konarzyn, stały przy szosie dwa tramwaje. Zbudowano je w 1927 roku. Jeździły po Łodzi, potem trafiły do Bydgoszczy, a na koniec były altankami w ośrodku wczasowym. W latach siedemdziesiątych mieszkaniec wsi, który zajmował się handlem, dał za nie, jak opowiada rodzina, „krowę”. Potrzebował magazynu na zboże i drewno. W grudniu 2022 roku wagony wróciły do Łodzi, do miłośników starych tramwajów. Podróż trwała dwa dni. [90](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf)
 
 ### Najczystsze powietrze
 
-W sierpniu 1985 roku „Głos Pomorza” wyliczył, które fabryki trują. „Gdzie wobec tego jest najczystsze powietrze w Słupskiem? W Konarzynach. Tam zresztą nie ma żadnego przemysłu”. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+W sierpniu 1985 roku „Głos Pomorza” wyliczył, które fabryki trują. „Gdzie wobec tego jest najczystsze powietrze w Słupskiem? W Konarzynach. Tam zresztą nie ma żadnego przemysłu”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
 ### Gawędziarze i harcerze
 
-W lutym 1985 roku w ośrodku kultury odbył się pierwszy Turniej Gawędziarzy Ludowych Kaszub. Wygrał Józef Roszman z Gnieżdżewa. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W marcu harcerze obchodzili pięćdziesięciolecie drużyny. Należało do nich prawie sto osób. Na sztandar zarobili częściowo sami: kopali ziemniaki, sadzili las, zbierali jabłka. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
+W lutym 1985 roku w ośrodku kultury odbył się pierwszy Turniej Gawędziarzy Ludowych Kaszub. Wygrał Józef Roszman z Gnieżdżewa. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W marcu harcerze obchodzili pięćdziesięciolecie drużyny. Należało do nich prawie sto osób. Na sztandar zarobili częściowo sami: kopali ziemniaki, sadzili las, zbierali jabłka. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
 ### Wspólny język
 
-4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
 ### Obraz w murze
 
@@ -424,17 +430,17 @@ Gdy rozbierano starą plebanię, w ścianie znaleziono obraz Matki Boskiej z J
 
 ### Pudełko w ołtarzu
 
-Pod koniec 2024 roku kamieniarze odnawiali główny ołtarz. W kamiennym stole była wnęka, a w niej skromne pudełko, osiem na osiem centymetrów. Leżała w nim kapsułka i kartka po łacinie, napisana na maszynie. Były to relikwie dwóch męczenników. 14 sierpnia 1949 roku, gdy poświęcano ołtarz, umieścił je tu biskup Bernard Czapliński. Pudełko wróciło na swoje miejsce. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-19-2025-1.pdf)
+Pod koniec 2024 roku kamieniarze odnawiali główny ołtarz. W kamiennym stole była wnęka, a w niej skromne pudełko, osiem na osiem centymetrów. Leżała w nim kapsułka i kartka po łacinie, napisana na maszynie. Były to relikwie dwóch męczenników. 14 sierpnia 1949 roku, gdy poświęcano ołtarz, umieścił je tu biskup Bernard Czapliński. Pudełko wróciło na swoje miejsce. [91](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-19-2025-1.pdf)
 
 ### Kolacja o drugiej w nocy
 
-W 2001 roku woda zalała domy na Oruni w Gdańsku. Strażacy z Konarzyn pojechali ją wypompowywać. Pracowali bez przerwy. „Rodzina państwa Musiałów jako jedyna zaprosiła nas o godzinie drugiej w nocy na kolację”, wspominał Andrzej Gospodarek, komendant gminny. Podzielili się tym, co ocalili z powodzi. Po powrocie strażacy zrobili we wsi zbiórkę i zawieźli im 1300 złotych. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71345)
+W 2001 roku woda zalała domy na Oruni w Gdańsku. Strażacy z Konarzyn pojechali ją wypompowywać. Pracowali bez przerwy. „Rodzina państwa Musiałów jako jedyna zaprosiła nas o godzinie drugiej w nocy na kolację”, wspominał Andrzej Gospodarek, komendant gminny. Podzielili się tym, co ocalili z powodzi. Po powrocie strażacy zrobili we wsi zbiórkę i zawieźli im 1300 złotych. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71345)
 
-W listopadzie Gdańsk chciał się odwdzięczyć. Po mszy w Bazylice Mariackiej miano rozdać 2001 bochenków chleba, a do puszek zbierać na sprzęt gaśniczy dla straży w Konarzynach. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347) Ile zebrano, nie wiemy.
+W listopadzie Gdańsk chciał się odwdzięczyć. Po mszy w Bazylice Mariackiej miano rozdać 2001 bochenków chleba, a do puszek zbierać na sprzęt gaśniczy dla straży w Konarzynach. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347) Ile zebrano, nie wiemy.
 
 ### Papiery z parafii
 
-W 2002 roku Marian Fryda wydał książkę opartą między innymi na archiwum parafii w Konarzynach. Przeczytał do niej około tysiąca listów Michała Łukowicza z dóbr giemelskich. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) W tym samym roku gmina przyjęła herb. Nawiązuje do Ossorii, herbu Konarskich. [3](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 2002 roku wieś miała 537 mieszkańców, w 2021 już 702. [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie)
+W 2002 roku Marian Fryda wydał książkę opartą między innymi na archiwum parafii w Konarzynach. Przeczytał do niej około tysiąca listów Michała Łukowicza z dóbr giemelskich. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) W tym samym roku gmina przyjęła herb. Nawiązuje do Ossorii, herbu Konarskich. [3](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 2002 roku wieś miała 537 mieszkańców, w 2021 już 702. [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie)
 
 ## Kalendarium
 
@@ -468,7 +474,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VIII 1860** — Poczta przeniesiona do Przechlewa. [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
-**1867** — Weteran wojny secesyjnej kupuje Żychce. [99](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+**1867** — Weteran wojny secesyjnej kupuje Żychce. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
 **1871** — Folwark kupuje Kasper Piwonka. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
@@ -480,7 +486,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 VII 1893** — Uczeń krawca ratuje stolarza. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
 
-**1896** — Powstaje straż pożarna. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+**1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
 **VII 1899** — Bilard odnaleziony w życie. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296129)
 
@@ -488,39 +494,39 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
-**7 II 1909** — Polskie kółko rolnicze. [54](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
+**7 II 1909** — Polskie kółko rolnicze. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
 
 **6 XII 1918** — Polska Rada Ludowa w Konarzynach. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 **1920** — Granica między wsią a dworem. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
-**16 X 1932** — Piłsudski na cokole po cesarzu. [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+**16 X 1932** — Piłsudski na cokole po cesarzu. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
-**26 VI 1933** — Wojewoda przyjeżdża powozem. [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+**26 VI 1933** — Wojewoda przyjeżdża powozem. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
-**6 I 1935** — Dwie gwiazdki dla dzieci. [74](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
+**6 I 1935** — Dwie gwiazdki dla dzieci. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
-**10 I 1939** — „Czaty” piszą o niemieckich strażakach. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+**10 I 1939** — „Czaty” piszą o niemieckich strażakach. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
 
 **1 IX 1939** — Walki od 5:30 do dziesiątej. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
-**25 VI 1940** — Ksiądz Schulz zamordowany w Stutthofie. [58](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny))
+**25 VI 1940** — Ksiądz Schulz zamordowany w Stutthofie. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny))
 
-**VIII 1943** — Msza księdza Wołoszyka na wyspie. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544)
+**VIII 1943** — Msza księdza Wołoszyka na wyspie. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544)
 
 **28 II 1945** — Do wsi wchodzi radziecka 70 Armia. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
-**1950** — Dawny dwór dostaje nazwę Korne. [71](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+**1950** — Dawny dwór dostaje nazwę Korne. [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
 
-**13 V 1967** — Przez okolicę jedzie Wyścig Pokoju. [86](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf)
+**13 V 1967** — Przez okolicę jedzie Wyścig Pokoju. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf)
 
-**1979** — Rolnik czeka na szosie z prosiakiem dla Gierka. [87](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+**1979** — Rolnik czeka na szosie z prosiakiem dla Gierka. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-**II 1985** — Pierwszy turniej gawędziarzy. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326)
+**II 1985** — Pierwszy turniej gawędziarzy. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326)
 
-**VIII 1985** — Najczystsze powietrze w województwie. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+**VIII 1985** — Najczystsze powietrze w województwie. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
-**11 XI 2001** — W Gdańsku mają zbierać na sprzęt dla strażaków. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347)
+**11 XI 2001** — W Gdańsku mają zbierać na sprzęt dla strażaków. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347)
 
 **2002** — Gmina przyjmuje herb. [3](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -539,8 +545,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1871 | 556 | 62 domy. Dwór z hutą: 208 osób. [32](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 620 | 431 katolików, 164 ewangelików, 25 żydów. Dwór: 265 osób. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 631 | Dwór: 239 osób. [45](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
-| 1905 | 654 | 76 domów. Dwór: 307 osób. [53](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 626 | Dwór: 230 osób. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1905 | 654 | 76 domów. Dwór: 307 osób. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 626 | Dwór: 230 osób. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1921 | 709 | Bez dworu, który został w Niemczech. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) |
 | 1927 | 638 | W tym 135 Niemców. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) |
 | 2002 | 537 | [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie) |
@@ -650,11 +656,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Groß Konarczyn* albo *Groß Konarzyn, Kreis Schlochau*. W czasie okupacji wieś nazywała się *Groß Kornlage*, a sam dwór po niemieckiej stronie już wcześniej *Kornlage*. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) [64](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/) Dziś to Korne. [71](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) *Klein Konarczyn* to Konarzynki. Uwaga na wieś o tej samej nazwie w powiecie kościerskim. Stamtąd pisał się inny ród Konarskich.
+Szukaj zestawu *Groß Konarczyn* albo *Groß Konarzyn, Kreis Schlochau*. W czasie okupacji wieś nazywała się *Groß Kornlage*, a sam dwór po niemieckiej stronie już wcześniej *Kornlage*. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) [66](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/) Dziś to Korne. [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) *Klein Konarczyn* to Konarzynki. Uwaga na wieś o tej samej nazwie w powiecie kościerskim. Stamtąd pisał się inny ród Konarskich.
 
-W 1910 roku urząd stanu cywilnego i parafia katolicka były na miejscu. Ewangelicy należeli do Sąpolna (*Sampohl*). [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Do parafii w Konarzynach należały też sąsiednie wsie, między innymi Ciecholewy (*Zechlau*), Żychce (*Sichts*) i Konarzynki. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+W 1910 roku urząd stanu cywilnego i parafia katolicka były na miejscu. Ewangelicy należeli do Sąpolna (*Sampohl*). [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Do parafii w Konarzynach należały też sąsiednie wsie, między innymi Ciecholewy (*Zechlau*), Żychce (*Sichts*) i Konarzynki. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [101](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [103](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -666,7 +672,7 @@ Dotknij punktu na mapie, aby poznać jego związek z Konarzynami. Możesz prze�
 
 ### Konarzyny (Groß Konarczyn)
 
-Wieś nad małym jeziorem. W 1629 roku nazywało się Piaseczna. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Wieś nad małym jeziorem. W 1629 roku nazywało się Piaseczna. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [15](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Konarzynki (Klein Konarczyn)
 
@@ -674,19 +680,19 @@ W 1526 roku należały w całości do braci Konarskich. W 1629 roku miały 
 
 ### Sąpolno (Sampohl)
 
-W 1326 roku w jednym ręku z Konarzynami, a od 1920 roku po drugiej stronie granicy. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [60](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
+W 1326 roku w jednym ręku z Konarzynami, a od 1920 roku po drugiej stronie granicy. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [62](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268)
 
 ### Ciecholewy (Zechlau)
 
-Zostały w Polsce razem z Konarzynami. W latach siedemdziesiątych zbudowały sobie drogę. [58](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
+Zostały w Polsce razem z Konarzynami. W latach siedemdziesiątych zbudowały sobie drogę. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398)
 
 ### Żychce (Sichts)
 
-Majątek weterana wojny secesyjnej, a potem barona Lerchenfelda. Baron był wójtem i w 1933 roku witał wojewodę. [99](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) [67](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) [66](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+Majątek weterana wojny secesyjnej, a potem barona Lerchenfelda. Baron był wójtem i w 1933 roku witał wojewodę. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) [69](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
 ### Zielona Huta (Grünhütte)
 
-Osada należąca do folwarku w Konarzynach. Ludzie nazywali ją też Konarską Hutą. [72](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+Osada należąca do folwarku w Konarzynach. Ludzie nazywali ją też Konarską Hutą. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 ### Giemły (Gemel)
 
@@ -700,11 +706,11 @@ Mapa z 1940 roku. Zaczynamy na północnym końcu wsi, a kończymy za linią,
 
 ### Rozwidlenie dróg (Wegegabel)
 
-Droga z Żychc spotyka się tu z drogą od północnego wschodu. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
+Droga z Żychc spotyka się tu z drogą od północnego wschodu. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg)
 
 ### Cmentarz (Friedhof)
 
-Leży za wsią, na wschód od głównej ulicy. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Starych kości z 1818 roku lepiej szukać przy kościele, bo tam najpewniej był dawny cmentarz. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Leży za wsią, na wschód od głównej ulicy. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Starych kości z 1818 roku lepiej szukać przy kościele, bo tam najpewniej był dawny cmentarz. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Kościół i szkoła (Kirche und Schule)
 
@@ -716,15 +722,15 @@ Do niego sięgał plac plebanii. [15](https://polona.pl/preview/aef7df16-201a-4d
 
 ### Dawna granica (Alte Reichsgrenze)
 
-Kreski na mapie pokazują linię z 1920 roku. Tędy na przełomie 1938 i 1939 roku wjechali niemieccy strażacy. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+Kreski na mapie pokazują linię z 1920 roku. Tędy na przełomie 1938 i 1939 roku wjechali niemieccy strażacy. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
 
 ### Dwór (Kornlage)
 
-Dawny dwór Konarzyn. Po 1920 roku został w Niemczech. Od 1950 roku nazywa się Korne. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [71](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
+Dawny dwór Konarzyn. Po 1920 roku został w Niemczech. Od 1950 roku nazywa się Korne. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f)
 
 ### Urząd celny (Zollamt)
 
-Niemieccy celnicy mieli siedzibę przy szosie do Sąpolna. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [65](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
+Niemieccy celnicy mieli siedzibę przy szosie do Sąpolna. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) [67](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/)
 
 ## Groß Konarczyn im Kreis Schlochau
 
@@ -732,9 +738,9 @@ Konarzyny, deutsch Groß Konarczyn, wird 1275 mit zwei ritterlichen Zeugen erstm
 
 1885 zählte das Dorf 620 Einwohner, der Gutsbezirk mit der Glashütte 265. [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) Am 25. August 1889 wurde ein Denkmal für Kaiser Wilhelm I. enthüllt. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.200.9702638) Am 17. Juni 1900 warf eine Menschenmenge beim jüdischen Kaufmann Todtenkopf 28 Fensterscheiben ein. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954)
 
-Seit 1920 lag das Dorf in Polen, das Gut unter dem Namen Kornlage in Deutschland. Die Grenze verlief dicht hinter den letzten Häusern. [75](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Um die Jahreswende 1938/39 kamen zwei deutsche Feuerwehren über die Grenze, um einen Brand beim Kaufmann Baudner zu löschen. [73](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+Seit 1920 lag das Dorf in Polen, das Gut unter dem Namen Kornlage in Deutschland. Die Grenze verlief dicht hinter den letzten Häusern. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Um die Jahreswende 1938/39 kamen zwei deutsche Feuerwehren über die Grenze, um einen Brand beim Kaufmann Baudner zu löschen. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
 
-Zur Familienforschung: Standesamt und katholische Pfarrei im Ort, evangelische Pfarrei Sampohl. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Wem das Gut Kornlage nach 1920 gehörte, wissen wir nicht. Hinweise sind willkommen.
+Zur Familienforschung: Standesamt und katholische Pfarrei im Ort, evangelische Pfarrei Sampohl. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Wem das Gut Kornlage nach 1920 gehörte, wissen wir nicht. Hinweise sind willkommen.
 
 ## Źródła i opracowania
 
@@ -893,155 +899,164 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 51. [Thorner Zeitung, nr 247, 21 X 1900](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) · DE  
    Pięciu oskarżonych o zajścia z 17 VI 1900 r., wyroki. Krócej: Danziger Neueste Nachrichten nr 247 (pbc.gda.pl.X_533_2_1900_nr247). — Tekst rozpoznany maszynowo · XII 2026
 
-52. [Thorner Ostdeutsche Zeitung, 10 II 1903](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370371) · DE  
+52. [Die Presse (Toruń), nr 176, VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_176_163748) · DE  
+   Pożar czworaka; podejrzany trzynastoletni żebrzący chłopiec. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Thorner Ostdeutsche Zeitung, 10 II 1903](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370371) · DE  
    Rzeźnik Kujawski zabija żonę gospodarza Bettina, główną świadkową w sprawie przeciw niemu. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+54. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905, Berlin 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    Nr 34 (wieś, n68) i nr 109 (dobra, n69): ludność, język, wyznania. — Odczyt ze skanu · XII 2026
 
-54. [„Kłosy”, 1909, nr 27](https://archive.org/details/pbc.gda.pl.Nr_027_89122) · PL  
+55. [Thorner Zeitung, 23 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353) · DE  
+   Włamanie do nauczyciela Posta; w domu trzyletnia córka i trzynastoletnia służąca. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [„Kłosy”, 1909, nr 27](https://archive.org/details/pbc.gda.pl.Nr_027_89122) · PL  
    S. 194: kółko rolnicze założone 7 II 1909 r., prezes ks. Schulz, wiceprezes Piwonka. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Die Presse (Toruń), nr 178, VIII 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_178_165305) · DE  
+57. [Die Presse (Toruń), nr 178, VIII 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_178_165305) · DE  
    Główny nauczyciel Albert Esch odznaczony orłem posiadaczy orderu domowego Hohenzollernów. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+58. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910, Berlin 1912](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
    Nr 34 (wieś, n61–n62) i nr 109 (dobra, n65–n66): powierzchnia, domy, język, wyznania, urzędy. — Odczyt ze skanu · XII 2026
 
-57. [Unseren Gefallenen zum Gedächtnis, 1919](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34) · DE  
+59. [Unseren Gefallenen zum Gedächtnis, 1919](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34) · DE  
    Obraz 34: Roman Piwonka, student prawa z Konarzyn, † 20 XI 1914 r. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Alfons Schulz, Wikipedia](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) · PL  
+60. [Alfons Schulz, Wikipedia](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) · PL  
    Ksiądz z Konarzyn: Rada Ludowa, areszt 1919 r., Komisja Graniczna, senator, śmierć w Stutthofie 25 VI 1940 r.; za K. Ostrowskim (Naji Gòchë 3/2002). — Opracowanie wtórne · odczyt XII 2026
 
-59. [Dziennik Polskiego Sejmu Dzielnicowego w Poznaniu, XII 1918](https://polona.pl/preview/ee64c7dd-ee2f-4322-90b5-69bfb1d13dbd) · PL  
+61. [Dziennik Polskiego Sejmu Dzielnicowego w Poznaniu, XII 1918](https://polona.pl/preview/ee64c7dd-ee2f-4322-90b5-69bfb1d13dbd) · PL  
    Obraz 126: ks. Schulz z Konarzyn na liście delegatów. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [L’Indépendance Polonaise (Paryż), 28 VI 1919](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) · FR  
+62. [L’Indépendance Polonaise (Paryż), 28 VI 1919](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) · FR  
    S. 9: art. 27 traktatu, Konarzyny dla Polski, Sampohl dla Niemiec. Odczyt z materiału o Sąpolnie. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Verhandlungen des Reichstages, t. 410, 1926, umowa polsko-niemiecka o granicy](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) · DE  
+63. [Verhandlungen des Reichstages, t. 410, 1926, umowa polsko-niemiecka o granicy](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) · DE  
    Obraz 39, lit. c: grunty przecięte granicą w Groß Konarczyn, Zechlau, Hohenkamp i Kupfermühle, wolny wypas. — Odczyt ze skanu · XII 2026
 
-62. [League of Nations Treaty Series, t. 64, 1927](https://archive.org/details/united-nations-treaty-series_1927_64_1-4) · EN  
+64. [League of Nations Treaty Series, t. 64, 1927](https://archive.org/details/united-nations-treaty-series_1927_64_1-4) · EN  
    S. 139–141: ta sama umowa, dzierżawy sprzed 1 VII 1920 r., łąki nad Brdą. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [Komisariat Straży Granicznej „Konarzyny”, Wikipedia](https://pl.wikipedia.org/wiki/Komisariat_Stra%C5%BCy_Granicznej_%E2%80%9EKonarzyny%E2%80%9D) · PL  
+65. [Komisariat Straży Granicznej „Konarzyny”, Wikipedia](https://pl.wikipedia.org/wiki/Komisariat_Stra%C5%BCy_Granicznej_%E2%80%9EKonarzyny%E2%80%9D) · PL  
    Placówki, kierownicy: Kazimierz Kociatkiewicz 1928–1939, Piotr Marciniak od 12 VIII 1939 r. — Opracowanie wtórne · odczyt XII 2026
 
-64. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/) · DE  
+66. [Heimat- und Kreiskalender für den Kreis Schlochau 1927](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/) · DE  
    S. 104, nr 26: obwód dworski Kornlage, 137 mieszkańców, przełożony Scheunemann, urząd Sampohl. Kopia lokalna w materiale o Myśligoszczy. — Odczyt ze skanu · XII 2026
 
-65. [Heimat- und Kreiskalender für den Kreis Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) · DE  
+67. [Heimat- und Kreiskalender für den Kreis Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/161/) · DE  
    Obraz 161: urząd celny Kornlage wśród urzędów podległych Człuchowowi. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [„Czaty”, 1933, nr 13–14](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8) · PL  
+68. [„Czaty”, 1933, nr 13–14](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8) · PL  
    S. 27: wizyta wojewody Kirtiklisa 26 VI 1933 r., fotografia, pomnik Piłsudskiego z 16 X 1932 r. — Odczyt ze skanu · XII 2026
 
-67. [„Osorya”, biuletyn gminy Konarzyny, nr 2/2021, dzieje dóbr Żychce](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
+69. [„Osorya”, biuletyn gminy Konarzyny, nr 2/2021, dzieje dóbr Żychce](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
    Baron Tadeusz Lerchenfeld kupił Żychce w 1922 r. — Opracowanie wtórne · odczyt XII 2026
 
-68. [Orędownik Urzędowy Powiatu Chojnickiego, nr 47, 29 X 1927](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e) · PL  
+70. [Orędownik Urzędowy Powiatu Chojnickiego, nr 47, 29 X 1927](https://polona.pl/preview/106aa5c8-16ab-478d-bb27-a70547760e7e) · PL  
    Obraz 14: przejście graniczne Konarzyny–Kornlage, godziny urzędowania. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Monitor Polski, nr 81, 9 IV 1931](https://polona.pl/preview/4395bf5b-6d3c-469b-8f67-9308b5465b10) · PL  
+71. [Monitor Polski, nr 81, 9 IV 1931](https://polona.pl/preview/4395bf5b-6d3c-469b-8f67-9308b5465b10) · PL  
    S. 5, poz. 32: urząd celny drogowy Konarzyny, 30 m od granicy, 500 m od Kornlage. — Odczyt ze skanu · XII 2026
 
-70. [Szczeciński Dziennik Wojewódzki, nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+72. [Szczeciński Dziennik Wojewódzki, nr 13, 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
    S. 183: majątek Konarzynki, dawniej Kornlage, w gromadzie Sąpolno, gmina Przechlewo. — Odczyt ze skanu · XII 2026
 
-71. [Szczeciński Dziennik Wojewódzki, nr 11, 5 VI 1950](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) · PL  
+73. [Szczeciński Dziennik Wojewódzki, nr 11, 5 VI 1950](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) · PL  
    S. 65: zmiana nazwy Konarzynki na Korne, dawniej Kornlage. — Odczyt ze skanu · XII 2026
 
-72. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
+74. [F. Lorentz, Teksty pomorskie (kaszubskie), z. 3, 1924](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94) · PL  
    S. 732–734: baśń nr 906 opowiedziana w Konarzynach; s. 734–736 Konarzynki, Sąpolno, Konarska Huta. — Odczyt ze skanu · XII 2026
 
-73. [„Czaty”, 1939, nr 1](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) · PL  
+75. [„Czaty”, 1939, nr 1](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) · PL  
    S. 24 (obraz 28): „Niemiecka straż pożarna przekracza granicę”, pożar u kupca Leona Baudnera w Konarzynach. — Odczyt ze skanu · XII 2026
 
-74. [„Czaty”, 1935, nr 3](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e) · PL  
+76. [„Czaty”, 1935, nr 3](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e) · PL  
    S. 15: Ignacy Markowski, „Z życia Komisarjatu Konarzyny”: gwiazdka dla dzieci 6 I 1935 r., orkiestra strażników. — Odczyt ze skanu · XII 2026
 
-75. [Meßtischblatt 1:25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
+77. [Meßtischblatt 1:25 000, arkusz 2170 Sampohl, 1940](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) · MAPA  
    Dawna granica państwa między wsią a dworem; dwór jako „Kornlage”, obok „Zollamt”. Egzemplarz McMaster University w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
-76. [„Głos Pomorza” nr 112, 14–15 V 1985, „Trzeba iść za ciosem”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) · PL  
+78. [„Głos Pomorza” nr 112, 14–15 V 1985, „Trzeba iść za ciosem”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) · PL  
    Lokalna kopia tekstu (3398): szkoła wzniesiona w czynie społecznym, naczelnik gminy Mieczysław Pruski. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [„Głos Pomorza” nr 184, 1985, „Konarzyny na czele”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518) · PL  
+79. [„Głos Pomorza” nr 184, 1985, „Konarzyny na czele”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518) · PL  
    Lokalna kopia tekstu (3518): czyny społeczne w 1984 r., ponad 6 tys. zł na mieszkańca. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [„Głos Pomorza”, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) · PL  
+80. [„Głos Pomorza”, III 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351) · PL  
    Lokalna kopia tekstu (3351): 50 lat harcerstwa w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
 
-79. [„Głos Pomorza” nr 120, 23 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999) · PL  
+81. [„Głos Pomorza” nr 120, 23 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999) · PL  
    Lokalna kopia tekstu (3999): straż pożarna, założyciele z 1896 r. Franciszek Chirkowski i Juliusz Zaremba. — Tekst rozpoznany maszynowo · XII 2026
 
-80. [Thorner Zeitung, nr 8, 10 I 1901, wiadomość z Chojnic z 7 stycznia](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) · DE  
+82. [Thorner Zeitung, nr 8, 10 I 1901, wiadomość z Chojnic z 7 stycznia](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) · DE  
    Drugi wyrok na robotnika z cegielni w Żychcach: tydzień więzienia za dwa uderzenia laską. — Tekst rozpoznany maszynowo · odczyt XII 2026
 
-81. [Ewelina Tyborska, „Teodor Pliński. Pomnik Serca Jezusowego w Konarzynach”, „Osorya” nr 1 (8) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf) · PL  
+83. [Ewelina Tyborska, „Teodor Pliński. Pomnik Serca Jezusowego w Konarzynach”, „Osorya” nr 1 (8) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf) · PL  
    S. 1–3: umowa z rzeźbiarzem z 1936 roku i odbudowa pomnika w 1948 roku. — Opracowanie wtórne · odczyt XII 2026
 
-82. [Krzysztof Tyborski, „Kółka Rolnicze w Konarzynach i Swornegaciach”, „Osorya” nr 3 (14) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) · PL  
+84. [Krzysztof Tyborski, „Kółka Rolnicze w Konarzynach i Swornegaciach”, „Osorya” nr 3 (14) 2024](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf) · PL  
    S. 20–23: zebrania, kursy i nagrody kółka rolniczego. — Opracowanie wtórne · odczyt XII 2026
 
-83. [Krzysztof Tyborski, „Wypadek na polowaniu. Hans Scheunemann (senior)”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+85. [Krzysztof Tyborski, „Wypadek na polowaniu. Hans Scheunemann (senior)”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
    S. 13: Cesira, włoski pułkownik z komisji granicznej i słowa Hansa Scheunemanna. — Opracowanie wtórne · odczyt XII 2026
 
-84. [Krzysztof Tyborski, „Filadelfia pogrzebowa pod tytułem Niepokalanego Poczęcia Nayswiętszey Maryi Panny”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+86. [Krzysztof Tyborski, „Filadelfia pogrzebowa pod tytułem Niepokalanego Poczęcia Nayswiętszey Maryi Panny”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
    S. 8–10: regulamin bractwa z 1788 roku w przedruku i chorągiew znaleziona w 1992 roku. — Opracowanie wtórne · odczyt XII 2026
 
-85. [Krzysztof Tyborski, „Jan Tyborski – ostatni przedwojenny wójt gm. Konarzyny”, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
+87. [Krzysztof Tyborski, „Jan Tyborski – ostatni przedwojenny wójt gm. Konarzyny”, „Osorya” nr 1 (20) 2026](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-20-2026.pdf) · PL  
    S. 1–3. Autor jest z rodziny wójta i korzysta z rodzinnego maszynopisu. — Opracowanie wtórne · odczyt XII 2026
 
-86. [Ewelina Tyborska, „XX Wyścig Pokoju. IV etap Bydgoszcz–Słupsk”, „Osorya” nr 1 (16) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf) · PL  
+88. [Ewelina Tyborska, „XX Wyścig Pokoju. IV etap Bydgoszcz–Słupsk”, „Osorya” nr 1 (16) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf) · PL  
    S. 31–32: wspomnienia, kronika gromady Konarzyny i kronika szkoły w Zielonej Hucie. — Opracowanie wtórne · odczyt XII 2026
 
-87. [ks. Marek Weltrowski, „Konarzyny w epoce Gierka”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+89. [ks. Marek Weltrowski, „Konarzyny w epoce Gierka”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
    S. 12: przejazd Edwarda Gierka i Piotra Jaroszewicza w 1979 roku. — Opracowanie wtórne · odczyt XII 2026
 
-88. [Anastazja Tyborska, „Tramwaje”, „Osorya” nr 1 (8) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf) · PL  
+90. [Anastazja Tyborska, „Tramwaje”, „Osorya” nr 1 (8) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf) · PL  
    S. 7–8: dwa wagony z 1927 roku w Zielonej Hucie. — Opracowanie wtórne · odczyt XII 2026
 
-89. [Ewelina Tyborska, „Relikwie w konarzyńskim kościele”, „Osorya” nr 4 (19) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-19-2025-1.pdf) · PL  
+91. [Ewelina Tyborska, „Relikwie w konarzyńskim kościele”, „Osorya” nr 4 (19) 2025](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-19-2025-1.pdf) · PL  
    S. 21–22: pudełko znalezione przy odnawianiu ołtarza. — Opracowanie wtórne · odczyt XII 2026
 
-90. [„Głos Pomorza” nr 43, 27 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) · PL  
+92. [„Głos Pomorza” nr 43, 27 II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) · PL  
    Józef Roszman z Gnieżdżewa najlepszym gawędziarzem turnieju w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
 
-91. [„Głos Pomorza” nr 179, 3–4 VIII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513) · PL  
+93. [„Głos Pomorza” nr 179, 3–4 VIII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513) · PL  
    Badania powietrza: najczystsze w województwie słupskim jest w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
 
-92. [„Głos Pomorza”, 4 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) · PL  
+94. [„Głos Pomorza”, 4 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) · PL  
    Poseł Jałtuszewski o sekretarzu i proboszczu, którzy mają „wspólny język”. — Tekst rozpoznany maszynowo · XII 2026
 
-93. [„Dziennik Bałtycki”, 5 II 1999, J. Machut, „Umęczeni żyją na wieki”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544) · PL  
+95. [„Dziennik Bałtycki”, 5 II 1999, J. Machut, „Umęczeni żyją na wieki”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72544) · PL  
    Ks. Franciszek Wołoszyk z Konarzyn, msza na wyspie w sierpniu 1943 roku, zbrodnia w Knieji. — Tekst rozpoznany maszynowo · XII 2026
 
-94. [Prasa powiatu człuchowskiego, 29 XII 2000, „Zmarł Franciszek Gospodarek”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
+96. [Prasa powiatu człuchowskiego, 29 XII 2000, „Zmarł Franciszek Gospodarek”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59945) · PL  
    Nauczyciel z Konarzyn, pierwszy kierownik polskiej szkoły w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
 
-95. [„Dziennik Bałtycki”, 9 XI 2001, o Gdańskim Areopagu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71345) · PL  
+97. [„Dziennik Bałtycki”, 9 XI 2001, o Gdańskim Areopagu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71345) · PL  
    Strażacy z Konarzyn na Oruni, kolacja o drugiej w nocy, 1300 złotych. — Tekst rozpoznany maszynowo · XII 2026
 
-96. [„Dziennik Bałtycki”, 10–11 XI 2001, program Gdańskiego Areopagu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347) · PL  
+98. [„Dziennik Bałtycki”, 10–11 XI 2001, program Gdańskiego Areopagu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347) · PL  
    2001 bochenków chleba i datki na sprzęt dla strażaków z Konarzyn. — Tekst rozpoznany maszynowo · XII 2026
 
-97. [„Dziennik Człuchowski”, 20 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) · PL  
+99. [„Dziennik Człuchowski”, 20 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67450) · PL  
    Marian Fryda o książce opartej na archiwum parafii w Konarzynach i listach Michała Łukowicza. — Tekst rozpoznany maszynowo · XII 2026
 
-98. [„Osorya”, biuletyn gminy Konarzyny, nr 2/2021, wiersz „Komendancie”](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
+100. [„Osorya”, biuletyn gminy Konarzyny, nr 2/2021, wiersz „Komendancie”](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
    S. 21: Kazimierz Kociatkiewicz, komendant komisariatu, zamordowany w Katyniu. — Opracowanie wtórne · odczyt XII 2026
 
-99. [K. Tyborski, „Johann von Borcke”, „Osorya”, biuletyn, nr 2/2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
+101. [K. Tyborski, „Johann von Borcke”, „Osorya”, biuletyn, nr 2/2021](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) · PL  
    S. 1–2: właściciel Żychc od 1867 roku, oficer wojsk Południa w wojnie secesyjnej, ranny pod Middleburgiem. — Opracowanie wtórne · odczyt XII 2026
 
-100. [Wierny Jan, Wikipedia](https://pl.wikipedia.org/wiki/Wierny_Jan) · PL  
+102. [Wierny Jan, Wikipedia](https://pl.wikipedia.org/wiki/Wierny_Jan) · PL  
    Baśń ze zbioru braci Grimm z 1819 roku o wiernym słudze, który zamienia się w kamień. — Opracowanie wtórne · odczyt XII 2026
 
-101. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+103. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+104. [„Osorya” nr 4 (7), 2022, artykuł o malarzu z Brzeźna i Konarzyn](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) · PL  
+   Jan Bliźniewski w Konarzynach w 1760 roku i Jan Bliźniarski w Brzeźnie. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
