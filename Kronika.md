@@ -108,13 +108,13 @@ Na cmentarzu od niepamiętnych czasów zbierały się kości ze starych grobów.
 
 ![„Znaczna ilość kości ludzkich”](assets/pogrzebkosci1818.webp)
 
-Ksiądz Kościński opisuje w 1906 roku zaproszenie na niezwykły pogrzeb. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Konstanty Kościński opisuje w 1906 roku zaproszenie na niezwykły pogrzeb. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 Ignacy dostał wieś w tym samym roku i to w losowaniu. Pięciu braci Skórzewskich dzieliło majątek po ojcu. Ignacy wyciągnął dobra giemelskie z Konarzynami, warte 72 020 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Nikt nie chce kupić
 
-Dziedzic długo się nie utrzymał. W 1831 roku dobrami zarządzał już człowiek wyznaczony przez sąd. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=125) Potem wystawiono je na sprzedaż. Cztery terminy minęły i nikt nie dał ceny za całość. Piąty wyznaczono na 20 listopada 1833 roku. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) W końcu kupił je Jan Leberecht von Joeden, wnuk budowniczego z zamku w Człuchowie. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Dziedzic długo się nie utrzymał. W 1831 roku dobrami zarządzał już człowiek wyznaczony przez sąd. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=125) Potem wystawiono je na sprzedaż. Cztery terminy minęły i nikt nie dał ceny za całość. Piąty wyznaczono na 20 listopada 1833 roku. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) W końcu kupił je Jan Leberecht von Joeden, wnuk budowniczego z zamku w [Człuchowie](https://adamzorib.github.io/czluchow/). [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ![Piąty termin](assets/licytacja1833.webp)
 
