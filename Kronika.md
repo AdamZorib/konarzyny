@@ -178,17 +178,33 @@ W tym samym 1871 roku we wsi mieszkało 556 osób, a w dworze z hutą 208.
 
 List młynarza Lüdkego w reklamie cudownego napoju. Gazeta z Ratyzbony. [33](https://www.digitale-sammlungen.de/de/view/bsb10937390?page=719)
 
+### Mielno, 1878
+
+W 1877 roku w powiecie człuchowskim była wielka bieda i szerzył się tyfus plamisty. Rok później raport wymienia chorych w czterech kaszubskich okręgach powiatu. W okręgu Zielonej Chociny, tuż obok Konarzyn, zachorowało 91 osób. Zmarły 24. Najgorzej było w Mielnie. Mieszkało tam 180 osób. Zachorowało 59, a 16 zmarło. [112](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) Ilu chorych było w samych Konarzynach, raport nie podaje.
+
 ### 191 dzieci
 
-W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+W 1867 roku do katolickiej szkoły w Konarzynach chodziło czterdzieścioro ośmioro dzieci. W Swornychgaciach, w tej samej parafii, było ich trzy razy więcej: sto pięćdziesiąt troje. [118](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### Remis i los
 
 W dziewiętnastym wieku głosowano w Prusach w trzech klasach, a w pierwszej byli najbogatsi. Przy wyborach do pruskiego sejmu, najpewniej jesienią 1882 roku, w Konarzynach oddano w niej cztery głosy. Dwa padły na karczmarza Klodzynskiego, dwa na kupca Todtenkopfa. Trzeba było głosować jeszcze raz. Zamiast tego pociągnięto los. Wygrał Todtenkopf, a sprawa trafiła potem do komisji sejmowej w Berlinie. Komisja uznała, że losować od razu nie było wolno. [36](https://www.digitale-sammlungen.de/de/view/bsb11502483?page=481)
 
+Kłócono się o klasy już wcześniej. W październiku 1876 roku kilku wyborców z Konarzyn zaprotestowało. Mówili, że zawsze głosowali w drugiej klasie, a teraz znaleźli się w trzeciej, najuboższej. Tam głos jednego człowieka ważył najmniej. Skarga trafiła do Berlina. Jej autorzy pisali, że przez ten błąd stracili jednego elektora. [116](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=772)
+
 ### Nocleg profesora
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 2 września obejrzał jeziora wokół Konarzyn i został tu na noc. Jezioro przy wsi było „bardzo ubogie w gatunki”. We wsi rosła za to szanta, dawne ziele na kaszel. 14 września przyjechał do Konarzyn jeszcze raz. [111](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
+
+### Stu osiemnastu z małym polem
+
+W latach 1888–1889 urząd wypytywał o gospodarstwa w Prusach. Z tamtej ankiety pochodzi opis Konarzyn. Rolnicza gazeta przedrukowała jego część w 1901 roku. [114](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=51) Wieś miała 444 hektary i stu dwudziestu ośmiu właścicieli. Stu osiemnastu z nich ziemia dawała, według urzędu podatkowego, mniej niż sześćdziesiąt marek rocznie. Więcej niż dwadzieścia pięć hektarów miało tylko kilku. [113](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54)
+
+Ziemia była średnia, więc dużą część plonów zjadano w domu. Kto miał wóz, resztę wiózł na targ do Chojnic. Robotnicy dostawali część zapłaty w zbożu. Wozów nie mieli, więc to, czego nie zjedli, sprzedawali drobnym handlarzom we wsi. Na mąkę większość oddawała do młyna własne ziarno. Kto wolał gotową mąkę, dostawał za osiemdziesiąt funtów żyta pięćdziesiąt funtów mąki i dwadzieścia otrębów. [113](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54)
+
+![Gospodarstwa w Konarzynach](assets/u_rolnicy1901.webp)
+
+Opis wsi: 444 hektary i 118 właścicieli z najmniejszym dochodem. [113](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54)
 
 ### Złocony cesarz
 
@@ -205,6 +221,16 @@ Elbląska gazeta o odsłonięciu pomnika 25 sierpnia. [39](https://archive.org/
 ![„Każę pana natychmiast aresztować”](assets/wybory1890.webp)
 
 Fragment protestu wyborczego z nazwiskiem Piwonki. [40](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=85)
+
+### Półtorej mili w śniegu
+
+W czwartek 8 grudnia 1892 roku krawiec Peter Meier przyszedł z Popielewa do kościoła w Konarzynach. Miał dwadzieścia dziewięć lat. Po nabożeństwie posiedział w karczmie aż do zmierzchu. Potem ruszył do domu. Miał przed sobą półtorej mili, czyli jakieś jedenaście kilometrów. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1)
+
+Rano robotnicy znaleźli go w śniegu, pół mili przed domem. W jednym z domów próbowano go ratować. Nie udało się. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1) Raz gazeta pisze, że umarł w niedzielę, a raz wychodzi na to, że w nocy z czwartku na piątek.
+
+![Krawiec Meier](assets/u_meier1892.webp)
+
+Wiadomość o krawcu, który zamarzł w drodze z kościoła w Konarzynach. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1)
 
 ### Gęś z oszczędnościami
 
@@ -289,6 +315,14 @@ Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystk
 Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+### Do huty nad Renem
+
+Leo Diker urodził się w 1884 roku w Konarzynach albo w Konarzynkach, bo gazeta napisała tylko „Konarczyn”. Gdy miał dwadzieścia cztery lata, wyjechał nad Ren i zaczął pracę w hucie. Dwa lata później przeszedł do innej, w Bruckhausen. Tam poznał Julianę, która też pochodziła z Prus Zachodnich. Był pomocnikiem w walcowni, a z czasem kierował całą brygadą. W hucie w Bruckhausen przepracował trzydzieści pięć lat. W 1970 roku, po sześćdziesięciu latach małżeństwa, napisała o nich gazeta zakładowa. [119](https://archive.org/details/Unsere_ATH_1970_N12)
+
+### Przerwa nad jeziorem
+
+11 lipca 1912 roku czterech chłopców pobiegło w czasie przerwy ze szkoły w Konarzynach nad pobliskie jezioro. Chcieli się wykąpać. Ośmioletni syn gospodarza trafił na głębokie miejsce i utonął na oczach kolegów. Następnego dnia ciała jeszcze nie wydobyto. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
 
 ### Roman Piwonka
 
@@ -488,9 +522,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1872** — Młynarz Lüdke chwali cudowny napój. [33](https://www.digitale-sammlungen.de/de/view/bsb10937390?page=719)
 
+**X 1876** — Protest wyborców przesuniętych do trzeciej klasy. [116](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=772)
+
+**1878** — Tyfus w okręgu Zielonej Chociny: 91 chorych, 24 zmarłych. [112](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
+
+**1888–1889** — Urząd opisuje gospodarstwa we wsi. Właścicieli jest 128. [113](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54)
+
 **25 VIII 1889** — Odsłonięcie pomnika cesarza. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.200.9702638)
 
 **29 XI 1890** — Rolnik Piwonka zostaje na sali. [40](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=85)
+
+**8 XII 1892** — Krawiec Meier nie dochodzi do domu. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1)
 
 **23 VII 1893** — Uczeń krawca ratuje stolarza. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
 
@@ -502,7 +544,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
+**1908** — Leo Diker wyjeżdża do huty nad Renem. [119](https://archive.org/details/Unsere_ATH_1970_N12)
+
 **7 II 1909** — Polskie kółko rolnicze. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
+
+**11 VII 1912** — Ośmiolatek tonie w jeziorze w czasie szkolnej przerwy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
 
 **6 XII 1918** — Polska Rada Ludowa w Konarzynach. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
@@ -608,6 +654,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kontek** — uczeń krawiecki, uratował tonącego
 
+**Peter Meier** — krawiec z Popielewa, zamarzł w 1892 roku
+
 **Carl Wolter** — czeladnik stolarski, uratowany w 1893 roku
 
 **Franciszek Chirkowski** — pierwszy prezes straży pożarnej
@@ -633,6 +681,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Friedrich Lorentz** — językoznawca, zapisał baśnie z parafii
 
 **Roman Piwonka** — student prawa, zginął w 1914 roku
+
+**Leo Diker** — hutnik, urodzony w 1884 roku
 
 **Alfons Schulz** — proboszcz 1906–1931, senator
 
@@ -1086,6 +1136,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103) · DE  
    S. 91–92: 2 IX 1887: jeziora koło Gr. Konarczyn, nocleg we wsi; 14 IX: powrót do Konarzyn. — Odczyt ze skanu · XII 2026
+
+112. [A. Guttstadt, Flecktyphus und Rückfallfieber in Preussen, Berlin 1882](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43) · DE  
+   S. 37, tabela z 1878 roku: okręg Zielonej Chociny 91 chorych i 24 zmarłych, Mielno 59 chorych i 16 zmarłych. — Odczyt ze skanu · XII 2026
+
+113. [„Nachrichten vom Deutschen Landwirthschaftsrath”, 1901, szpalty 147–148](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54) · DE  
+   Opis gospodarstw w Konarzynach: 444 hektary, 128 właścicieli, dokąd wożono zboże. Dosłowny wyciąg z ankiety z lat 1888–1889. — Odczyt ze skanu · XII 2026
+
+114. [„Nachrichten vom Deutschen Landwirthschaftsrath”, 1901, szpalty 140 i 141](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=51) · DE  
+   Skąd pochodzą opisy wsi: z ankiety ministra rolnictwa z lat 1888–1889, przedrukowanej dosłownie dla 55 gmin. — Odczyt ze skanu · XII 2026
+
+115. [„Altpreußische Zeitung”, Elbląg, nr 295, 16 grudnia 1892](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1) · DE  
+   Krawiec z Popielewa, który zamarzł w drodze z kościoła w Konarzynach. — Odczyt ze skanu · XII 2026
+
+116. [Pruska Izba Poselska, druk nr 283, s. 1778](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=772) · DE  
+   Protest po wyborach z 20 października 1876 roku: wyborcy z Konarzyn przesunięci do trzeciej klasy. — Odczyt ze skanu · XII 2026
+
+117. [„Die Presse”, Toruń, nr 164, 16 lipca 1912, dodatek](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4) · DE  
+   Ośmiolatek z Konarzyn utonął w jeziorze podczas przerwy szkolnej. — Odczyt ze skanu · XII 2026
+
+118. [Obraz katolickich szkół elementarnych…, 1867, s. 68](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) · PL  
+   Szkoły w parafii Konarzyny: w Konarzynach 48 dzieci. — Odczyt ze skanu · XII 2026
+
+119. [„Unsere ATH”, gazeta zakładowa, Duisburg, nr 12, 1970](https://archive.org/details/Unsere_ATH_1970_N12) · DE  
+   Notatka o diamentowym weselu Leo Dikera, urodzonego w 1884 roku w „Konarczyn, Kreis Schlochau”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
