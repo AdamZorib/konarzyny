@@ -154,6 +154,10 @@ W lasach przy Konarzynach szkło robiono od dawna. Osadę „Glashütte Konarcz
 
 W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z [Żychc](https://adamzorib.github.io/zychce/). [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
+### Trzej Tandeccy
+
+Trzej Tandeccy z Konarzyn zdali maturę w Chojnicach: Johann w 1847 roku, Joseph w 1854 i Ignatz w 1856. Wszyscy trzej chcieli uczyć się na księdza w Pelplinie. Johann został proboszczem. Ignatz umarł jako student. [105](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n107) [106](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) [107](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n58) [108](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) [109](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) Czy byli synami organisty Antona, nie wiemy.
+
 ### Sąsiad z wojny secesyjnej
 
 W 1867 roku majątek w pobliskich Żychcach kupił Johann Heros von Borcke. Miał prawie dwa metry wzrostu i niezwykłą przeszłość. Pięć lat wcześniej popłynął do Ameryki i zaciągnął się do kawalerii Południa. Nie znał angielskiego, a papiery stracił po drodze. Generał Stuart i tak go przyjął. W 1863 roku pod Middleburgiem kula trafiła go w szyję. Przeżył. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po 1878 roku Żychce sprzedał. Dziś to wieś w gminie Konarzyny.
@@ -181,6 +185,10 @@ W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digital
 ### Remis i los
 
 W dziewiętnastym wieku głosowano w Prusach w trzech klasach, a w pierwszej byli najbogatsi. Przy wyborach do pruskiego sejmu, najpewniej jesienią 1882 roku, w Konarzynach oddano w niej cztery głosy. Dwa padły na karczmarza Klodzynskiego, dwa na kupca Todtenkopfa. Trzeba było głosować jeszcze raz. Zamiast tego pociągnięto los. Wygrał Todtenkopf, a sprawa trafiła potem do komisji sejmowej w Berlinie. Komisja uznała, że losować od razu nie było wolno. [36](https://www.digitale-sammlungen.de/de/view/bsb11502483?page=481)
+
+### Nocleg profesora
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 2 września obejrzał jeziora wokół Konarzyn i został tu na noc. Jezioro przy wsi było „bardzo ubogie w gatunki”. We wsi rosła za to szanta, dawne ziele na kaszel. 14 września przyjechał do Konarzyn jeszcze raz. [111](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103)
 
 ### Złocony cesarz
 
@@ -252,7 +260,7 @@ W niedzielę 17 czerwca 1900 roku, tydzień po wielkich rozruchach w Chojnica
 
 Berlińskie pismo o napadzie na sklep Todtenkopfa. Drukarz wpisał lipiec zamiast czerwca. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
-Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf z Konarzyn został prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf, syn kupca, zdał w 1891 roku maturę w Chojnicach i zapisał, że chce pracować w Banku Rzeszy. [110](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Został jednak prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie stracili cały dobytek. W niebezpieczeństwie było życie staruszki i sześciorga dzieci. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_176_163748)
 
@@ -1057,6 +1065,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [„Osorya” nr 4 (7), 2022, artykuł o malarzu z Brzeźna i Konarzyn](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-4-7-2022.pdf) · PL  
    Jan Bliźniewski w Konarzynach w 1760 roku i Jan Bliźniarski w Brzeźnie. — Sprawdzono ze źródłem · XII 2026
+
+105. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1847](https://archive.org/details/kpbc.umk.pl.543_konitz_jahresberichtuber_1847_001_212420/page/n107) · DE  
+   S. 18: tabela maturzystów z sierpnia 1847, dokończenie. — Odczyt ze skanu · XII 2026
+
+106. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1854](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) · DE  
+   S. 18: maturzyści, 15 marca oraz 24 i 25 lipca 1854. — Odczyt ze skanu · XII 2026
+
+107. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1856](https://archive.org/details/kpbc.umk.pl.550_konitz_jahresberichtuber_1856_001_212524/page/n58) · DE  
+   S. 19: tabela maturzystów, egzamin 18, 19 i 21 lipca 1856. — Odczyt ze skanu · XII 2026
+
+108. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+   S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+109. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n33) · DE  
+   S. 34: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+110. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1891](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) · DE  
+   S. 38: maturzyści, jesień 1890 i Wielkanoc 1891. — Odczyt ze skanu · XII 2026
+
+111. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=103) · DE  
+   S. 91–92: 2 IX 1887: jeziora koło Gr. Konarczyn, nocleg we wsi; 14 IX: powrót do Konarzyn. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
