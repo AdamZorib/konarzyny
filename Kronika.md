@@ -1530,7 +1530,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1: spis dróg celnych między Niemcami a Polską, umowa z 2 grudnia 1925 roku. — Odczyt ze skanu · XII 2026
 
 152. [Deutscher Reichsanzeiger, 12 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) · DE  
-   S. 13: Werner Scheunemann, dzierżawca majątku Kornlage. — Tekst rozpoznany maszynowo · XII 2026
+   S. 13: Werner Scheunemann, dzierżawca majątku Kornlage. — Odczyt ze skanu · XII 2026
 
 153. [Głos Pomorza, 3 XII 1981, nr 241 (9232)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3644) · PL  
    S. 7: ZSMP w Konarzynach prosi o dary dla dzieci, starszych i samotnych. — Tekst rozpoznany maszynowo · XII 2026
