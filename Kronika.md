@@ -50,7 +50,7 @@ W 1433 roku przez Pomorze przeszło wojsko husytów. Archeolog, który badał 
 
 W 1526 roku król Zygmunt I potwierdził Konarskim połowę Wielkich Konarzyn i całe Małe, razem z Chociną. Braci było siedmiu: Michał, Maciej, Mikołaj, Jan, Feliks, Marcin i Krzysztof. W 1549 roku Zygmunt August dodał im części Sąpolna i jeziora „za zasługi wojenne”. [16](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Ród poszedł wysoko. Feliks był pierwszym starostą w Hammersteinie, dzisiejszym [Czarnem](https://adamzorib.github.io/czarne/miasto/). Dwaj Konarscy, Dawid i Michał, zostali opatami w Oliwie. [3](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1570 roku wieś miała kościół i karczmę. Połowę trzymał Michał Konarski, sędzia człuchowski. Drugą połowę Jan Będzimirowski i Augustyn Pawłowski. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up)
+Ród poszedł wysoko. Feliks był starostą w Hammersteinie, dzisiejszym [Czarnem](https://adamzorib.github.io/czarne/miasto/). Dwaj Konarscy, Dawid i Michał, zostali opatami w Oliwie. [3](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) W 1570 roku wieś miała kościół i karczmę. Połowę trzymał Michał Konarski, sędzia człuchowski. Drugą połowę Jan Będzimirowski i Augustyn Pawłowski. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up)
 
 ![„Habet templum”](assets/pobor1570.webp)
 
@@ -160,7 +160,7 @@ Trzej Tandeccy z Konarzyn zdali maturę w Chojnicach: Johann w 1847 roku, Jo
 
 ### Sąsiad z wojny secesyjnej
 
-W 1867 roku majątek w pobliskich Żychcach kupił Johann Heros von Borcke. Miał prawie dwa metry wzrostu i niezwykłą przeszłość. Pięć lat wcześniej popłynął do Ameryki i zaciągnął się do kawalerii Południa. Nie znał angielskiego, a papiery stracił po drodze. Generał Stuart i tak go przyjął. W 1863 roku pod Middleburgiem kula trafiła go w szyję. Przeżył. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Po 1878 roku Żychce sprzedał. Dziś to wieś w gminie Konarzyny.
+W 1867 roku majątek w pobliskich Żychcach kupił Johann Heros von Borcke. Miał prawie dwa metry wzrostu i niezwykłą przeszłość. Pięć lat wcześniej popłynął do Ameryki i zaciągnął się do kawalerii Południa. Nie znał angielskiego, a papiery stracił po drodze. Generał Stuart i tak go przyjął. W 1863 roku pod Middleburgiem kula trafiła go w szyję. Przeżył. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Około 1880 roku Żychce sprzedał. Dziś to wieś w gminie Konarzyny.
 
 ## 1871–1918 · Złoty cesarz, bilard i kamienie
 
@@ -316,7 +316,7 @@ W niedzielę 17 czerwca 1900 roku, tydzień po wielkich rozruchach w Chojnica
 
 Berlińskie pismo o napadzie na sklep Todtenkopfa. Drukarz wpisał lipiec zamiast czerwca. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
-Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf, syn kupca, zdał w 1891 roku maturę w Chojnicach i zapisał, że chce pracować w Banku Rzeszy. [110](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Został jednak prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i Dąbrowy. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf, syn kupca, zdał w 1891 roku maturę w Chojnicach i zapisał, że chce pracować w Banku Rzeszy. [110](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Został jednak prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie stracili cały dobytek. W niebezpieczeństwie było życie staruszki i sześciorga dzieci. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_176_163748)
 
@@ -456,7 +456,7 @@ Roman Piwonka jest na liście z 23 grudnia 1914 roku. Prawie cztery lata póź
 
 ### Wieś w Polsce, dwór w Niemczech
 
-Traktat pokojowy zostawił Konarzyny Polsce, a [Sąpolno](https://adamzorib.github.io/sapolno/) Niemcom. [62](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Granicę wytyczano w terenie w 1920 roku. Ksiądz Schulz był przy tym w komisji. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) W końcu linia przeszła tuż za ostatnimi domami. Wieś z kościołem i jeziorem została w Polsce. Dwór, kilka minut drogi od kościoła, znalazł się w Niemczech. Nazwano go Kornlage. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) W 1927 roku mieszkało tam 137 osób. [66](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/)
+Traktat pokojowy zostawił Konarzyny Polsce, a [Sąpolno](https://adamzorib.github.io/sapolno/) Niemcom. [62](https://polona.pl/preview/f59fefe0-9b6b-412c-a709-8f30fb623268) Granicę wytyczano w terenie w 1920 roku. Ksiądz Schulz był przy tym w komisji. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Granicę tymczasową wyznaczono 16 lutego. W maju pracowała następna komisja. Po polskiej stronie zostały też sąsiednie Żychce i Ciecholewy. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) W końcu linia przeszła tuż za ostatnimi domami. Wieś z kościołem i jeziorem została w Polsce. Dwór, kilka minut drogi od kościoła, znalazł się w Niemczech. Nazwano go Kornlage. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Do 1922 roku nosił jeszcze starą nazwę, taką jak wieś: Groß Konarzyn. [163](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) W 1927 roku mieszkało tam 137 osób. [66](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1927/139/)
 
 Ksiądz Schulz miał na to własne wyjaśnienie. Gdy przyjechał biskup Okoniewski, ksiądz wskazał na obraz w głównym ołtarzu. Powiedział, że czci dla Matki Boskiej Częstochowskiej „niezawodnie zawdzięczać należy, że Konarzyny zostały przy Polsce i katolicyzmie”. [4](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
@@ -484,7 +484,7 @@ Umowa polsko-niemiecka. Pod literą c Groß Konarczyn i trzy inne miejsca. [63]
 
 2 grudnia 1925 roku podpisano w Poznaniu spis dróg, na których wolno było przekraczać granicę polsko-niemiecką z kontrolą paszportów i towarów. Numer 32 to droga z Kornlage do Konarzyn. Pod numerem 31 stoi droga z Piaszczyny (po niemiecku Reinwasser) do Brzeźna Szlacheckiego. Umowa weszła w życie dopiero 1 stycznia 1928 roku. Wtedy wydrukował ją niemiecki dziennik urzędowy. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
 
-Kornlage to nowa nazwa dworu w Konarzynach, który został po niemieckiej stronie. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Po pierwszej wojnie należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1929 roku dzierżawił go Werner Scheunemann. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) Czy byli rodziną, nie wiemy.
+Kornlage to nowa nazwa dworu w Konarzynach, który został po niemieckiej stronie. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Po pierwszej wojnie należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Miał on także majątek w [Dąbrowie](https://adamzorib.github.io/dabrowa/). Zmarł w grudniu 1922 roku. [165](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1929 roku dzierżawił go Werner Scheunemann. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) Był to kapitan marynarki, już po służbie. [166](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ZH6UHAWVHO57K2BNNSQ5TOJTEK5E7G6?issuepage=3) Czy byli rodziną, nie wiemy.
 
 ### Knur w nagrodę
 
@@ -526,7 +526,7 @@ O 5:30 strażnicy zauważyli Niemców i oddali pierwsze strzały. Niemiecki ba
 
 ### Co się z nimi stało
 
-Ksiądz Schulz odszedł z Konarzyn w 1931 roku do Subków. Był senatorem. 25 czerwca 1940 roku zamordowano go w obozie Stutthof. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) Porucznik Marciniak trafił do tego samego obozu w 1944 roku i tam najpewniej zmarł. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kazimierz Kociatkiewicz, ten od orkiestry, zginął w Katyniu. [100](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
+Ksiądz Schulz odszedł z Konarzyn w 1931 roku do Subków. Był senatorem. 25 czerwca 1940 roku zamordowano go w obozie Stutthof. [60](https://pl.wikipedia.org/wiki/Alfons_Schulz_(polski_duchowny)) Porucznik Marciniak trafił do tego samego obozu w 1944 roku i tam najpewniej zmarł. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kazimierz Kociatkiewicz, ten od orkiestry, został zamordowany w Katyniu. [100](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf) Był polskim jeńcem w radzieckim obozie w Kozielsku. W maju 2025 roku mieszkańcy uczcili jego pamięć przy kamieniu z tablicą. Straż Graniczna napisała wtedy, że to on wymyślił pomnik Piłsudskiego we wsi. [164](https://www.morski.strazgraniczna.pl/mor/aktualnosci/66219,Uczcili-pamiec-majora-Kociatkiewicza.html)
 
 ### Msza na czółnie
 
@@ -1497,6 +1497,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [„Die Presse”, Toruń, nr 11, 14 I 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_011_164090/page/n1) · DE  
    Liczba wiernych w parafiach katolickich diecezji pod koniec 1902 roku — Odczyt ze skanu · XII 2026
+
+163. [Heimatkreis Schlochau, strona o Przechlewie i okolicy](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/prechlau) · DE  
+   „Kornlage trug bis 1922 den Namen Groß Konarzyn, Gut”. Tekst z książki dawnych mieszkańców powiatu. — Opracowanie wtórne · odczyt XII 2026
+
+164. [Morski Oddział Straży Granicznej, „Uczcili pamięć majora Kociatkiewicza”, 26 V 2025](https://www.morski.strazgraniczna.pl/mor/aktualnosci/66219,Uczcili-pamiec-majora-Kociatkiewicza.html) · PL  
+   Uroczystość w Konarzynach 25 maja 2025 roku: Kozielsk, zbrodnia katyńska, pomnik Piłsudskiego, tablica. — Sprawdzono ze źródłem · XII 2026
+
+165. [Krzysztof Tyborski, „Wypadek na polowaniu. Hans Scheunemann (senior)”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
+   S. 13–14: majątki w Dąbrowie i koło Konarzyn, śmierć właściciela 8 grudnia 1922 roku. — Opracowanie wtórne · odczyt XII 2026
+
+166. [Deutsche Allgemeine Zeitung (Berlin), 18 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ZH6UHAWVHO57K2BNNSQ5TOJTEK5E7G6?issuepage=3) · DE  
+   S. 3, wiadomości rodzinne: „Kapitänleutnant a. D. Werner Scheunemann”, Kornlage bei Sampohl. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
