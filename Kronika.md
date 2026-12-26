@@ -118,7 +118,7 @@ Na cmentarzu od niepamiętnych czasów zbierały się kości ze starych grobów.
 
 Konstanty Kościński opisuje w 1906 roku zaproszenie na niezwykły pogrzeb. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-Ignacy dostał wieś w tym samym roku i to w losowaniu. Pięciu braci Skórzewskich dzieliło majątek po ojcu. Ignacy wyciągnął dobra giemelskie z Konarzynami, warte 72 020 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Ignacy dostał wieś w tym samym roku i to w losowaniu. Pięciu braci Skórzewskich dzieliło majątek po ojcu. Ignacy wyciągnął dobra giemelskie z Konarzynami, warte 72 020 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Nikt nie chce kupić
 
@@ -126,7 +126,7 @@ Dziedzic długo się nie utrzymał. W 1831 roku dobrami zarządzał już czło
 
 ![Piąty termin](assets/licytacja1833.webp)
 
-Dobra giemelskie z Konarzynami na sprzedaż. Oszacowano je na 63 262 talary. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536)
+Dobra giemelskie z Konarzynami na sprzedaż. Oszacowano je na 63 262 talary. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536)
 
 Z tych lat, z 1830 roku, znamy nazwiska gospodarzy: Zier, Kujawski, Knuth, Masłoch, Gospodarek, Domisch, Żyłka, Bajerski, Kuks, Kątek, Piekut, Dupczyk i Koseda. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) Gospodarkowie wrócą w tej kronice jeszcze dwa razy.
 
@@ -338,11 +338,15 @@ Leo Diker urodził się w 1884 roku w Konarzynach albo w Konarzynkach, bo ga
 
 W styczniu 1912 roku gazety napisały, że Piwonka sprzedał dwór w Konarzynach Niemcowi za pół miliona marek. Miał to być ostatni majątek dworski w polskich rękach. Gazeta najpewniej myślała o powiecie człuchowskim. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_017_166503/page/n5) Kto go kupił, nie podała. Po pierwszej wojnie światowej dwór należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
-W kwietniu urzędnik z Kwidzyna prowadził w Konarzynach zebranie o Brdzie. Postanowiono poszerzyć rzekę średnio do dziesięciu metrów i usunąć ostre zakręty. Miało to kosztować 180 000 marek. Zapłacić mieli właściciele ziemi nad rzeką. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5) Czy coś z tego zrobiono, nie wiemy.
+W kwietniu urzędnik z Kwidzyna prowadził w Konarzynach zebranie o Brdzie. Postanowiono poszerzyć rzekę średnio do dziesięciu metrów i usunąć ostre zakręty. Miało to kosztować 180 000 marek. Zapłacić mieli właściciele ziemi nad rzeką. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5) Czy coś z tego zrobiono, nie wiemy.
 
 ### Pieniądze w piecu
 
 Na początku 1912 roku karczmarz z Konarzyn trzymał oszczędności na piecu. Było to 600 marek w banknotach, zawiniętych w papier. Służąca sprzątała i pomyślała, że to śmieci. Wrzuciła wszystko do ognia. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4) Nazwiska karczmarza gazeta nie podała.
+
+![„Einen schweren Verlust”](assets/u_piec1912.webp)
+
+Po polsku: ciężka strata. W trzecim wierszu dokończenie nazwy wsi, Konarczyn. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4)
 
 ### Przerwa nad jeziorem
 
@@ -908,7 +912,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 135–139 (obrazy 143–147): pieczęć żelazna, pożar i odbudowa, ks. Wenda, ks. Wyczechowski, pogrzeb kości 1818 r., następcy do 1906 r. S. 138 obejrzana, reszta z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
 
 20. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000: oba Konarzyny między Brdą a Chociną. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000: oba Konarzyny między Brdą a Chociną. Zbiór Davida Rumseya w serwisie Mapster. — Odczyt ze skanu · XII 2026
 
 21. [Opracowanie o osadnictwie na dawnych Prusach Królewskich, 1958 (Bawarska Biblioteka Państwowa, bsb00096834)](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=144) · DE  
    Obraz 144 (s. 136), hasło nr 1594: „Glashütte Konarczyn”, jako nowa osada wymieniona pierwszy raz w XVII w. — Tekst rozpoznany maszynowo · XII 2026
@@ -917,7 +921,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 125: sekwestrator von Lukowicz na miejscu w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
 
 23. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1833](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) · DE  
-   Obraz 536: przymusowa sprzedaż dóbr Gemel, w tym Groß i Klein Konarzyn; szacunek 63 262 talary 7 sgr 6 fen. — Odczyt ze skanu · XII 2026
+   Obraz 536: przymusowa sprzedaż dóbr Gemel, w tym Groß i Klein Konarzyn; szacunek 63 262 talary 7 sgr 6 fen. — Odczyt ze skanu · XII 2026
 
 24. [W. J. A. von Tettau, J. D. H. Temme, Die Volkssagen Ostpreußens, Litthauens und Westpreußens, Berlin 1837](https://www.digitale-sammlungen.de/de/view/bsb10014291?page=266) · DE  
    S. 224, nr 236 „Der Bauer aus Konarzyn”: chłop, karty i diabeł. — Odczyt ze skanu · XII 2026
