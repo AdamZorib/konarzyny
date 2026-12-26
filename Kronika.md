@@ -268,7 +268,7 @@ Tak gazeta zatytułowała historię krawca Lütza. [47](https://archive.org/deta
 
 ### Pożegnanie na Boże Narodzenie
 
-Proboszcz Winter był w Konarzynach prawie dwadzieścia siedem lat. Znano go z tego, że pomagał ubogim. Na początku 1900 roku miał przenieść się do Miłobądza koło Tczewa. W pierwszy dzień świąt 1899 roku parafianie na wiele sposobów okazali mu szacunek. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
+Proboszcz Winter był w Konarzynach prawie dwadzieścia siedem lat. Znano go z tego, że pomagał ubogim. Na początku 1900 roku miał przenieść się do Miłobądza koło Tczewa. W pierwszy dzień Bożego Narodzenia 1899 roku parafianie na wiele sposobów okazali mu szacunek. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
 
 Parafia miała ponad siedem tysięcy ludzi. Od 1 stycznia 1900 roku podzielono ją na pół. Nowa parafia powstała w Swornegaciach. Należały do niej między innymi Laska i Parszczenica. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
 
