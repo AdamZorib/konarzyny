@@ -364,6 +364,14 @@ W 1914 roku miał 75 lat. Był ławnikiem we władzach wsi, doglądał szkoły
 
 Z Konarzyn poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Nosił to samo nazwisko co dawni właściciele dworu. Zginął 20 listopada 1914 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 147 wpisów z miejscem Groß Konarczyn (albo samo Konarczyn) w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Konarschin. To 124 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 29 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [126](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Robert Konteck, Roman Piwonka. Z 1915 roku: Anton Zylka, Gliscinski (bez imienia), Peter Kontek, Leo Kujawski, Johann Weyna, Arnold Wenk, Paul Lemanczyk, Herm. Bettin, Joseph Faetke, Johann Wirkus, Julius Höppner. Z 1916 roku: Franz Diekmann, Karl Ludwig Foitlinski, Karl Aschendorf, Richard Plamp, Gustav Greger, August Wrobel. Z 1917 roku: Paul Schewe, Roman Dycker. Z 1918 roku: Gustav Borchardt, Andreas Drewitzki, Johann Rudnik, Josef Kontek, Bernhard Kruth, Arnold Piwonka, Paul Fach. Z 1919 roku: Paul Zirra. [126](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Roman Piwonka jest na liście z 23 grudnia 1914 roku. Prawie cztery lata później, w październiku 1918 roku, wydrukowano nazwisko Arnolda Piwonki. Czy był z tej samej rodziny, nie wiemy. [126](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Granica tuż za kościołem
 
 ### Ksiądz Schulz
@@ -599,6 +607,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 VII 1912** — Ośmiolatek tonie w jeziorze w czasie szkolnej przerwy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
 
 **18 IV 1914** — Weteran Zylka: pięćdziesiąt lat od szturmu pod Düppel. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_094_168643/page/n5)
+
+**1914–1919** — Listy strat z wojny. Przy 29 nazwiskach słowo „nie żyje”. [126](https://doi.org/10.5281/zenodo.18330751)
 
 **6 XII 1918** — Polska Rada Ludowa w Konarzynach. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
@@ -1228,6 +1238,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [„Die Presse”, Toruń, nr 38, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4) · DE  
    Wiadomość z 12 lutego: spalone oszczędności karczmarza — Odczyt ze skanu · XII 2026
+
+126. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 147 wpisów z miejscem Groß Konarczyn (albo samo Konarczyn), Kreis Schlochau, 124 różne nazwiska z imieniem, 29 ze słowem „tot”. Także z przekręconą nazwą, na przykład Konarschin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
