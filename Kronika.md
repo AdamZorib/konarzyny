@@ -250,6 +250,10 @@ Prezes rejencji chwali ucznia krawieckiego Kontka. [43](https://www.digitale-sam
 
 W 1896 roku powstała we wsi ochotnicza straż pożarna. Prezesem był Franciszek Chirkowski, naczelnikiem Juliusz Zaremba. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
+### Głos ze Swornegaci
+
+We wrześniu 1898 roku gazeta z Grudziądza wymieniła miejscowości, które mogły już ze sobą rozmawiać przez telefon. Z Konarzyn dało się zadzwonić na przykład do Swornegaci, Zielonej Chociny, [Przechlewa](https://adamzorib.github.io/przechlewo/) i Bytowa. Trzeba było przyjść do miejscowego telegrafu. Trzy minuty na odległość do 50 kilometrów kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Bilard w życie
 
 Latem 1899 roku karczmarz von Kalkstein wystawił na dwór stół bilardowy, bo w sali miał być koncert. Rano stołu nie było. Stelmach i majster stolarski rozebrali go w nocy „fachowo”, jak przyznała gazeta. Chcieli go złożyć w innym miejscu i sprzedać. Części znaleziono w polach żyta. Zginęła też beczka likieru. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296129)
@@ -581,6 +585,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 VII 1893** — Uczeń krawca ratuje stolarza. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
 
 **1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+**30 IX 1898** — Gazeta: z Konarzyn można już zadzwonić do Swornegaci i Bytowa. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **VII 1899** — Bilard odnaleziony w życie. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296129)
 
@@ -1241,6 +1247,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 147 wpisów z miejscem Groß Konarczyn (albo samo Konarczyn), Kreis Schlochau, 124 różne nazwiska z imieniem, 29 ze słowem „tot”. Także z przekręconą nazwą, na przykład Konarschin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+127. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
