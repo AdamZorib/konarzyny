@@ -652,6 +652,12 @@ W marcu 1986 roku w Konarzynach brakowało węgla. Rolnicy, którzy oddawali 
 
 4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999) Strażacy zrobili też wykopy i fundamenty pod nową strażnicę, zwozili materiały i kładli tynki. W jednym budynku zmieściły się trzy garaże, biblioteka i ośrodek kultury. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
+### Koniec budowy
+
+W piątek 26 maja 1989 roku w Konarzynach zaczęło się wojewódzkie święto strażaków i działaczy kultury. Goście stanęli przed nowym ośrodkiem kultury z remizą. Budowano go od 1975 roku, a jednemu z wykonawców stale brakowało materiałów. Naczelnik gminy podał, że wszystko kosztowało 25 milionów złotych. Od dziewięciu do dziesięciu milionów miała być warta praca, którą mieszkańcy zrobili bez zapłaty. Z czego był zadowolony? „Że to wreszcie koniec budowy”, odpowiedział. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4004)
+
+Na boisku był festyn z grochówką i pokazami strażaków. Do wyborów do Sejmu i Senatu zostało dziewięć dni, więc przyjechali na niego także kandydaci. Jeden z nich podpisywał swoją powieść, a drugi rozdawał ulotki i gazetę z artykułem o sobie. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4004)
+
 ### Herbata i kanapka
 
 Na początku października 1995 roku gazeta opisała jesienne biegi przełajowe uczniów wiejskich szkół. Odbyły się w Konarzynach już czternasty raz. Przyjechało ponad 520 dzieci z czternastu szkół. Padało i było zimno. Wygrała szkoła z Cewic, a Konarzyny były drugie. Po biegach każdy dostał herbatę i kanapkę. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
@@ -835,6 +841,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1985** — Najczystsze powietrze w województwie. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
 **III 1986** — Gazeta pisze, że w spółdzielni nie ma węgla ani nawozów. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3591)
+
+**26 V 1989** — Święto strażaków przed nowym ośrodkiem kultury. [173](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4004)
 
 **X 1995** — Gazeta opisuje biegi ponad 520 uczniów wiejskich szkół. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
 
@@ -1579,6 +1587,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 172. [Gazeta Pomorska, 7 III 1939](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085689_256073/page/n5) · PL  
    S. 6: zebranie w Konarzynach. Śmietanczarnia, kasa pożyczek i plan elektryfikacji. — Odczyt ze skanu · XII 2026
+
+173. [Głos Pomorza, 30 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4004) · PL  
+   S. 4: relacja z kampanii przed wyborami 4 czerwca, w niej święto strażaków i działaczy kultury w Konarzynach i nowy ośrodek kultury. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
