@@ -222,6 +222,14 @@ Elbląska gazeta o odsłonięciu pomnika 25 sierpnia. [39](https://archive.org/
 
 Fragment protestu wyborczego z nazwiskiem Piwonki. [40](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=85)
 
+### Gospoda z kręgielnią
+
+W listopadzie 1891 roku August Schröder chciał sprzedać swoją gospodę w Konarzynach. Miała duży sklep i piekarnię. Działała od dwudziestu lat. Schröder pisał, że to jedyny większy lokal we wsi. Odbywały się w nim zebrania i koncerty. Spotykał się tam związek byłych żołnierzy. Była też kręgielnia. Schröder chciał za wszystko 17 tysięcy marek, z tego 5 tysięcy od razu. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_266_245842/page/n3) Czy ktoś kupił gospodę, nie wiemy.
+
+![„Kegelbahn”](assets/u_gospoda1891.webp)
+
+Po polsku: kręgielnia. Ogłoszenie Augusta Schrödera z Konarzyn. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_266_245842/page/n3)
+
 ### Półtorej mili w śniegu
 
 W czwartek 8 grudnia 1892 roku krawiec Peter Meier przyszedł z Popielewa do kościoła w Konarzynach. Miał dwadzieścia dziewięć lat. Po nabożeństwie posiedział w karczmie aż do zmierzchu. Potem ruszył do domu. Miał przed sobą półtorej mili, czyli jakieś jedenaście kilometrów. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1)
@@ -249,6 +257,12 @@ Notatka z toruńskiej gazety, 6 maja. [42](https://archive.org/details/jbc.bj.u
 Prezes rejencji chwali ucznia krawieckiego Kontka. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
 
 W 1896 roku powstała we wsi ochotnicza straż pożarna. Prezesem był Franciszek Chirkowski, naczelnikiem Juliusz Zaremba. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+### Muzyka dla pomnika
+
+Wiosną 1894 roku był w Konarzynach kolejny wieczór muzyki. Zebrane pieniądze miały pójść na utrzymanie i ozdobę „pomnika wojowników”. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_084_246778/page/n2) Może chodziło o pomnik cesarza z 1889 roku, ale pewności nie ma.
+
+W niedzielę 15 kwietnia 1894 roku zjechali się tu delegaci związków byłych żołnierzy z okręgu chojnickiego. Związków było osiemnaście. Zgłosiło się 45 delegatów i większość przyjechała. Po zebraniu obejrzeli pomnik cesarza Wilhelma I. Potem zasiedli do uroczystego posiłku z miejscowym związkiem. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1)
 
 ### Głos ze Swornegaci
 
@@ -299,6 +313,12 @@ Berlińskie pismo o napadzie na sklep Todtenkopfa. Drukarz wpisał lipiec zamia
 Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i [Dąbrowy](https://adamzorib.github.io/dabrowa/). [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77513954) Czterech dostało od trzech i pół do czterech miesięcy więzienia. Piątego uniewinniono. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343) W styczniu 1901 roku robotnik z cegielni w Żychcach dostał jeszcze tydzień więzienia. To on uderzył laską syna kupca, Feliksa Todtenkopfa, i to dwa razy. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520892) Todtenkopfowie handlowali we wsi co najmniej od 1863 roku. [31](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81585456) Isidor Todtenkopf, syn kupca, zdał w 1891 roku maturę w Chojnicach i zapisał, że chce pracować w Banku Rzeszy. [110](https://archive.org/details/kpbc.umk.pl.578_konitz_konigliches_1891_001_217378/page/n37) Został jednak prawnikiem w służbie państwa. [44](https://www.digitale-sammlungen.de/de/view/bsb11529474?page=426) W 1910 roku w całej wsi mieszkały już tylko cztery osoby wyznania żydowskiego. W 1885 roku było ich dwadzieścia pięć. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) [37](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie stracili cały dobytek. W niebezpieczeństwie było życie staruszki i sześciorga dzieci. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_176_163748)
+
+### Nowy proboszcz
+
+W styczniu 1900 roku pisano, że następcą księdza Wintera będzie ksiądz Krefft z Bytowa. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_009_260108/page/n1) Został nim jednak ksiądz Ulatowski. Najpierw tylko zarządzał parafią. W kwietniu gazeta podała, że jest już proboszczem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_093_260192/page/n4)
+
+Uroczystość odbyła się 7 sierpnia. Przyszły tysiące ludzi różnych wyznań. Procesja zaprowadziła księdza do kościoła. Przy mszy pomagało mu trzech diakonów, których przysłał biskup. Były dwa kazania, po polsku i po niemiecku. Pod plebanią nowy proboszcz przemówił po niemiecku i wzniósł okrzyk na cześć biskupa i cesarza. Gazeta przekręciła jego nazwisko i napisała „Ulanowski”. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4)
 
 ### Zabita przed procesem
 
@@ -510,6 +530,12 @@ W sierpniu 1985 roku „Głos Pomorza” wyliczył, które fabryki trują. „
 
 W lutym 1985 roku w ośrodku kultury odbył się pierwszy Turniej Gawędziarzy Ludowych Kaszub. Wygrał Józef Roszman z Gnieżdżewa. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326) W marcu harcerze obchodzili pięćdziesięciolecie drużyny. Należało do nich prawie sto osób. Na sztandar zarobili częściowo sami: kopali ziemniaki, sadzili las, zbierali jabłka. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3351)
 
+### Cukier dla pszczół
+
+Wiosną 1985 roku pszczelarze z Konarzyn napisali do „Głosu Pomorza”. Dawniej każdy odbierał swój cukier dla pszczół w sklepie. Teraz koło miało samo zebrać pieniądze, zamówić transport i przywieźć z Człuchowa trzy i pół tony. „Kto ma go załadować i rozładować?”, pytali. Bali się, że potrwa to miesiąc albo dwa. „Wtedy już cukier nie będzie pszczołom potrzebny”. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3359) Jak się to skończyło, nie wiemy.
+
+W marcu 1986 roku teatr szkolny z Konarzyn miał po raz pierwszy wystąpić w Słupsku, na Dniach Kultury Kaszubsko-Pomorskiej. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3587)
+
 ### Wspólny język
 
 4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
@@ -580,9 +606,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 XI 1890** — Rolnik Piwonka zostaje na sali. [40](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=85)
 
+**XI 1891** — Gospoda z kręgielnią na sprzedaż. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_266_245842/page/n3)
+
 **8 XII 1892** — Krawiec Meier nie dochodzi do domu. [115](https://archive.org/details/dlibra.bibliotekaelblaska.pl.295.10539599/page/n1)
 
 **23 VII 1893** — Uczeń krawca ratuje stolarza. [43](https://www.digitale-sammlungen.de/de/view/bsb11575919?page=601)
+
+**15 IV 1894** — Zjazd delegatów osiemnastu związków byłych żołnierzy. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1)
 
 **1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
@@ -597,6 +627,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 III 1900** — Odpust, o który potem pytał sąd. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
 
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
+
+**7 VIII 1900** — Uroczyste wprowadzenie proboszcza Ulatowskiego. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4)
 
 **VI 1907** — Trzyletnia dziewczynka świadkiem w sądzie. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
 
@@ -643,6 +675,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1979** — Rolnik czeka na szosie z prosiakiem dla Gierka. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 **II 1985** — Pierwszy turniej gawędziarzy. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326)
+
+**IV 1985** — Pszczelarze piszą do gazety w sprawie cukru. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3359)
 
 **VIII 1985** — Najczystsze powietrze w województwie. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
 
@@ -1253,6 +1287,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 45: „Gr. Konarczyn mit Abb. Gr. Konarczyn”, oba wyznania („par.”), razem trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+129. [„Der Gesellige”, Grudziądz, nr 266, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_266_245842/page/n3) · DE  
+   Ogłoszenie Augusta Schrödera: gospoda z kręgielnią w „Groß-Konarzyn” na sprzedaż, trzy mile od Chojnic — Odczyt ze skanu · XII 2026
+
+130. [„Der Gesellige”, Grudziądz, nr 84, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_084_246778/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 10 kwietnia: wieczór muzyki w Konarzynach — Odczyt ze skanu · XII 2026
+
+131. [„Der Gesellige”, Grudziądz, nr 90, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 kwietnia: zjazd delegatów związków weteranów w Konarzynach — Odczyt ze skanu · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 9, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_009_260108/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 10 stycznia: następcą księdza Wintera ma być Krefft z Bytowa — Odczyt ze skanu · XII 2026
+
+133. [„Der Gesellige”, Grudziądz, nr 93, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_093_260192/page/n4) · DE  
+   Wiadomości kościelne: Ulatowski, dotąd zarządca parafii „Gr.-Konarzyn”, zostaje jej proboszczem — Odczyt ze skanu · XII 2026
+
+134. [„Der Gesellige”, Grudziądz, nr 185, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 8 sierpnia: uroczyste wprowadzenie proboszcza, którego gazeta nazywa „Ulanowski” — Odczyt ze skanu · XII 2026
+
+135. [Głos Pomorza, nr 83 z 10 IV 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3359) · PL  
+   „Cukier dla pszczół”: list Koła Pszczelarzy w Konarzynach — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Głos Pomorza, nr 67 z 20 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3587) · PL  
+   Program Dni Kultury Kaszubsko-Pomorskiej w Słupsku, wśród wykonawców teatr szkolny z Konarzyn — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
