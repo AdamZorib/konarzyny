@@ -266,6 +266,12 @@ W lipcu 1899 roku, dziesięć dni po notatce o bilardzie, gazeta w Toruniu w
 
 Tak gazeta zatytułowała historię krawca Lütza. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_171_160933)
 
+### Pożegnanie na Boże Narodzenie
+
+Proboszcz Winter był w Konarzynach prawie dwadzieścia siedem lat. Znano go z tego, że pomagał ubogim. Na początku 1900 roku miał przenieść się do Miłobądza koło Tczewa. W pierwszy dzień świąt 1899 roku parafianie na wiele sposobów okazali mu szacunek. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
+
+Parafia miała ponad siedem tysięcy ludzi. Od 1 stycznia 1900 roku podzielono ją na pół. Nowa parafia powstała w Swornegaciach. Należały do niej między innymi Laska i Parszczenica. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
+
 ### Odpust przed sądem
 
 11 marca 1900 roku zamordowano w Chojnicach gimnazjalistę Ernsta Wintera. W mieście rozeszła się fałszywa pogłoska, że zabili go Żydzi. Rozruchy trwały miesiącami, a sprawcy nigdy nie znaleziono. Tego samego dnia był w Konarzynach odpust. Ponad pół roku później sąd w Chojnicach wypytywał świadków, co kto wtedy robił i o której wyjechał ze wsi. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
@@ -547,6 +553,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
 **VII 1899** — Bilard odnaleziony w życie. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296129)
+
+**25 XII 1899** — Parafianie żegnają proboszcza Wintera. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
+
+**1 I 1900** — Parafia podzielona, nowa powstaje w Swornegaciach. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
 
 **11 III 1900** — Odpust, o który potem pytał sąd. [49](https://www.digitale-sammlungen.de/de/view/bsb12070606?page=796)
 
@@ -1173,6 +1183,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Thorner Zeitung, 16 VI 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599336/page/n0) · DE  
    Wiadomość o śmierci stajennego przy budowie szosy. — Odczyt ze skanu · XII 2026
+
+121. [„Der Gesellige”, Grudziądz, nr 304, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 27 grudnia: odchodzi proboszcz Winter, parafia podzielona — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
