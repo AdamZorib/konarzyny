@@ -264,6 +264,12 @@ Wiosną 1894 roku był w Konarzynach kolejny wieczór muzyki. Zebrane pieniąd
 
 W niedzielę 15 kwietnia 1894 roku zjechali się tu delegaci związków byłych żołnierzy z okręgu chojnickiego. Związków było osiemnaście. Zgłosiło się 45 delegatów i większość przyjechała. Po zebraniu obejrzeli pomnik cesarza Wilhelma I. Potem zasiedli do uroczystego posiłku z miejscowym związkiem. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1)
 
+### Aptekarz Kaspari
+
+W maju 1896 roku aptekarz Kaspari z Konarzyn kupił aptekę w Ujściu nad Notecią. Zapłacił 65 000 marek. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n5) Czy wcześniej prowadził aptekę w Konarzynach, nie wiemy.
+
+Trzy lata wcześniej M. Caspari z Konarzyn szukał ucznia do sklepu połączonego z gospodą. Sprzedawał też żelazo. Uczeń miał znać polski. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_210_246279/page/n6) Czy byli rodziną, nie wiemy. Nie wiemy też, czy była to gospoda ze sklepem, którą w 1891 roku sprzedawał August Schröder.
+
 ### Głos ze Swornegaci
 
 We wrześniu 1898 roku gazeta z Grudziądza wymieniła miejscowości, które mogły już ze sobą rozmawiać przez telefon. Z Konarzyn dało się zadzwonić na przykład do Swornegaci, Zielonej Chociny, [Przechlewa](https://adamzorib.github.io/przechlewo/) i Bytowa. Trzeba było przyjść do miejscowego telegrafu. Trzy minuty na odległość do 50 kilometrów kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -514,6 +520,8 @@ Po wojnie granica państwa zniknęła, ale wieś i dwór dalej były osobno. Wi
 
 Pod koniec lat siedemdziesiątych wieś zbudowała sobie szkołę. Od pierwszego wykopu do przecięcia wstęgi minęły 283 dni. Połowę wartości stanowiła praca mieszkańców. Jeszcze w czasie budowy Ciecholewy, „trochę z zazdrości”, zaczęły po cichu robić drogę. Potem Żychce postawiły sklep ze świetlicą. „To żadna wielka filozofia”, tłumaczył naczelnik gminy Mieczysław Pruski. „Trzeba iść za ciosem”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3398) W 1984 roku mieszkańcy gminy wypracowali społecznie najwięcej w województwie, ponad sześć tysięcy złotych na osobę. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3518)
 
+Wcześniej, w październiku 1981 roku, gazeta pisała o innej budowie. Rolnicy z gminy chcieli mieć na miejscu bank spółdzielczy. Prace niedawno się zaczęły. Jeszcze w tym samym roku budynek miał być gotowy w stanie surowym, czyli bez wykończenia. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) Kiedy bank otwarto, nie wiemy.
+
 ### Prosiak dla Gierka
 
 W 1979 roku przez Konarzyny przejeżdżali Edward Gierek, najważniejszy człowiek w państwie, i premier Piotr Jaroszewicz. Dwa dni wcześniej było już wiadomo, że się nie zatrzymają. Pewien rolnik i tak upiekł prosiaka. Stanął z nim na szosie i czekał, bo może goście będą głodni. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Co się stało z prosiakiem, nie wiemy.
@@ -614,6 +622,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 IV 1894** — Zjazd delegatów osiemnastu związków byłych żołnierzy. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1)
 
+**V 1896** — Aptekarz Kaspari kupuje aptekę w Ujściu. [137](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n5)
+
 **1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
 **30 IX 1898** — Gazeta: z Konarzyn można już zadzwonić do Swornegaci i Bytowa. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -673,6 +683,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 V 1967** — Przez okolicę jedzie Wyścig Pokoju. [88](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-16-2025.pdf)
 
 **1979** — Rolnik czeka na szosie z prosiakiem dla Gierka. [89](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+**X 1981** — Gazeta: zaczęła się budowa banku. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607)
 
 **II 1985** — Pierwszy turniej gawędziarzy. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326)
 
@@ -1311,6 +1323,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Głos Pomorza, nr 67 z 20 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3587) · PL  
    Program Dni Kultury Kaszubsko-Pomorskiej w Słupsku, wśród wykonawców teatr szkolny z Konarzyn — Tekst rozpoznany maszynowo · XII 2026
+
+137. [„Der Gesellige”, Grudziądz, nr 112, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_112_257675/page/n5) · DE  
+   Wiadomość z Ujścia z 9 maja: aptekę kupił Kaspari z Konarzyn — Odczyt ze skanu · XII 2026
+
+138. [„Der Gesellige”, Grudziądz, nr 210, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_210_246279/page/n6) · DE  
+   Ogłoszenie: M. Caspari z Konarzyn szuka ucznia — Odczyt ze skanu · XII 2026
+
+139. [Głos Pomorza, nr 204, X 1981](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) · PL  
+   Rolnicy z gminy Konarzyny budują bank spółdzielczy — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
