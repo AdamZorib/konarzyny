@@ -152,7 +152,7 @@ W lasach przy Konarzynach szkło robiono od dawna. Osadę „Glashütte Konarcz
 
 ### Poczta i sąd
 
-W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z [Żychc](https://adamzorib.github.io/zychce/). [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
+W 1844 roku wieś miała nawet własny sąd patrymonialny, czyli taki, który należał do dziedzica. Ogłosił on wtedy umowę małżeńską organisty Antona Tandeckiego i wdowy Rosalii Depki z Żychc. [26](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=667) 1 sierpnia 1860 roku straciła za to pocztę. Przeniesiono ją do [Przechlewa](https://adamzorib.github.io/przechlewo/). [30](https://www.digitale-sammlungen.de/de/view/bsb10014932?page=223)
 
 ### Trzej Tandeccy
 
@@ -472,6 +472,12 @@ Droga ze wsi do Chojnic, do własnego starostwa, przez pięć kilometrów biegł
 
 Dlaczego dwór został w Niemczech? Opowiadano o tym tak. Majątkiem zajmował się wtedy kuzyn właściciela, Waldemar, z żoną Cesirą, Włoszką. Komisją, która wytyczała granicę, kierował francuski generał. Miał pod sobą włoskiego pułkownika. Okazało się, że pułkownik zna jej rodzinę. Linia przeszła tuż przy dworskim warzywniaku. „Madame gagné la bataille”, powiedział Cesirze właściciel, Hans Scheunemann. To znaczy: pani wygrała bitwę. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Czy pułkownik naprawdę o czymś zdecydował, nie wiemy.
 
+### „Przytul nas”
+
+6 sierpnia 1924 roku prezydent Stanisław Wojciechowski przyjechał do Brus. Do Konarzyn nie mógł dojechać, więc ksiądz Schulz pojechał do niego. Gazeta pisała go po polsku: Szulc. Przypomniał, że siedział w więzieniu, bo starał się o przyłączenie tych wsi do Polski. Mówił w imieniu jedenastu tysięcy ludzi z polskiej części dawnego powiatu człuchowskiego. [167](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+
+Prosił: „Polsko, nie traktuj odcinka naszego jako ciężaru bezużytecznego, lecz przytul nas”. Oddał prezydentowi pismo z listą potrzeb. [167](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1) Co prezydent odpowiedział, nie wiemy.
+
 ### Krowy przechodzą
 
 Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W czterech miejscach w tych stronach, także w Groß Konarczyn, wolno było paść bydło na działkach po drugiej stronie i chodzić tam drogami bez przeszkód. [63](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39) [64](https://archive.org/details/united-nations-treaty-series_1927_64_1-4)
@@ -479,6 +485,16 @@ Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W 
 ![Pastwiska przez granicę](assets/granica1926.webp)
 
 Umowa polsko-niemiecka. Pod literą c Groß Konarczyn i trzy inne miejsca. [63](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39)
+
+### Szklanka maślanki
+
+W lipcu 1926 roku dziennikarz, który pisał do gazety z Grudziądza, szedł pieszo z Charzyków do Konarzyn. Po drodze zatrzymał go strażnik graniczny. Zapalili papierosy. Strażnik narzekał, że służba jest nudna: osiem godzin rano, po południu albo w nocy. Dziennikarz widział też, jak niemiecki strażnik na koniu rozmawiał z polskim. Dzielił ich tylko rów przy szosie. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_169/page/n3)
+
+![„Świat deskami zabity”](assets/u_reportaz1926_115.webp)
+
+Tak dziennikarz zatytułował swoją wyprawę do Konarzyn w lipcu 1926 roku. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_169/page/n3)
+
+W Konarzynach poprosił księdza Schulza o szklankę maślanki i o trochę historii. Ksiądz był tu proboszczem od 21 lat. Opowiadał o dawnych dziedzicach i o koniuchach, czyli ludziach pilnujących koni. Według niego od nich wzięła się nazwa wsi. Potem był obiad, a po obiedzie ksiądz poszedł się zdrzemnąć. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_169/page/n3)
 
 ### Przejście numer 32
 
@@ -490,9 +506,21 @@ Kornlage to nowa nazwa dworu w Konarzynach, który został po niemieckiej stron
 
 W maju 1930 roku na zebranie kółka rolniczego przyszło 150 osób. Założono spółdzielnię „Gęś Pomorska” i zapisały się do niej 32 osoby. Namawiano też do uprawy wikliny, ale zgłosiło się tylko kilku rolników. W czerwcu rozdano nagrody za tucz świń. Zwyciężczyni z Konarzynek dostała rasowego knura. [84](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-14-2024.pdf)
 
+### Grochówka i sztandar
+
+W czerwcu 1930 roku dziennikarz z Bydgoszczy przyjechał do Konarzyn na święto. Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, poświęcało swój sztandar. Goście przyjechali aż z Borzyszków i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), a także zza granicy. W pierwszej parze chrzestnych sztandaru stanęli żona starosty i Kątek, robotnik leśny z Kopernicy. Gazeta nie była bezstronna. Sama podarowała gwóźdź do sztandaru i 70 złotych. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
+
+![Święto w Konarzynach](assets/u_sztandar1930_115.webp)
+
+Nagłówek reportażu z czerwca 1930 roku. W drugim wierszu jest pomyłka drukarza. Zamiast „dochów” miało być „Gochów”. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
+
+Na obiad wszyscy, biedni i bogaci, dostali grochówkę ze skwarkami i kiełbasą. Bawili się potem na łące proboszcza, tuż przy granicy. Chłopcy podrzucali czapki i krzyczeli tak głośno, że było ich słychać po drugiej stronie. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
+
 ### Ten sam cokół
 
 Granitowy cokół po cesarzu stał dalej. 16 października 1932 roku odsłonięto na nim pomnik Józefa Piłsudskiego. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Ufundowali go mieszkańcy z pomocą Straży Granicznej. Na uroczystość przyjechał wojewoda. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
+
+Gazeta z Wąbrzeźna napisała, że pomnik powstał tylko ze składek miejscowych ludzi. Pomogli proboszcz Tychnowski, nauczyciele i baron Lerchenfeld z [Żychc](https://adamzorib.github.io/zychce/). Pomnik był kamienną kolumną w kształcie słupa granicznego, z orłem na szczycie. Pośrodku była tablica z brązu z wizerunkiem Piłsudskiego. Odsłonił go wojewoda Kirtiklis. [170](https://archive.org/details/kpbc.umk.pl.KM_01049_1932_123_240258/page/n0)
 
 ### Zielone mundury
 
@@ -512,6 +540,12 @@ Fragment artykułu Ignacego Markowskiego w „Czatach”. [76](https://polona.p
 
 6 stycznia 1935 roku żony strażników urządziły gwiazdkę dla dzieci ze swoich rodzin. „Gwiazdor” obdarował osiemdziesięcioro. Dla pięćdziesięciorga najbiedniejszych dzieci zrobiono gwiazdkę osobno, na placówkach blisko ich domów. Nie miały butów ani ciepłych ubrań, żeby przyjść do wsi. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
+### Worek pod ołtarzem
+
+We wrześniu 1935 roku gazety napisały o skarbie w kościele. Przy pracach pod stopniami ołtarza znaleziono blaszaną szkatułkę i woreczek ze srebrnymi monetami. Były tam 72 talary z 1764 roku, talary z 1776 roku i 169 pruskich groszy z 1778 roku. Na monetach byli królowie Prus. [171](https://archive.org/details/kpbc.umk.pl.KM_01244_1935_109_237754/page/n3)
+
+W szkatułce leżały też dwie kartki. Jednej nie dało się odczytać. Drugą napisano 14 lutego 1823 roku. Mówiła o 23 złotych z brackiej kasy Opatrzności Boskiej, czyli najpewniej z kasy kościelnego bractwa. Trzymał je na wydatki organista Marcin Tandeczka. Po jego śmierci zamknięto je w szkatułce. Skąd wzięła się reszta monet, gazeta nie wyjaśniła. Złożono je w kasie parafii. [171](https://archive.org/details/kpbc.umk.pl.KM_01244_1935_109_237754/page/n3) Co stało się z nimi później, nie wiemy.
+
 ### Strażacy zza granicy
 
 Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomoc przyjechały dwa oddziały strażaków z Niemiec, drogą celną z Kornlage. Gdy opanowano ogień, wrócili „tą samą drogą do Niemiec pod nadzorem Straży Granicznej i urzędnika celnego”. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347) Do wojny zostało około ośmiu miesięcy.
@@ -519,6 +553,12 @@ Na przełomie 1938 i 1939 roku zapaliło się u kupca Leona Baudnera. Na pomo
 ![„Niemiecka straż pożarna przekracza granicę”](assets/pozar1939.webp)
 
 Notatka z „Czat” z 10 stycznia. W treści omyłkowo „straż graniczna”. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+
+### Śmietana, pożyczki i prąd
+
+Na początku marca 1939 roku na zebranie w Konarzynach przyszło ponad 300 osób. Urządził je Obóz Zjednoczenia Narodowego, czyli partia ówczesnego rządu. Miała tu 250 członków. Otworzyła śmietanczarnię, w której odbierano od rolników śmietanę, i kasę pożyczek bez odsetek. Do kasy należało 50 osób. [172](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085689_256073/page/n5)
+
+Na 1939 rok przewodniczący Kręcki z Ciecholew zapowiadał nowy budynek śmietanczarni i starania o prąd dla wsi. Zebrani uchwalili też, że Polska powinna dostać kolonie za morzem. [172](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085689_256073/page/n5) Gazeta bardzo ten oddział chwaliła. Czy prąd dotarł tu przed wojną, nie wiemy.
 
 ### 1 września 1939 roku
 
@@ -750,7 +790,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1920** — Granica między wsią a dworem. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
+**6 VIII 1924** — Ksiądz Schulz przemawia do prezydenta w Brusach. [167](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1)
+
 **2 XII 1925** — Umowa o przejściach granicznych. Numer 32 to Kornlage i Konarzyny. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
+
+**24 VII 1926** — Dziennikarz przychodzi pieszo do księdza Schulza. [169](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_169/page/n3)
+
+**VI 1930** — Święto dawnych żołnierzy i poświęcenie sztandaru. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
 
 **16 X 1932** — Piłsudski na cokole po cesarzu. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
@@ -758,7 +804,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 I 1935** — Dwie gwiazdki dla dzieci. [76](https://polona.pl/preview/f8680d6b-23af-4be2-82a7-af91b741c63e)
 
+**IX 1935** — Gazeta pisze o monetach znalezionych pod stopniami ołtarza. [171](https://archive.org/details/kpbc.umk.pl.KM_01244_1935_109_237754/page/n3)
+
 **10 I 1939** — „Czaty” piszą o niemieckich strażakach. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
+
+**5 III 1939** — Ponad 300 osób na zebraniu. Plan budowy śmietanczarni i starań o prąd. [172](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085689_256073/page/n5)
 
 **1 IX 1939** — Walki od 5:30 do dziesiątej. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
@@ -905,6 +955,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Piotr Marciniak** — porucznik, bronił okolic wsi w 1939 roku
 
 **Franciszek Wołoszyk** — ksiądz z Konarzyn, ukrywał się z partyzantami
+
+**Marcin Tandeczka** — organista, zmarł najpóźniej na początku 1823 roku
 
 **Zbigniew Paprzycki** — agent amerykańskiego wywiadu, 1945 rok
 
@@ -1509,6 +1561,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 166. [Deutsche Allgemeine Zeitung (Berlin), 18 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ZH6UHAWVHO57K2BNNSQ5TOJTEK5E7G6?issuepage=3) · DE  
    S. 3, wiadomości rodzinne: „Kapitänleutnant a. D. Werner Scheunemann”, Kornlage bei Sampohl. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Pomorski, 10 VIII 1924](https://archive.org/details/kpbc.umk.pl.KM_01052_1924_185_265806/page/n1) · PL  
+   S. 2: mowy na przyjęciu prezydenta w Brusach 6 sierpnia. Mówi ksiądz Alfons Szulc z Konarzyn. — Odczyt ze skanu · XII 2026
+
+168. [Dziennik Bydgoski, 13 VI 1930](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3) · PL  
+   S. 4: „Na pograniczu w Człuchowskiem”, reportaż ze święta w Konarzynach. — Odczyt ze skanu · XII 2026
+
+169. [Głos Pomorski, 27 VII 1926](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS000195_1926_169/page/n3) · PL  
+   S. 4: „Świat deskami zabity”, reportaż z drogi do Konarzyn. — Odczyt ze skanu · XII 2026
+
+170. [Głos Wąbrzeski, 22 X 1932](https://archive.org/details/kpbc.umk.pl.KM_01049_1932_123_240258/page/n0) · PL  
+   S. 1: odsłonięcie pomnika Piłsudskiego w Konarzynach. — Odczyt ze skanu · XII 2026
+
+171. [Głos Lubawski, 14 IX 1935](https://archive.org/details/kpbc.umk.pl.KM_01244_1935_109_237754/page/n3) · PL  
+   S. 4: monety z XVIII wieku pod stopniami ołtarza w Konarzynach. — Odczyt ze skanu · XII 2026
+
+172. [Gazeta Pomorska, 7 III 1939](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-085689_256073/page/n5) · PL  
+   S. 6: zebranie w Konarzynach. Śmietanczarnia, kasa pożyczek i plan elektryfikacji. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
