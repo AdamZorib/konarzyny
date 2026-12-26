@@ -184,7 +184,7 @@ W 1877 roku w powiecie człuchowskim była wielka bieda i szerzył się tyfu
 
 ### 191 dzieci
 
-W 1867 roku do katolickiej szkoły w Konarzynach chodziło czterdzieścioro ośmioro dzieci. W Swornychgaciach, w tej samej parafii, było ich trzy razy więcej: sto pięćdziesiąt troje. [118](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1900 roku wieś razem z wybudowaniami, czyli gospodarstwami za wsią, miała już trzy posady nauczycieli. [128](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+W 1867 roku do katolickiej szkoły w Konarzynach chodziło czterdzieścioro ośmioro dzieci. W Swornychgaciach, w tej samej parafii, było ich trzy razy więcej: sto pięćdziesiąt troje. [118](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) Najpewniej do 1897 roku uczył tu też Ernst Gohr, który badał burze. Wcześniej pracował [w Żychcach](https://adamzorib.github.io/zychce/#gohr1887). [177](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533/page/n2) W 1900 roku wieś razem z wybudowaniami, czyli gospodarstwami za wsią, miała już trzy posady nauczycieli. [128](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### Remis i los
 
@@ -1615,6 +1615,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 176. [Dzień Bydgoski, 11 X 1934](https://archive.org/details/kpbc.umk.pl.publikacja34231_191610) · PL  
    Nr 231, wiadomość z Konarzyn: „Akcja na Challenge 1936 r.”, ze skrótem listu miejscowego Związku Strzeleckiego. — Tekst rozpoznany maszynowo · XII 2026
+
+177. [„Die Presse”, Toruń, nr 218, wrzesień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533/page/n2) · DE  
+   Wiadomość z 15 września o odejściu nauczyciela Gohra na emeryturę. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
