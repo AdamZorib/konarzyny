@@ -434,6 +434,10 @@ W grudniu 1915 roku główny nauczyciel Steffen z Konarzyn dał ogłoszenie d
 
 Nauczyciel Steffen szuka w gazecie strzelby z trzema lufami. Daje za nią skrzypce z futerałem i smyczkiem. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3446YJZJ3MGFR7335GKBJNQI55OVAZKE?issuepage=4)
 
+### Dwór znowu sprzedany
+
+W 1912 roku gazety pisały, że Piwonka sprzedał dwór Niemcowi. W grudniu 1917 roku gazeta z Torunia wymieniła dwór w Konarzynach wśród majątków, które ostatnio zmieniły właściciela. Takie majątki często trafiały wtedy w trzecie albo czwarte ręce. [174](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Kto tym razem kupił Konarzyny, nie napisała.
+
 ### Dziewięciu synów Lemanczyka
 
 W sierpniu 1918 roku gazeta z Królewca napisała o dwóch rodzinach z wybudowań Konarzyn. Gospodarz Thomas Lemanczyk miał dziewięciu synów. Siedmiu z nich dostało Krzyż Żelazny. Najmłodszy był chrześniakiem cesarza. Leżał ciężko ranny w szpitalu polowym na zachodzie. Na wojnie było też sześciu synów wdowy Mathilde Schulz. Pięciu z nich miało Krzyż Żelazny. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RY3XNMIAJYTTVRUS2M3A5J2TZPJKZW7V?issuepage=7)
@@ -1590,6 +1594,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 173. [Głos Pomorza, 30 V 1989](https://bibliotekacyfrowa.eu/dlibra/publication/edition/4004) · PL  
    S. 4: relacja z kampanii przed wyborami 4 czerwca, w niej święto strażaków i działaczy kultury w Konarzynach i nowy ośrodek kultury. — Tekst rozpoznany maszynowo · XII 2026
+
+174. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+   Wiadomość z Człuchowa z 11 grudnia: handel majątkami w powiecie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
