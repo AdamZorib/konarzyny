@@ -574,6 +574,12 @@ W 1979 roku przez Konarzyny przejeżdżali Edward Gierek, najważniejszy czło
 
 W Zielonej Hucie, wsi obok Konarzyn, stały przy szosie dwa tramwaje. Zbudowano je w 1927 roku. Jeździły po Łodzi, potem trafiły do Bydgoszczy, a na koniec były altankami w ośrodku wczasowym. W latach siedemdziesiątych mieszkaniec wsi, który zajmował się handlem, dał za nie, jak opowiada rodzina, „krowę”. Potrzebował magazynu na zboże i drewno. W grudniu 2022 roku wagony wróciły do Łodzi, do miłośników starych tramwajów. Podróż trwała dwa dni. [90](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-1-8-2023.pdf)
 
+### Ubranka ze zbiórki
+
+Na początku grudnia 1981 roku młodzieżowa organizacja ZSMP prosiła mieszkańców gminy o dary. Miały trafić do dzieci z dużych i biednych rodzin, do ludzi starych, samotnych i niepełnosprawnych. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3644) W świątecznym numerze, już w stanie wojennym, „Głos Pomorza” napisał, że w Konarzynach zaczyna działać sklep młodzieżowy z ubrankami dla niemowląt i dzieci. Rzeczy pochodziły ze zbiórek i ze skupu. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3660) Czy to te same dary, gazeta nie mówi. Tamte miano rozdać najbardziej potrzebującym. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3644)
+
+Był to artykuł o tym, jak ZSMP pracuje w stanie wojennym. Gazeta należała do partii i chwaliła organizację. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3660) Jak długo sklep działał i kto w nim kupował, nie wiemy.
+
 ### Najczystsze powietrze
 
 W sierpniu 1985 roku „Głos Pomorza” wyliczył, które fabryki trują. „Gdzie wobec tego jest najczystsze powietrze w Słupskiem? W Konarzynach. Tam zresztą nie ma żadnego przemysłu”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
@@ -588,9 +594,21 @@ Wiosną 1985 roku pszczelarze z Konarzyn napisali do „Głosu Pomorza”. Daw
 
 W marcu 1986 roku teatr szkolny z Konarzyn miał po raz pierwszy wystąpić w Słupsku, na Dniach Kultury Kaszubsko-Pomorskiej. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3587)
 
+### „Nie ma, nie będzie, brakuje”
+
+W maju 1985 roku wodociąg w gminie miały tylko Konarzyny, Korne i część Konarzynek. Gdzie indziej noszono wodę ze studni. Rolnik z Żychc-Osad opowiadał, że gdy jest sucho, jeździ po nią do jeziora. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405)
+
+W marcu 1986 roku w Konarzynach brakowało węgla. Rolnicy, którzy oddawali mleko i zwierzęta, mieli obiecany opał. Spółdzielnia była im winna około 400 ton. Jej pracownicy pytali o dostawy i słyszeli: „nie ma, nie będzie, brakuje”. Nawozów też nie było. Małą dostawę sprzedano w dwie godziny. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3591)
+
 ### Wspólny język
 
-4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+4 maja 1989 roku, miesiąc przed wyborami, poseł Krzysztof Jałtuszewski stawiał Konarzyny za wzór. Sekretarz partii i proboszcz mają tu „wspólny język”, mówił. To samo ksiądz ogłasza z ambony, a sekretarz na zebraniu. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3983) W tym samym miesiącu gazeta zapowiadała dla straży pożarnej Złoty Znak Związku, jedyny w województwie. Liczyła 38 członków. Nie tylko gasiła. Pomogła zbudować przystanek, wodociąg i drogi. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999) Strażacy zrobili też wykopy i fundamenty pod nową strażnicę, zwozili materiały i kładli tynki. W jednym budynku zmieściły się trzy garaże, biblioteka i ośrodek kultury. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
+
+### Herbata i kanapka
+
+Na początku października 1995 roku gazeta opisała jesienne biegi przełajowe uczniów wiejskich szkół. Odbyły się w Konarzynach już czternasty raz. Przyjechało ponad 520 dzieci z czternastu szkół. Padało i było zimno. Wygrała szkoła z Cewic, a Konarzyny były drugie. Po biegach każdy dostał herbatę i kanapkę. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
+
+W maju 2001 roku w [Przechlewie](https://adamzorib.github.io/przechlewo/) startowało ponad pięciuset biegaczy. Uczniowie z Konarzyn wygrali obie klasyfikacje drużynowe, szkół podstawowych i gimnazjów. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67591) W tym samym roku w Konarzynach odbyły się dwudzieste mistrzostwa szkół wiejskich, najpewniej ta sama impreza co w 1995 roku. [159](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) We wrześniu 2005 roku dzieci biegały tu po dawnym lotnisku wojskowym. [160](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959)
 
 ### Obraz w murze
 
@@ -748,11 +766,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1981** — Gazeta: zaczęła się budowa banku. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607)
 
+**XII 1981** — Gazeta: zaczyna działać sklep z ubrankami ze zbiórek. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3660)
+
 **II 1985** — Pierwszy turniej gawędziarzy. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3326)
 
 **IV 1985** — Pszczelarze piszą do gazety w sprawie cukru. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3359)
 
 **VIII 1985** — Najczystsze powietrze w województwie. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3513)
+
+**III 1986** — Gazeta pisze, że w spółdzielni nie ma węgla ani nawozów. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3591)
+
+**X 1995** — Gazeta opisuje biegi ponad 520 uczniów wiejskich szkół. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808)
 
 **11 XI 2001** — W Gdańsku mają zbierać na sprzęt dla strażaków. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71347)
 
@@ -1433,6 +1457,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Deutscher Reichsanzeiger, 12 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) · DE  
    S. 13: Werner Scheunemann, dzierżawca majątku Kornlage. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Głos Pomorza, 3 XII 1981, nr 241 (9232)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3644) · PL  
+   S. 7: ZSMP w Konarzynach prosi o dary dla dzieci, starszych i samotnych. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [Głos Pomorza, 24–27 XII 1981, nr 257 (9248)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3660) · PL  
+   S. 15: w Konarzynach zaczyna działać sklep młodzieżowy z ubrankami dla dzieci. Towar ze zbiórek i skupu. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [Głos Pomorza, 23 V 1985, nr 119 (10245)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3405) · PL  
+   S. 3: „Lekka ziemia, ciężka praca”. Wodociąg w gminie tylko w Konarzynach, Kornem i części Konarzynek. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [Głos Pomorza, 25 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3591) · PL  
+   S. 8: „Rolnicy zawiedzeni, handlowcy bezradni”. Spółdzielnia w Konarzynach nie ma węgla ani nawozów. — Tekst rozpoznany maszynowo · XII 2026
+
+157. [Głos Pomorza, 4 X 1995, nr 230 (13379)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83808) · PL  
+   S. 7: „Startowali wiejscy biegacze”, XIV jesienne biegi przełajowe w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+
+158. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 V 2001, nr 20 (133)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67591) · PL  
+   S. 10: „Na 1000 nóg”. Uczniowie z Konarzyn wygrywają obie klasyfikacje drużynowe w Przechlewie. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67625) · PL  
+   S. 15: wzmianka o XX Jubileuszowych Mistrzostwach Uczniów Szkół Wiejskich w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+
+160. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959) · PL  
+   S. 11: Mistrzostwa Uczniów Szkół Wiejskich w Konarzynach, na byłym lotnisku wojskowym. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
