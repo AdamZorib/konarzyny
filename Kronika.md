@@ -330,11 +330,25 @@ Uroczystość odbyła się 7 sierpnia. Przyszły tysiące ludzi różnych wyzna�
 
 5 lutego 1903 roku rzeźnik Kujawski zabił w Konarzynach żonę gospodarza Bettina. Miała zeznawać przeciw niemu w sądzie. Dwa dni później złapano go w Chojnicach. [53](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72370371)
 
+### Jedenaście rodzin bez dachu
+
+W październiku 1897 roku robotnicy z dworu Piwonki kopali w polu ziemniaki. W tym czasie spłonęły wszystkie ich chałupy. Ludzie stracili prawie wszystko. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XP243ICJESSVTG5SET5BMNLUC6DMM627?issuepage=3)
+
+W czerwcu 1904 roku paliło się znowu, tym razem u gospodarzy. Ogień wybuchł w stajni rzeźnika Rediesa. Było sucho, a dachy były ze słomy. W niecałe pół godziny spłonęły zagrody pięciu gospodarzy. Gazeta nazywa ich Zirr, Binka, Gawich, Tandetzki i Miseck. Spaliły się też stajnia Steffena i stodoła Dummera. Jedenaście rodzin zostało bez dachu. Jedni byli ubezpieczeni na małe sumy, inni wcale. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAGHJ2GRXDAU5N7XZR2H6OSNAMAMWTE7?issuepage=6)
+
+Gazeta uważała, że resztę wsi uratował kierunek wiatru. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAGHJ2GRXDAU5N7XZR2H6OSNAMAMWTE7?issuepage=6) Skąd wziął się ogień, w obu wypadkach nie wiemy.
+
 ### Trzy języki
 
 W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kaszubski, a 200 niemiecki. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Za księdza Ulatowskiego 37 na 100 parafian spowiadało się po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 7 lutego 1909 roku nowy proboszcz, Alfons Schulz, założył polskie kółko rolnicze. Jego zastępcą został Piwonka. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
 
 Na początku lipca 1910 roku gazeta podała, że zmarł najstarszy mieszkaniec Konarzyn, Johann Look. Miał 93 lata. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4)
+
+### Do spowiedzi po polsku?
+
+We wrześniu 1905 roku niemieckie gazety napisały o nauce przed spowiedzią w Konarzynach. Dzieci, które nie znały polskiego, także miały chodzić na naukę po polsku. Języka musiały się dopiero uczyć. Gazeta podała jeden przykład. Matka dziecka była niemiecką katoliczką i nie mówiła po polsku. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSXTAPRANCDNB3ITA3J6UY4VVPPLXC2G?issuepage=3)
+
+To głos jednej strony. Niemieckie gazety przepisywały tę skargę jedna od drugiej. Powoływały się na pisma z Gdańska i z Hanoweru. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSXTAPRANCDNB3ITA3J6UY4VVPPLXC2G?issuepage=3) [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAL3E4XMHT53UZTRY42ZN4DCUGCAHT3A?issuepage=4) Winę przypisały zarządzeniu arcybiskupa Stablewskiego z Poznania. Konarzyny należały jednak do innej diecezji, chełmińskiej. [13](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) Co odpowiedział proboszcz, nie wiemy. Wiemy tylko, że część parafian spowiadała się u niego po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ### Trzy myszy
 
@@ -351,6 +365,12 @@ Młodszy ratuje brata, ale nikt nie rozumie dlaczego. Zmuszony, opowiada wszystk
 Lorentz słuchał też ludzi z osad obok. W Konarskiej Hucie szesnastolatek opowiadał o trzech braciach. Król obiecał córkę temu, kto zbuduje okręt latający w powietrzu. Dwaj mądrzy bracia nie chcieli podzielić się jedzeniem ze starcem i nic im nie wyszło. Trzeci, uważany za głupiego, dał mu czarny chleb i obgryzioną kość. Gdy się obudził, okręt był gotowy. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
 
 Stara kobieta, która nie umiała czytać, opowiadała o pobożnym człowieku. Anioł kazał mu zasnąć w jamie. Obudził się po stu latach i dowiedział, że jest biskupem. A w Kokoszce, osadzie należącej do Konarzynek, dziewiętnastolatka opowiadała, jak lis namówił wilka, żeby łowił ryby ogonem w przerębli. Ogon przymarzł. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
+
+### Jedna firma znika, druga powstaje
+
+3 marca 1868 roku sąd w Człuchowie wpisał do rejestru firmę Moses Caspari. Kupiec o tym nazwisku prowadził handel w Konarzynach. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZTEVI6XIA3PCROJ7BYQS3W6PBPMNHGFC?issuepage=11) To najpewniej M. Caspari, który w 1893 roku szukał ucznia do sklepu. [138](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_210_246279/page/n6) Wpis przetrwał trzydzieści dziewięć lat. 4 czerwca 1907 roku sąd go wykreślił. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54AONOIZWDKUK3UFJJ3L3DXVWVQGTOLO?issuepage=33)
+
+Tego samego dnia wpisał nową firmę z Konarzyn: Franz Chirkowski. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3J3JUBZPH2IJQP2X2PPNLICEKGBGJEGQ?issuepage=29) To najpewniej ten sam Chirkowski, który był prezesem straży pożarnej. Czy przejął sklep po Casparim, nie wiemy. Rejestr podaje tylko nazwy firm i nazwiska właścicieli.
 
 ### Świadek jest głodny
 
@@ -371,6 +391,8 @@ Leo Diker urodził się w 1884 roku w Konarzynach albo w Konarzynkach, bo ga
 W styczniu 1912 roku gazety napisały, że Piwonka sprzedał dwór w Konarzynach Niemcowi za pół miliona marek. Miał to być ostatni majątek dworski w polskich rękach. Gazeta najpewniej myślała o powiecie człuchowskim. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_017_166503/page/n5) Kto go kupił, nie podała. Po pierwszej wojnie światowej dwór należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 W kwietniu urzędnik z Kwidzyna prowadził w Konarzynach zebranie o Brdzie. Postanowiono poszerzyć rzekę średnio do dziesięciu metrów i usunąć ostre zakręty. Miało to kosztować 180 000 marek. Zapłacić mieli właściciele ziemi nad rzeką. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5) Czy coś z tego zrobiono, nie wiemy.
+
+Spółka jednak powstała. 24 września 1912 roku król zatwierdził statut stowarzyszenia, które miało regulować Brdę powyżej Jeziora Charzykowskiego. Siedzibą były Konarzyny. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KASZAVNLL7AKQ4MRELBDXHVQWPD72UGX?issuepage=2) Samego statutu nie czytaliśmy.
 
 ### Pieniądze w piecu
 
@@ -395,6 +417,20 @@ W 1914 roku miał 75 lat. Był ławnikiem we władzach wsi, doglądał szkoły
 ### Roman Piwonka
 
 Z Konarzyn poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Nosił to samo nazwisko co dawni właściciele dworu. Zginął 20 listopada 1914 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
+
+### Strzelba za skrzypce
+
+W grudniu 1915 roku główny nauczyciel Steffen z Konarzyn dał ogłoszenie do berlińskiej gazety. Szukał strzelby z trzema lufami. Mógł ją kupić albo wymienić na skrzypce. Zachwalał je jako bardzo dobre i dodawał futerał ze smyczkiem. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3446YJZJ3MGFR7335GKBJNQI55OVAZKE?issuepage=4) Czy ktoś się zgłosił, nie wiemy.
+
+![Strzelba za skrzypce](assets/u_skrzypce1915.webp)
+
+Nauczyciel Steffen szuka w gazecie strzelby z trzema lufami. Daje za nią skrzypce z futerałem i smyczkiem. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3446YJZJ3MGFR7335GKBJNQI55OVAZKE?issuepage=4)
+
+### Dziewięciu synów Lemanczyka
+
+W sierpniu 1918 roku gazeta z Królewca napisała o dwóch rodzinach z wybudowań Konarzyn. Gospodarz Thomas Lemanczyk miał dziewięciu synów. Siedmiu z nich dostało Krzyż Żelazny. Najmłodszy był chrześniakiem cesarza. Leżał ciężko ranny w szpitalu polowym na zachodzie. Na wojnie było też sześciu synów wdowy Mathilde Schulz. Pięciu z nich miało Krzyż Żelazny. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RY3XNMIAJYTTVRUS2M3A5J2TZPJKZW7V?issuepage=7)
+
+Do końca wojny zostały trzy miesiące. Na listach strat z Konarzyn Paul Lemanczyk jest dwa razy zapisany jako zabity, w 1915 i w 1918 roku. [126](https://doi.org/10.5281/zenodo.18330751) Czy to synowie Thomasa, nie wiemy.
 
 ### Listy strat
 
@@ -435,6 +471,12 @@ Granica pocięła też łąki. W 1926 roku oba państwa podpisały umowę. W 
 ![Pastwiska przez granicę](assets/granica1926.webp)
 
 Umowa polsko-niemiecka. Pod literą c Groß Konarczyn i trzy inne miejsca. [63](https://www.digitale-sammlungen.de/de/view/bsb00000094?page=39)
+
+### Przejście numer 32
+
+2 grudnia 1925 roku podpisano w Poznaniu spis dróg, na których wolno było przekraczać granicę polsko-niemiecką z kontrolą paszportów i towarów. Numer 32 to droga z Kornlage do Konarzyn. Pod numerem 31 stoi droga z Piaszczyny (po niemiecku Reinwasser) do Brzeźna Szlacheckiego. Umowa weszła w życie dopiero 1 stycznia 1928 roku. Wtedy wydrukował ją niemiecki dziennik urzędowy. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
+
+Kornlage to nowa nazwa dworu w Konarzynach, który został po niemieckiej stronie. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Po pierwszej wojnie należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) W 1929 roku dzierżawił go Werner Scheunemann. [152](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) Czy byli rodziną, nie wiemy.
 
 ### Knur w nagrodę
 
@@ -602,6 +644,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1867** — Weteran wojny secesyjnej kupuje Żychce. [101](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-2-2-2021.pdf)
 
+**3 III 1868** — Sąd wpisuje firmę kupca Mosesa Caspariego. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZTEVI6XIA3PCROJ7BYQS3W6PBPMNHGFC?issuepage=11)
+
 **1871** — Folwark kupuje Kasper Piwonka. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **17 VI 1872** — Młynarz Lüdke chwali cudowny napój. [33](https://www.digitale-sammlungen.de/de/view/bsb10937390?page=719)
@@ -628,6 +672,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1896** — Powstaje straż pożarna. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3999)
 
+**X 1897** — Płoną chałupy robotników z dworu. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XP243ICJESSVTG5SET5BMNLUC6DMM627?issuepage=3)
+
 **30 IX 1898** — Gazeta: z Konarzyn można już zadzwonić do Swornegaci i Bytowa. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **VII 1899** — Bilard odnaleziony w życie. [46](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72296129)
@@ -641,6 +687,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
 **7 VIII 1900** — Uroczyste wprowadzenie proboszcza Ulatowskiego. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4)
+
+**VI 1904** — Pożar. Jedenaście rodzin bez dachu. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAGHJ2GRXDAU5N7XZR2H6OSNAMAMWTE7?issuepage=6)
+
+**IX 1905** — Niemieckie gazety skarżą się na polską naukę przed spowiedzią. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSXTAPRANCDNB3ITA3J6UY4VVPPLXC2G?issuepage=3)
+
+**4 VI 1907** — Znika firma Caspariego, powstaje firma Chirkowskiego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54AONOIZWDKUK3UFJJ3L3DXVWVQGTOLO?issuepage=33)
 
 **VI 1907** — Trzyletnia dziewczynka świadkiem w sądzie. [55](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599353)
 
@@ -656,13 +708,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 VII 1912** — Ośmiolatek tonie w jeziorze w czasie szkolnej przerwy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
 
+**24 IX 1912** — Król zatwierdza statut spółki do regulacji Brdy. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KASZAVNLL7AKQ4MRELBDXHVQWPD72UGX?issuepage=2)
+
 **18 IV 1914** — Weteran Zylka: pięćdziesiąt lat od szturmu pod Düppel. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_094_168643/page/n5)
 
 **1914–1919** — Listy strat z wojny. Przy 30 nazwiskach słowo „nie żyje”. [126](https://doi.org/10.5281/zenodo.18330751)
 
+**XII 1915** — Nauczyciel Steffen chce wymienić skrzypce na strzelbę. [149](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3446YJZJ3MGFR7335GKBJNQI55OVAZKE?issuepage=4)
+
+**VIII 1918** — Gazeta pisze o synach Lemanczyka i wdowy Schulz. [150](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RY3XNMIAJYTTVRUS2M3A5J2TZPJKZW7V?issuepage=7)
+
 **6 XII 1918** — Polska Rada Ludowa w Konarzynach. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 **1920** — Granica między wsią a dworem. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+
+**2 XII 1925** — Umowa o przejściach granicznych. Numer 32 to Kornlage i Konarzyny. [151](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1)
 
 **16 X 1932** — Piłsudski na cokole po cesarzu. [68](https://polona.pl/preview/12548561-f845-4b06-9886-7a2d11d8bcb8)
 
@@ -912,7 +972,7 @@ Konarzyny, deutsch Groß Konarczyn, wird 1275 mit zwei ritterlichen Zeugen erstm
 
 Seit 1920 lag das Dorf in Polen, das Gut unter dem Namen Kornlage in Deutschland. Die Grenze verlief dicht hinter den letzten Häusern. [77](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2170_Sampohl_1940_McM85469.jpg) Um die Jahreswende 1938/39 kamen zwei deutsche Feuerwehren über die Grenze, um einen Brand beim Kaufmann Baudner zu löschen. [75](https://polona.pl/preview/162b0907-7d36-4a9b-90a5-04fa54cb8347)
 
-Zur Familienforschung: Standesamt und katholische Pfarrei im Ort, evangelische Pfarrei Sampohl. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Wem das Gut Kornlage nach 1920 gehörte, wissen wir nicht. Hinweise sind willkommen.
+Zur Familienforschung: Standesamt und katholische Pfarrei im Ort, evangelische Pfarrei Sampohl. [58](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Das Gut Kornlage gehörte nach dem Ersten Weltkrieg Hans Scheunemann. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) Hinweise sind willkommen.
 
 ## Źródła i opracowania
 
@@ -1337,6 +1397,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 140. [„Die Presse”, Toruń, nr 155, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4) · DE  
    Wiadomość o śmierci najstarszego mieszkańca Konarzyn — Odczyt ze skanu · XII 2026
+
+141. [Königlich Preußischer Staats-Anzeiger, 7 III 1868](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZTEVI6XIA3PCROJ7BYQS3W6PBPMNHGFC?issuepage=11) · DE  
+   S. 11: sąd w Człuchowie wpisuje do rejestru firmę Moses Caspari w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Hamburger freie Presse, 19 X 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XP243ICJESSVTG5SET5BMNLUC6DMM627?issuepage=3) · DE  
+   S. 3: spłonęły chałupy robotników Piwonki. — Odczyt ze skanu · XII 2026
+
+143. [Staatsbürger-Zeitung, 16 VI 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAGHJ2GRXDAU5N7XZR2H6OSNAMAMWTE7?issuepage=6) · DE  
+   S. 6: pożar w Konarzynach, nazwiska gospodarzy. — Odczyt ze skanu · XII 2026
+
+144. [National-Zeitung, 20 IX 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KSXTAPRANCDNB3ITA3J6UY4VVPPLXC2G?issuepage=3) · DE  
+   S. 3: niemiecka skarga na naukę przed spowiedzią w Konarzynach. — Odczyt ze skanu · XII 2026
+
+145. [Bautzener Nachrichten, 22 IX 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAL3E4XMHT53UZTRY42ZN4DCUGCAHT3A?issuepage=4) · DE  
+   S. 4: ta sama skarga, przedruk. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [Deutscher Reichsanzeiger, 18 VI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3J3JUBZPH2IJQP2X2PPNLICEKGBGJEGQ?issuepage=29) · DE  
+   S. 29: wpis firmy Franz Chirkowski w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+
+147. [Deutscher Reichsanzeiger, 21 VI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54AONOIZWDKUK3UFJJ3L3DXVWVQGTOLO?issuepage=33) · DE  
+   S. 33: wykreślenie firmy Moses Caspary w Konarzynach. — Odczyt ze skanu · XII 2026
+
+148. [Deutscher Reichsanzeiger, 16 XI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KASZAVNLL7AKQ4MRELBDXHVQWPD72UGX?issuepage=2) · DE  
+   S. 2: statut spółki do regulacji Brdy, z siedzibą w Konarzynach. — Odczyt ze skanu · XII 2026
+
+149. [Berliner Morgen-Zeitung, 7 XII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3446YJZJ3MGFR7335GKBJNQI55OVAZKE?issuepage=4) · DE  
+   S. 4: ogłoszenie nauczyciela Steffena. — Odczyt ze skanu · XII 2026
+
+150. [Ostpreußische Zeitung, 12 VIII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RY3XNMIAJYTTVRUS2M3A5J2TZPJKZW7V?issuepage=7) · DE  
+   S. 7: synowie dwóch rodzin z wybudowań Konarzyn na wojnie. — Odczyt ze skanu · XII 2026
+
+151. [Deutscher Reichsanzeiger, 11 I 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4UNMSRHHBHZ5J5GHVTMPUHLE3CY25WGE?issuepage=1) · DE  
+   S. 1: spis dróg celnych między Niemcami a Polską, umowa z 2 grudnia 1925 roku. — Odczyt ze skanu · XII 2026
+
+152. [Deutscher Reichsanzeiger, 12 VIII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XA6Z7J6QGERT3K33IFTGTTCLFBV5EBLQ?issuepage=13) · DE  
+   S. 13: Werner Scheunemann, dzierżawca majątku Kornlage. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
