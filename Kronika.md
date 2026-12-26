@@ -334,6 +334,8 @@ Uroczystość odbyła się 7 sierpnia. Przyszły tysiące ludzi różnych wyzna�
 
 W 1905 roku wśród katolików we wsi 210 osób podało język polski, 43 kaszubski, a 200 niemiecki. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) Za księdza Ulatowskiego 37 na 100 parafian spowiadało się po niemiecku. [17](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) 7 lutego 1909 roku nowy proboszcz, Alfons Schulz, założył polskie kółko rolnicze. Jego zastępcą został Piwonka. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
 
+Na początku lipca 1910 roku gazeta podała, że zmarł najstarszy mieszkaniec Konarzyn, Johann Look. Miał 93 lata. [140](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4)
+
 ### Trzy myszy
 
 Językoznawca Friedrich Lorentz zapisywał mowę Kaszubów dokładnie tak, jak brzmiała. W Konarzynach osiemnastoletni chłopak opowiedział mu baśń. Dwaj królewicze trafiają do pustego zamku. Starszy widzi na obrazie zaklętą królewnę i chce ją wybawić. Młodszy słyszy w nocy trzy myszy. Mówią, jak uwolnić królewnę, i że kto to powtórzy, zamieni się w kamień. [74](https://polona.pl/preview/a4978db2-0095-418f-b822-07fb5b9def94)
@@ -1332,6 +1334,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 139. [Głos Pomorza, nr 204, X 1981](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3607) · PL  
    Rolnicy z gminy Konarzyny budują bank spółdzielczy — Tekst rozpoznany maszynowo · XII 2026
+
+140. [„Die Presse”, Toruń, nr 155, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_155_165282/page/n4) · DE  
+   Wiadomość o śmierci najstarszego mieszkańca Konarzyn — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
