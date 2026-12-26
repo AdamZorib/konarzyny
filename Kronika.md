@@ -1433,7 +1433,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość o śmierci najstarszego mieszkańca Konarzyn — Odczyt ze skanu · XII 2026
 
 141. [Königlich Preußischer Staats-Anzeiger, 7 III 1868](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZTEVI6XIA3PCROJ7BYQS3W6PBPMNHGFC?issuepage=11) · DE  
-   S. 11: sąd w Człuchowie wpisuje do rejestru firmę Moses Caspari w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+   S. 11: sąd w Człuchowie wpisuje do rejestru firmę Moses Caspari w Konarzynach. — Odczyt ze skanu · XII 2026
 
 142. [Hamburger freie Presse, 19 X 1897](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XP243ICJESSVTG5SET5BMNLUC6DMM627?issuepage=3) · DE  
    S. 3: spłonęły chałupy robotników Piwonki. — Odczyt ze skanu · XII 2026
@@ -1448,7 +1448,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 4: ta sama skarga, przedruk. — Tekst rozpoznany maszynowo · XII 2026
 
 146. [Deutscher Reichsanzeiger, 18 VI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3J3JUBZPH2IJQP2X2PPNLICEKGBGJEGQ?issuepage=29) · DE  
-   S. 29: wpis firmy Franz Chirkowski w Konarzynach. — Tekst rozpoznany maszynowo · XII 2026
+   S. 29: wpis firmy Franz Chirkowski w Konarzynach. — Odczyt ze skanu · XII 2026
 
 147. [Deutscher Reichsanzeiger, 21 VI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/54AONOIZWDKUK3UFJJ3L3DXVWVQGTOLO?issuepage=33) · DE  
    S. 33: wykreślenie firmy Moses Caspary w Konarzynach. — Odczyt ze skanu · XII 2026
