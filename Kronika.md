@@ -184,7 +184,7 @@ W 1877 roku w powiecie człuchowskim była wielka bieda i szerzył się tyfu
 
 ### 191 dzieci
 
-W 1867 roku do katolickiej szkoły w Konarzynach chodziło czterdzieścioro ośmioro dzieci. W Swornychgaciach, w tej samej parafii, było ich trzy razy więcej: sto pięćdziesiąt troje. [118](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
+W 1867 roku do katolickiej szkoły w Konarzynach chodziło czterdzieścioro ośmioro dzieci. W Swornychgaciach, w tej samej parafii, było ich trzy razy więcej: sto pięćdziesiąt troje. [118](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) W 1883 roku szkoła była na liście przepełnionych. [35](https://www.digitale-sammlungen.de/de/view/bsb11480728?page=48) W 1887 roku dwaj nauczyciele uczyli razem 191 dzieci, katolików i ewangelików. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435) W 1900 roku wieś razem z wybudowaniami, czyli gospodarstwami za wsią, miała już trzy posady nauczycieli. [128](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1909 roku wieś dostała murowaną szkołę. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ### Remis i los
 
@@ -1250,6 +1250,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+128. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 45: „Gr. Konarczyn mit Abb. Gr. Konarczyn”, oba wyznania („par.”), razem trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
