@@ -334,13 +334,31 @@ W czerwcu 1907 roku w Konarzynach pracował walec drogowy. Stajenny von Brodz
 
 Leo Diker urodził się w 1884 roku w Konarzynach albo w Konarzynkach, bo gazeta napisała tylko „Konarczyn”. Gdy miał dwadzieścia cztery lata, wyjechał nad Ren i zaczął pracę w hucie. Dwa lata później przeszedł do innej, w Bruckhausen. Tam poznał Julianę, która też pochodziła z Prus Zachodnich. Był pomocnikiem w walcowni, a z czasem kierował całą brygadą. W hucie w Bruckhausen przepracował trzydzieści pięć lat. W 1970 roku, po sześćdziesięciu latach małżeństwa, napisała o nich gazeta zakładowa. [119](https://archive.org/details/Unsere_ATH_1970_N12)
 
+### Rzeka miała być prosta
+
+W styczniu 1912 roku gazety napisały, że Piwonka sprzedał dwór w Konarzynach Niemcowi za pół miliona marek. Miał to być ostatni majątek dworski w polskich rękach. Gazeta najpewniej myślała o powiecie człuchowskim. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_017_166503/page/n5) Kto go kupił, nie podała. Po pierwszej wojnie światowej dwór należał do Hansa Scheunemanna. [85](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
+
+W kwietniu urzędnik z Kwidzyna prowadził w Konarzynach zebranie o Brdzie. Postanowiono poszerzyć rzekę średnio do dziesięciu metrów i usunąć ostre zakręty. Miało to kosztować 180 000 marek. Zapłacić mieli właściciele ziemi nad rzeką. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5) Czy coś z tego zrobiono, nie wiemy.
+
+### Pieniądze w piecu
+
+Na początku 1912 roku karczmarz z Konarzyn trzymał oszczędności na piecu. Było to 600 marek w banknotach, zawiniętych w papier. Służąca sprzątała i pomyślała, że to śmieci. Wrzuciła wszystko do ognia. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4) Nazwiska karczmarza gazeta nie podała.
+
 ### Przerwa nad jeziorem
 
 11 lipca 1912 roku czterech chłopców pobiegło w czasie przerwy ze szkoły w Konarzynach nad pobliskie jezioro. Chcieli się wykąpać. Ośmioletni syn gospodarza trafił na głębokie miejsce i utonął na oczach kolegów. Następnego dnia ciała jeszcze nie wydobyto. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
 
+### Służył czterem królom
+
+18 kwietnia 1914 roku Stephan Zylka z Konarzyn obchodził rocznicę bitwy. Równo pięćdziesiąt lat wcześniej, w 1864 roku, wojsko pruskie szturmem zdobyło duńskie szańce pod Düppel. Zylka tam był. Służył w gwardii.
+
+Poszedł do wojska w 1860 roku. Potem bił się jeszcze w wojnach z 1866 i 1870 roku. Gazeta policzyła, że służył czterem pruskim królom.
+
+W 1914 roku miał 75 lat. Był ławnikiem we władzach wsi, doglądał szkoły i zasiadał w radzie kościelnej. Związek weteranów w Konarzynach nadał mu członkostwo honorowe. Zylka należał do niego od początku, od 25 lat. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_094_168643/page/n5)
+
 ### Roman Piwonka
 
-Z dworu poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Zginął 20 listopada 1914 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
+Z Konarzyn poszedł na wojnę Roman Piwonka, student prawa, ochotnik w artylerii. Nosił to samo nazwisko co dawni właściciele dworu. Zginął 20 listopada 1914 roku. [59](https://www.digitale-sammlungen.de/de/view/bsb11126115?page=34)
 
 ## 1918–1945 · Granica tuż za kościołem
 
@@ -568,7 +586,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **7 II 1909** — Polskie kółko rolnicze. [56](https://archive.org/details/pbc.gda.pl.Nr_027_89122)
 
+**I 1912** — Piwonka sprzedaje dwór. [122](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_017_166503/page/n5)
+
+**II 1912** — Służąca pali w piecu oszczędności karczmarza. [125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4)
+
+**IV 1912** — Zebranie w sprawie Brdy. [123](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5)
+
 **11 VII 1912** — Ośmiolatek tonie w jeziorze w czasie szkolnej przerwy. [117](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_164_166649/page/n4)
+
+**18 IV 1914** — Weteran Zylka: pięćdziesiąt lat od szturmu pod Düppel. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_094_168643/page/n5)
 
 **6 XII 1918** — Polska Rada Ludowa w Konarzynach. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
@@ -1186,6 +1212,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [„Der Gesellige”, Grudziądz, nr 304, 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2) · DE  
    Wiadomość z powiatu człuchowskiego z 27 grudnia: odchodzi proboszcz Winter, parafia podzielona — Odczyt ze skanu · XII 2026
+
+122. [„Die Presse”, Toruń, nr 17, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_017_166503/page/n5) · DE  
+   Wiadomość z 17 stycznia: Piwonka sprzedaje dwór — Odczyt ze skanu · XII 2026
+
+123. [„Die Presse”, Toruń, nr 83, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_083_166568/page/n5) · DE  
+   Wiadomość z 8 kwietnia: zebranie w sprawie Brdy — Odczyt ze skanu · XII 2026
+
+124. [„Die Presse”, Toruń, nr 94, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_094_168643/page/n5) · DE  
+   Wiadomość z 20 kwietnia: Stephan Zylka i pięćdziesiąta rocznica szturmu pod Düppel — Odczyt ze skanu · XII 2026
+
+125. [„Die Presse”, Toruń, nr 38, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_038_166523/page/n4) · DE  
+   Wiadomość z 12 lutego: spalone oszczędności karczmarza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
