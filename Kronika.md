@@ -260,7 +260,7 @@ W 1896 roku powstała we wsi ochotnicza straż pożarna. Prezesem był Francis
 
 ### Muzyka dla pomnika
 
-Wiosną 1894 roku był w Konarzynach kolejny wieczór muzyki. Zebrane pieniądze miały pójść na utrzymanie i ozdobę „pomnika wojowników”. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_084_246778/page/n2) Może chodziło o pomnik cesarza z 1889 roku, ale pewności nie ma.
+Wiosną 1894 roku był w Konarzynach wieczór muzyki. Zebrane pieniądze miały pójść na utrzymanie i ozdobę „pomnika wojowników”. [130](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_084_246778/page/n2) Może chodziło o pomnik cesarza z 1889 roku, ale pewności nie ma.
 
 W niedzielę 15 kwietnia 1894 roku zjechali się tu delegaci związków byłych żołnierzy z okręgu chojnickiego. Związków było osiemnaście. Zgłosiło się 45 delegatów i większość przyjechała. Po zebraniu obejrzeli pomnik cesarza Wilhelma I. Potem zasiedli do uroczystego posiłku z miejscowym związkiem. [131](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_090_246788/page/n1)
 
