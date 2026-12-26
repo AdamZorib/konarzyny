@@ -294,7 +294,7 @@ Tak gazeta zatytułowała historię krawca Lütza. [47](https://archive.org/deta
 
 Proboszcz Winter był w Konarzynach prawie dwadzieścia siedem lat. Znano go z tego, że pomagał ubogim. Na początku 1900 roku miał przenieść się do Miłobądza koło Tczewa. W pierwszy dzień Bożego Narodzenia 1899 roku parafianie na wiele sposobów okazali mu szacunek. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
 
-Parafia miała ponad siedem tysięcy ludzi. Od 1 stycznia 1900 roku podzielono ją na pół. Nowa parafia powstała w Swornegaciach. Należały do niej między innymi Laska i Parszczenica. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2)
+Parafia miała ponad siedem tysięcy ludzi. Od 1 stycznia 1900 roku podzielono ją na pół. Nowa parafia powstała w Swornegaciach. Należały do niej między innymi Laska i Parszczenica. [121](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_304_259550/page/n2) Pod koniec 1902 roku parafia w Konarzynach miała 3709 wiernych, a w Swornegaciach 1501. [162](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_011_164090/page/n1) Razem to dużo mniej, niż podawano przed podziałem. Skąd ta różnica, nie wiemy.
 
 ### Odpust przed sądem
 
@@ -325,6 +325,14 @@ W lipcu 1901 roku spalił się dom, w którym mieszkało kilka rodzin. Ludzie
 W styczniu 1900 roku pisano, że następcą księdza Wintera będzie ksiądz Krefft z Bytowa. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_009_260108/page/n1) Został nim jednak ksiądz Ulatowski. Najpierw tylko zarządzał parafią. W kwietniu gazeta podała, że jest już proboszczem. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_093_260192/page/n4)
 
 Uroczystość odbyła się 7 sierpnia. Przyszły tysiące ludzi różnych wyznań. Procesja zaprowadziła księdza do kościoła. Przy mszy pomagało mu trzech diakonów, których przysłał biskup. Były dwa kazania, po polsku i po niemiecku. Pod plebanią nowy proboszcz przemówił po niemiecku i wzniósł okrzyk na cześć biskupa i cesarza. Gazeta przekręciła jego nazwisko i napisała „Ulanowski”. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4)
+
+### Giemły za ćwierć miliona
+
+W dworze w Giemłach mieszkali kiedyś właściciele części Konarzyn. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) W lipcu 1901 roku gazeta podała cenę, za jaką właściciel Lehr sprzedał ten majątek. H. Bertram z Gdańska zapłacił 250 tysięcy marek. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
+
+![Cena Giemłów](assets/u_giemly1901.webp)
+
+Wiadomość z 19 lipca 1901 roku. „Gemel” to Giemły. Majątek kosztował 250 tysięcy marek. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
 
 ### Zabita przed procesem
 
@@ -705,6 +713,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 VI 1900** — Napad na sklep Todtenkopfa. [50](https://www.digitale-sammlungen.de/de/view/bsb00000904?page=343)
 
 **7 VIII 1900** — Uroczyste wprowadzenie proboszcza Ulatowskiego. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_185_260860/page/n4)
+
+**VII 1901** — Gazeta podaje cenę majątku Giemły: 250 tysięcy marek. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
 
 **VI 1904** — Pożar. Jedenaście rodzin bez dachu. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QAGHJ2GRXDAU5N7XZR2H6OSNAMAMWTE7?issuepage=6)
 
@@ -1481,6 +1491,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 160. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81959) · PL  
    S. 11: Mistrzostwa Uczniów Szkół Wiejskich w Konarzynach, na byłym lotnisku wojskowym. — Tekst rozpoznany maszynowo · XII 2026
+
+161. [„Die Presse”, Toruń, nr 169, 21 VII 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) · DE  
+   Wiadomość z Człuchowa z 19 lipca: sprzedaż majątku Giemły — Odczyt ze skanu · XII 2026
+
+162. [„Die Presse”, Toruń, nr 11, 14 I 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_011_164090/page/n1) · DE  
+   Liczba wiernych w parafiach katolickich diecezji pod koniec 1902 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
