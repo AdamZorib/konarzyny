@@ -208,6 +208,8 @@ Opis wsi: 444 hektary i 118 właścicieli z najmniejszym dochodem. [113](https
 
 ### Złocony cesarz
 
+W marcu 1888 roku umarł cesarz Wilhelm I. [179](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2) Miesiąc później gazeta z Torunia podała, że w Konarzynach powstał niedawno związek byłych żołnierzy. Chciał postawić cesarzowi pomnik na środku wsi. Ludzie obiecali już na to spore sumy. [180](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1)
+
 25 sierpnia 1889 roku pośrodku wsi odsłonięto pomnik cesarza Wilhelma I. Miał około pięciu metrów. Na granitowej piramidzie stało popiersie ze złoconego brązu, półtora raza większe od żywej głowy. Napis głosił: „Wdzięczni poddani swojemu wielkiemu cesarzowi”. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.200.9702638) W 1932 roku na jego cokole stanął Piłsudski. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
 ![Popiersie ze złoconego brązu](assets/pomnik1889.webp)
@@ -739,6 +741,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1876** — Protest wyborców przesuniętych do trzeciej klasy. [116](https://www.digitale-sammlungen.de/de/view/bsb11365835?page=772)
 
 **1878** — Tyfus w okręgu Zielonej Chociny: 91 chorych, 24 zmarłych. [112](https://www.digitale-sammlungen.de/de/view/bsb11735028?page=43)
+
+**IV 1888** — Związek byłych żołnierzy chce postawić we wsi pomnik cesarza Wilhelma I. [180](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1)
 
 **1888–1889** — Urząd opisuje gospodarstwa we wsi. Właścicieli jest 128. [113](https://www.digitale-sammlungen.de/de/view/bsb12059064?page=54)
 
@@ -1621,6 +1625,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 178. [„Osorya” nr 3 (6) 2022, nazwiska w miejscowościach parafii w XVIII wieku](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
    S. 5: Jemielno, dawniej Giemły, dwór barokowy. — Opracowanie wtórne · odczyt XII 2026
+
+179. [„Thorner Presse”, nr 62, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2) · DE  
+   S. 3, wiadomości z Torunia z 12 marca: żałobne nabożeństwa po śmierci cesarza Wilhelma. — Odczyt ze skanu · XII 2026
+
+180. [„Thorner Presse”, nr 92, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1) · DE  
+   S. 2, wiadomość z powiatu z 17 kwietnia: związek byłych żołnierzy z Konarzyn chce postawić pomnik cesarza. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
