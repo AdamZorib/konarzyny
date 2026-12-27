@@ -32,6 +32,8 @@ W 1275 roku wyznaczano granice ziemi, którą dostali zakonnicy ze Swornegaci.
 
 Jesienią 1326 roku Mirosław i jego bracia dostali w Malborku dokument od wielkiego mistrza Wernera von Orselna. [Przywilej](https://adamzorib.github.io/czarne/slownik.html#przywilej) mówił, że Konarzyny i Sąpolno należały do ich przodków od dawna i że mogą je trzymać dalej. Dawał też prawa: prawo chełmińskie, własne sądy i zwolnienie z części powinności. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-4)
+
 ![„Bona in Sampoln et Cunerzin”](assets/przywilej1326.webp)
 
 Początek przywileju dla Mirosława i jego braci w wydaniu ks. Panskego z 1921 roku. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -122,7 +124,7 @@ Ignacy dostał wieś w tym samym roku i to w losowaniu. Pięciu braci Skórze
 
 ### Nikt nie chce kupić
 
-Dziedzic długo się nie utrzymał. W 1831 roku dobrami zarządzał już człowiek wyznaczony przez sąd. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=125) Potem wystawiono je na sprzedaż. Cztery terminy minęły i nikt nie dał ceny za całość. Piąty wyznaczono na 20 listopada 1833 roku. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) W końcu kupił je Jan Leberecht von Joeden, wnuk budowniczego z zamku w [Człuchowie](https://adamzorib.github.io/czluchow/). [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
+Dziedzic długo się nie utrzymał. W 1831 roku dobrami zarządzał już człowiek wyznaczony przez sąd. [22](https://www.digitale-sammlungen.de/de/view/bsb10014903?page=125) Potem wystawiono je na sprzedaż. Cztery terminy minęły i nikt nie dał ceny za całość. Piąty wyznaczono na 20 listopada 1833 roku. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536) W końcu kupił je Jan Leberecht von Joeden, wnuk budowniczego z zamku w Człuchowie. Długo ich nie miał. Już w 1834 roku sprzedał dobra konarzyńskie Janowi Jerzemu Kleistowi. Był to landrat, czyli naczelnik powiatu, z Białogardu. [182](https://www.deutsche-biographie.de/pnd119283301.html#adbcontent) [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 ![Piąty termin](assets/licytacja1833.webp)
 
@@ -208,7 +210,7 @@ Opis wsi: 444 hektary i 118 właścicieli z najmniejszym dochodem. [113](https
 
 ### Złocony cesarz
 
-W marcu 1888 roku umarł cesarz Wilhelm I. [179](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2) Miesiąc później gazeta z Torunia podała, że w Konarzynach powstał niedawno związek byłych żołnierzy. Chciał postawić cesarzowi pomnik na środku wsi. Ludzie obiecali już na to spore sumy. [180](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1)
+W marcu 1888 roku umarł cesarz Wilhelm I. [179](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_062_153569/page/n2) Miesiąc później gazeta z Torunia podała, że w Konarzynach powstał niedawno związek byłych żołnierzy. Chciał postawić cesarzowi pomnik na środku wsi. Ludzie obiecali już na to spore sumy. [180](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1) 7 kwietnia 1889 roku związek wysłał ludzi na okręgowy zjazd w [Człuchowie](https://adamzorib.github.io/czluchow/). Były tam też związki z Chojnic, Złotowa, Tucholi i Czerska oraz nowy związek z samego Człuchowa. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_089_154218/page/n1)
 
 25 sierpnia 1889 roku pośrodku wsi odsłonięto pomnik cesarza Wilhelma I. Miał około pięciu metrów. Na granitowej piramidzie stało popiersie ze złoconego brązu, półtora raza większe od żywej głowy. Napis głosił: „Wdzięczni poddani swojemu wielkiemu cesarzowi”. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.200.9702638) W 1932 roku na jego cokole stanął Piłsudski. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki))
 
@@ -518,7 +520,7 @@ W maju 1930 roku na zebranie kółka rolniczego przyszło 150 osób. Założo
 
 ### Grochówka i sztandar
 
-W czerwcu 1930 roku dziennikarz z Bydgoszczy przyjechał do Konarzyn na święto. Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, poświęcało swój sztandar. Goście przyjechali aż z Borzyszków i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), a także zza granicy. W pierwszej parze chrzestnych sztandaru stanęli żona starosty i Kątek, robotnik leśny z Kopernicy. Gazeta nie była bezstronna. Sama podarowała gwóźdź do sztandaru i 70 złotych. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
+W czerwcu 1930 roku dziennikarz z Bydgoszczy przyjechał do Konarzyn na święto. Towarzystwo Powstańców i Wojaków, czyli dawnych żołnierzy, poświęcało swój sztandar. Goście przyjechali aż z Borzyszków i [Borowego Młyna](https://adamzorib.github.io/borowy-mlyn/), a także zza granicy. W pierwszej parze chrzestnych sztandaru stanęli żona starosty i Kątek, robotnik leśny z Kopernicy. Gazeta nie była bezstronna. Sama podarowała gwóźdź do sztandaru i najpewniej 50 złotych. Pierwsza cyfra jest w druku zatarta. [168](https://archive.org/details/kpbc.umk.pl.publikacja30135_190075/page/n3)
 
 ![Święto w Konarzynach](assets/u_sztandar1930_115.webp)
 
@@ -704,7 +706,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1275** — Dwaj rycerze z Konarzyn obchodzą granicę. [12](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
-**1326** — Przywilej dla Mirosława i jego braci. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**31 X 1326** — Przywilej dla Mirosława i jego braci. [11](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1433** — Najazd husytów. Wieś najpewniej zniszczona. [8](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_12_242954)
 
@@ -723,6 +725,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 X 1818** — Uroczysty pogrzeb starych kości. [19](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421)
 
 **20 XI 1833** — Piąty termin licytacji. [23](https://www.digitale-sammlungen.de/de/view/bsb10014905?page=536)
+
+**1834** — Dobra kupuje landrat Kleist z Białogardu. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) [182](https://www.deutsche-biographie.de/pnd119283301.html#adbcontent)
 
 **28/29 IV 1836** — Włamanie do kościoła. [25](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=353)
 
@@ -890,7 +894,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1921 | 709 | Bez dworu, który został w Niemczech. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) |
 | 1927 | 638 | W tym 135 Niemców. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) |
 | 2002 | 537 | [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie) |
-| 2021 | 702 | [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie) |
+| 2021 | 702 | Najpewniej razem z Korne, dawnym dworem. [2](https://www.polskawliczbach.pl/wies_Konarzyny_konarzyny_pomorskie) |
 
 ### Imiona i nazwiska
 
@@ -1123,9 +1127,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Obraz 313: grób skrzynkowy na gruncie plebańskim, nauczyciel Esch, urna i kubek (ryc. 13). — Odczyt ze skanu · XII 2026
 
 11. [P. Panske, Handfesten der Komturei Schlochau, Gdańsk 1921, nr 4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
-   S. 4–6 (obrazy 26–28): wielki mistrz Werner nadaje Mirosławowi i braciom „bona in Sampoln et Cunerzin”, Malbork 4 X 1326; granice, powinności. S. 4–5 obejrzane. — Odczyt ze skanu · XII 2026
+   S. 4–6 (obrazy 26–28): wielki mistrz Werner nadaje Mirosławowi i braciom „bona in Sampoln et Cunerzin”, Malbork, dzień św. Kwintyna męczennika, 31 X 1326 (w nagłówku wydania 4 X); granice, powinności. S. 4–5 obejrzane. — Odczyt ze skanu · XII 2026
 
-12. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, przywilej z 1326 r.](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+12. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, przywilej z 1326 r.](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 82–89 (obrazy 90–97): skład parafii, r. 1275, wypis przywileju z 15 XII 1764 r., granice, sędzia ziemski Mirosław Konarski w 1414 r. — Tekst rozpoznany maszynowo · XII 2026
 
 13. [Ks. S. Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej, Roczniki TNT](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
@@ -1134,19 +1138,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 14. [I. T. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n251/mode/1up) · ŁAC  
    S. 232: „Grosz Conarszin habet templum”, Michał Konarski, sędzia człuchowski, i drobna szlachta; karczma dziedziczna. — Odczyt ze skanu · XII 2026
 
-15. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, „Erekcya kościoła konarzyńskiego”, Giemły 4 VI 1629](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+15. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, „Erekcya kościoła konarzyńskiego”, Giemły 4 VI 1629](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 89–93 (obrazy 97–101): plebania, szkoła naprzeciw kościoła, ogród Gołowski, role, jaz w Ostrowie, meszne. S. 90 obejrzana, reszta z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
 
-16. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, regesty archiwum dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+16. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, regesty archiwum dóbr giemelskich](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 93–129 (obrazy 101–137): 1526, 1549, 1631 zastaw jezuitom w Chojnicach, Wąglikowscy, działy Tuchołków 1696 r. — Tekst rozpoznany maszynowo · XII 2026
 
-17. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+17. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 140 (obraz 148): język spowiedzi, nazwiska włościan z 1830 r., organiści, figura Matki Boskiej z 1899 r. — Tekst rozpoznany maszynowo · XII 2026
 
-18. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, kolejni dziedzice](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+18. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, kolejni dziedzice](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 130–135 (obrazy 138–143): Plata, Garczyński, Tuchołka, Skórzewscy, sprzedaż w Grubnie 13 IV 1764 r., losowanie 1818 r., Joeden, Kleist, Piwonka. — Tekst rozpoznany maszynowo · XII 2026
 
-19. [Ks. K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, kościół i proboszczowie](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
+19. [K. Kościński o Konarzynach i sąsiednich dobrach, Roczniki Towarzystwa Naukowego w Toruniu, t. 13, 1906, kościół i proboszczowie](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) · PL  
    S. 135–139 (obrazy 143–147): pieczęć żelazna, pożar i odbudowa, ks. Wenda, ks. Wyczechowski, pogrzeb kości 1818 r., następcy do 1906 r. S. 138 obejrzana, reszta z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
 
 20. [F. L. von Schroetter, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
@@ -1632,6 +1636,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 180. [„Thorner Presse”, nr 92, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_092_153599/page/n1) · DE  
    S. 2, wiadomość z powiatu z 17 kwietnia: związek byłych żołnierzy z Konarzyn chce postawić pomnik cesarza. — Odczyt ze skanu · XII 2026
 
+181. [„Thorner Presse”, nr 89, 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_089_154218/page/n1) · DE  
+   S. 2, wiadomość z Człuchowa z 10 kwietnia: zjazd okręgowy związków byłych żołnierzy. — Odczyt ze skanu · XII 2026
+
+182. [Allgemeine Deutsche Biographie, t. 51, 1906, hasło o Hansie Hugonie von Kleist-Retzow](https://www.deutsche-biographie.de/pnd119283301.html#adbcontent) · DE  
+   Ojciec, Hans Jürgen von Kleist (1771–1844): pan między innymi na Konarzynach („Gr. Konarzin”) i landrat powiatu Belgard. — Opracowanie wtórne · odczyt XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Dokument z 1326 roku ma w wydaniach dwie daty dzienne, 4 i 31 października, dlatego piszemy tylko „jesienią”. Napad na sklep był 17 czerwca 1900 roku. Berlińskie pismo wydrukowało omyłkowo lipiec. Że Kornlage to dawny dwór Konarzyn, wynika z porównania map, spisów i powojennych rozporządzeń o nazwach. Granicę z 1920 roku, wrzesień 1939 roku i rok 1945 znamy głównie z opracowań, nie z dokumentów. Do książek Krzysztofa Tyborskiego i Andrzeja Szutowicza o Konarzynach nie dotarliśmy, korzystamy z ich streszczeń. „Czaty” były pismem Straży Granicznej i chwaliły swoich. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Dokument z 1326 roku ma w wydaniach dwie daty dzienne, 4 i 31 października, dlatego piszemy tylko „jesienią”. Napad na sklep był 17 czerwca 1900 roku. Berlińskie pismo wydrukowało omyłkowo lipiec. Że Kornlage to dawny dwór Konarzyn, wynika z porównania map, spisów i powojennych rozporządzeń o nazwach. Granicę z 1920 roku, wrzesień 1939 roku i rok 1945 znamy głównie z opracowań, nie z dokumentów. Do książek Krzysztofa Tyborskiego i Andrzeja Szutowicza o Konarzynach nie dotarliśmy, korzystamy z ich streszczeń. „Czaty” były pismem Straży Granicznej i chwaliły swoich. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Konarzyn, w: Ziemia Czarne, https://adamzorib.github.io/konarzyny/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
