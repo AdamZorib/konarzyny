@@ -326,7 +326,7 @@ Oskarżeni byli z sąsiednich miejscowości: z Neuhof, Żychc i Dąbrowy. [51
 
 ### Giemły za ćwierć miliona
 
-W dworze w Giemłach mieszkali kiedyś właściciele części Konarzyn. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) W lipcu 1901 roku gazeta podała cenę, za jaką właściciel Lehr sprzedał ten majątek. H. Bertram z Gdańska zapłacił 250 tysięcy marek. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1)
+W dworze w Giemłach mieszkali kiedyś właściciele części Konarzyn. [18](https://polona.pl/preview/aef7df16-201a-4d7c-90b7-269a0fa56421) W lipcu 1901 roku gazeta podała cenę, za jaką właściciel Lehr sprzedał ten majątek. H. Bertram z Gdańska zapłacił 250 tysięcy marek. [161](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_169_163741/page/n1) Artykuł z 2022 roku podaje, że stoi tu jedyny w tej okolicy barokowy dwór z polskich czasów. Skąd to wiadomo, autor nie pisze. [178](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf)
 
 ![Cena Giemłów](assets/u_giemly1901.webp)
 
@@ -616,7 +616,7 @@ W 1936 roku rzeźbiarz Teodor Pliński zrobił dla Konarzyn figurę Chrystusa.
 
 ### Dwór wraca
 
-Po wojnie granica państwa zniknęła, ale wieś i dwór dalej były osobno. Wieś leżała w powiecie chojnickim, a dawny dwór w człuchowskim, w innym województwie i w gminie Przechlewo. W 1948 roku zapisano go jako majątek Konarzynki. [72](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1950 roku dostał nazwę Korne. [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Później Korne przyłączono do wsi Konarzyny, a od 2024 roku jest osobną wsią. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kiedy dokładnie wróciło, nie ustaliliśmy.
+Po wojnie granica państwa zniknęła, ale wieś i dwór dalej były osobno. Wieś leżała w powiecie chojnickim, a dawny dwór w człuchowskim, w innym województwie i w gminie Przechlewo. W 1948 roku zapisano go jako majątek Konarzynki. [72](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W 1950 roku dostał nazwę Korne. [73](https://polona.pl/preview/ec584a1d-f7d1-4968-99b8-6d0870bbd39f) Później Korne przyłączono do wsi Konarzyny, a od 2024 roku jest osobną wsią. [1](https://pl.wikipedia.org/wiki/Konarzyny_(powiat_chojnicki)) Kiedy dokładnie wróciło, nie ustaliliśmy. Według artykułu z 2023 roku dawny dworek Scheunemannów się zachował. [165](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf)
 
 ### Kolorowy płot
 
@@ -1581,7 +1581,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Uroczystość w Konarzynach 25 maja 2025 roku: Kozielsk, zbrodnia katyńska, pomnik Piłsudskiego, tablica. — Sprawdzono ze źródłem · XII 2026
 
 165. [Krzysztof Tyborski, „Wypadek na polowaniu. Hans Scheunemann (senior)”, „Osorya” nr 3–4 (10–11) 2023](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-4-10-11-2023.pdf) · PL  
-   S. 13–14: majątki w Dąbrowie i koło Konarzyn, śmierć właściciela 8 grudnia 1922 roku. — Opracowanie wtórne · odczyt XII 2026
+   S. 13–14: dworek w Kornem, majątki w Dąbrowie i koło Konarzyn, śmierć właściciela 8 grudnia 1922 roku. — Opracowanie wtórne · odczyt XII 2026
 
 166. [Deutsche Allgemeine Zeitung (Berlin), 18 IV 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6ZH6UHAWVHO57K2BNNSQ5TOJTEK5E7G6?issuepage=3) · DE  
    S. 3, wiadomości rodzinne: „Kapitänleutnant a. D. Werner Scheunemann”, Kornlage bei Sampohl. — Odczyt ze skanu · XII 2026
@@ -1618,6 +1618,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 177. [„Die Presse”, Toruń, nr 218, wrzesień 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_218_170533/page/n2) · DE  
    Wiadomość z 15 września o odejściu nauczyciela Gohra na emeryturę. — Odczyt ze skanu · XII 2026
+
+178. [„Osorya” nr 3 (6) 2022, nazwiska w miejscowościach parafii w XVIII wieku](https://www.konarzyny.pl/wp-content/uploads/2021/07/Osorya-3-6-2022.pdf) · PL  
+   S. 5: Jemielno, dawniej Giemły, dwór barokowy. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
